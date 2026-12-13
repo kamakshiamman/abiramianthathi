@@ -227,27 +227,6 @@
     }
   });
 
-
-  const btnTogglePattarStory = document.getElementById("btn-toggle-pattar-story");
-  const pattarStoryExpanded = document.getElementById("pattar-story-expanded");
-
-  function setPattarStoryExpanded(expanded) {
-    if (!pattarStoryExpanded || !btnTogglePattarStory) return;
-    pattarStoryExpanded.classList.toggle("hidden", !expanded);
-    pattarStoryExpanded.style.display = expanded ? "block" : "none";
-    btnTogglePattarStory.setAttribute("aria-expanded", String(expanded));
-    btnTogglePattarStory.textContent = expanded ? "Show Less −" : "Read Full Story +";
-  }
-
-  if (btnTogglePattarStory && pattarStoryExpanded) {
-    setPattarStoryExpanded(false);
-    btnTogglePattarStory.addEventListener("click", (e) => {
-      e.preventDefault();
-      const currentlyExpanded = btnTogglePattarStory.getAttribute("aria-expanded") === "true";
-      setPattarStoryExpanded(!currentlyExpanded);
-    });
-  }
-
   initTheme();
   buildSidebar();
   showIntroPage();

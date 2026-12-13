@@ -738,7 +738,7 @@ html[data-theme="dark"] .footer-content a {
   }
 
   .deity-img {
-    max-height: 48vh;
+    max-height: 54vh;
   }
 
   .verse-card,
@@ -860,12 +860,12 @@ html[data-theme="dark"] .intro-title {
 }
 
 .intro-deity-img {
-  max-height: 220px;
+  max-height: 340px;
 }
 
 @media (max-width: 768px) {
   .intro-deity-img {
-    max-height: 38vh;
+    max-height: 48vh;
   }
 }
 
