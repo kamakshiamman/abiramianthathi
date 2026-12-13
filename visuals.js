@@ -27,9 +27,10 @@ const VisualRenderer = (() => {
     const encodedCandidates = encodeURIComponent(JSON.stringify(candidates));
 
     container.innerHTML = `
-      <figure class="deity-figure" style="margin: 0; width: 100%; display: flex; flex-direction: column; align-items: center;">
-        <div class="deity-frame" style="width: 100%; max-width: 680px; border-radius: 14px; overflow: hidden; border: 2px solid rgba(212, 160, 56, 0.55); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22); background: #1e0e07;">
+      <figure class="deity-figure">
+        <div class="deity-frame">
           <img
+            class="deity-img"
             src="${firstSrc}"
             data-candidates="${encodedCandidates}"
             data-cand-index="0"
@@ -45,7 +46,6 @@ const VisualRenderer = (() => {
                 }
               } catch (_) {}
             "
-            style="display: block; width: 100%; max-height: 430px; object-fit: contain; margin: 0 auto;"
           />
         </div>
       </figure>
