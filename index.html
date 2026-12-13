@@ -74,13 +74,29 @@
 
       <div class="intro-grid">
         <article class="panel-section intro-card">
-          <h3>About Abirami Pattar (அபிராமி பட்டர்)</h3>
-          <p class="meaning-text">
-            Composed by <strong>Abirami Pattar</strong> (Subramania Iyer), a devoted temple priest and poet of <strong>Thirukkadaiyur</strong> in Tamil Nadu, <em>Abirami Anthathi</em> is celebrated as an outpouring of intense devotion to Mother Abirami (Abhirami Ambal), consort of Lord Amritaghateswarar.
+          <div class="card-header-flex">
+            <h3>About Abirami Pattar (அபிராமி பட்டர்)</h3>
+            <button
+              id="btn-toggle-pattar-story"
+              class="secondary-btn story-expand-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="pattar-story-expanded"
+            >
+              Read Full Story +
+            </button>
+          </div>
+          <p id="pattar-story-short" class="meaning-text">
+            A devoted temple priest and poet of <strong>Thirukkadaiyur</strong>, <strong>Abirami Pattar</strong> (Subramania Iyer) composed <em>Abirami Anthathi</em> out of intense surrender to Mother Abirami—famously sustaining his vow of devotion until divine grace revealed her radiant presence.
           </p>
-          <p class="meaning-text intro-spaced">
-            Tradition holds that his unwavering surrender and poetic resolve brought divine grace and illumination in Thirukkadaiyur, making the work a timeless classic of Tamil Shakta bhakti literature.
-          </p>
+          <div id="pattar-story-expanded" class="story-expanded hidden">
+            <p class="meaning-text intro-spaced">
+              Serving at the Amritaghateswarar–Abirami temple complex in Thirukkadaiyur, Abirami Pattar remained so absorbed in contemplation of the Goddess that his outward conduct often seemed detached from worldly conventions.
+            </p>
+            <p class="meaning-text intro-spaced">
+              According to cherished tradition, when pressed on a new-moon night to state the lunar phase, his eyes saw only the full radiance of Mother Abirami. Bound by his vow to sing verse after verse in an unbroken <em>Anthathi</em> garland until her grace appeared, he poured forth his devotion until she manifested and cast her bright ornament upward to illuminate the night sky—a enduring symbol of unwavering faith and divine grace.
+            </p>
+          </div>
         </article>
 
         <article class="panel-section intro-card">
