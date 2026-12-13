@@ -14,7 +14,7 @@
     <div class="header-content">
       <div class="title-group">
         <h1>அபிராமி அந்தாதி · Abirami Anthathi</h1>
-        <p class="subtitle">Interactive Visual Explorer &amp; Guided Recitation (Kaappu &amp; Stanzas 1–10)</p>
+        <p class="subtitle">Interactive Visual Explorer &amp; Guided Recitation (About · Kaappu &amp; Stanzas 1–10)</p>
       </div>
       <div class="header-controls">
         <button id="btn-theme-toggle" class="theme-btn" type="button" aria-label="Switch between Bright and Dark mode">
@@ -28,7 +28,7 @@
           <input type="checkbox" id="toggle-chain" checked />
           <span>Anthathi Chain</span>
         </label>
-        <label class="toggle-control" title="Show deeper symbolic & cosmic interpretations">
+        <label class="toggle-control" title="Show deeper symbolic &amp; cosmic interpretations">
           <input type="checkbox" id="toggle-esoteric" checked />
           <span>Symbolic Insights</span>
         </label>
@@ -37,17 +37,90 @@
   </header>
 
   <main class="explorer-layout">
-    <!-- Left Sidebar: Stanza Navigation -->
+    <!-- Left Sidebar: Intro + Stanza Navigation -->
     <aside class="stanza-nav" aria-label="Stanza Navigation">
       <div class="nav-header">
-        <h2>Verses</h2>
-        <span id="stanza-counter" class="badge">11 Verses</span>
+        <h2>Navigation</h2>
+        <span id="stanza-counter" class="badge">Intro + 11 Verses</span>
       </div>
+      <div class="sidebar-intro-wrap">
+        <button id="btn-nav-intro" class="stanza-item intro-nav-btn active" type="button">
+          <div class="stanza-item-top">
+            <span>முகவுரை · Overview</span>
+          </div>
+          <div class="stanza-item-preview">அபிராமி பட்டர் &amp; அந்தாதி</div>
+        </button>
+      </div>
+      <div class="sidebar-section-label">Verses</div>
       <ul id="stanza-list" class="stanza-list"></ul>
     </aside>
 
+    <!-- Intro Page Shown Before Starting Verses -->
+    <section id="intro-view" class="intro-view" aria-label="About Abirami Anthathi and Abirami Pattar">
+      <div class="intro-hero-card">
+        <div class="intro-header-row">
+          <div>
+            <span class="stanza-pill">முகவுரை · Introduction</span>
+            <h2 class="intro-title">அபிராமி அந்தாதி &amp; அபிராமி பட்டர்</h2>
+            <p class="intro-subtitle">Sacred Tamil Garland of 100 Verses (plus Kaappu) Dedicated to Goddess Abirami of Thirukkadaiyur</p>
+          </div>
+          <button id="btn-start-verses" class="primary-btn intro-start-btn" type="button">
+            Start Verses (Kaappu) →
+          </button>
+        </div>
+
+        <div id="intro-gallery" class="intro-gallery"></div>
+      </div>
+
+      <div class="intro-grid">
+        <article class="panel-section intro-card">
+          <h3>About Abirami Pattar (அபிராமி பட்டர்)</h3>
+          <p class="meaning-text">
+            Composed by <strong>Abirami Pattar</strong> (Subramania Iyer), a devoted temple priest and poet of <strong>Thirukkadaiyur</strong> in Tamil Nadu, <em>Abirami Anthathi</em> is celebrated as an outpouring of intense devotion to Mother Abirami (Abhirami Ambal), consort of Lord Amritaghateswarar.
+          </p>
+          <p class="meaning-text intro-spaced">
+            Tradition holds that his unwavering surrender and poetic resolve brought divine grace and illumination in Thirukkadaiyur, making the work a timeless classic of Tamil Shakta bhakti literature.
+          </p>
+        </article>
+
+        <article class="panel-section intro-card">
+          <h3>Literary Craft: What Is “Anthathi” (அந்தாதி)?</h3>
+          <p class="meaning-text">
+            In Tamil prosody, <strong>Anthathi</strong> (<em>antham</em> = end, <em>aathi</em> = beginning) is a poetic chain structure where the ending word, syllable, or sound of one verse links directly into the opening of the next verse.
+          </p>
+          <p class="meaning-text intro-spaced">
+            Instead of treating an ending as a hard stop, each finish becomes a new beginning—creating an unbroken garland of verse and remembrance.
+          </p>
+        </article>
+      </div>
+
+      <div class="panel-section intro-card">
+        <h3>Inner Journey: Start, Finish, Rebirth &amp; Liberation</h3>
+        <p class="meaning-text">
+          Beyond poetic craft, the <strong>start-and-finish</strong> rhythm of <em>Anthathi</em> speaks to both the ongoing cycle of birth, death, and rebirth (<em>samsara</em>) and the deeper spiritual arc toward liberation (<em>mukti</em>).
+        </p>
+        <p class="meaning-text intro-spaced">
+          Across the verses, restless churning and worldly attachment give way to steady remembrance and grace—pointing not to endless aimless looping, but to unshakable inner clarity and imperishable bliss (<em>அழியா முத்தி ஆனந்தம்</em>).
+        </p>
+      </div>
+
+      <div class="panel-section intro-highlights">
+        <h3>Explorer Guide</h3>
+        <ul class="intro-bullet-list">
+          <li><strong>Step-by-Step Progression:</strong> Begin with <em>Kaappu</em> (invocation to Lord Ganapathi) and move through <em>Verses 1–10</em> using Next / Previous buttons, keyboard arrows, or the verse strip.</li>
+          <li><strong>Anthathi Chain Highlighting:</strong> Toggle <em>Anthathi Chain</em> in the top bar to see how each stanza's ending connects to the next stanza's opening.</li>
+          <li><strong>Guided Audio &amp; Line Sync:</strong> Click any Tamil line to jump to that line, adjust playback speed, or pause individual verses as you study.</li>
+        </ul>
+        <div class="intro-footer-cta">
+          <button id="btn-start-verses-bottom" class="primary-btn" type="button">
+            Begin with Kaappu →
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- Center Stage: Verse, Visual Iconography, Audio Sync -->
-    <section class="stanza-stage">
+    <section id="verse-stage" class="stanza-stage hidden">
       <div class="stage-top-bar">
         <button id="btn-prev" class="nav-btn" aria-label="Previous Verse">← Previous</button>
         <div class="stanza-meta">
@@ -104,7 +177,7 @@
     </section>
 
     <!-- Right Panel: Meaning, Word Breakdown & Symbolic Insights -->
-    <aside class="insights-panel">
+    <aside id="insights-panel" class="insights-panel hidden">
       <div class="panel-section">
         <h3>Essence &amp; Meaning</h3>
         <p id="english-meaning" class="meaning-text"></p>
@@ -124,11 +197,7 @@
 
   <footer class="app-footer">
     <div class="footer-content">
-      <span>
-        Reference &amp; Devotional Credits:
-        <a href="https://valmikiramayanam.in/?p=6348" target="_blank" rel="noopener noreferrer">https://valmikiramayanam.in/?p=6348</a>
-      </span>
-      <span class="footer-note">Supports Bright &amp; Dark modes · Abirami Anthathi (Kaappu &amp; Stanzas 1–10)</span>
+      <span class="footer-note">Abirami Anthathi · Abirami Pattar · Bright &amp; Dark Modes</span>
     </div>
   </footer>
 

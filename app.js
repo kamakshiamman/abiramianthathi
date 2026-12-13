@@ -1,9 +1,20 @@
 // Main Application Controller for Abirami Anthathi Visual Explorer
 (() => {
+  let showingIntro = true;
   let currentIndex = 0;
   const pausedVerses = new Set();
 
+  const explorerLayoutEl = document.querySelector(".explorer-layout");
   const stanzaListEl = document.getElementById("stanza-list");
+  const btnNavIntro = document.getElementById("btn-nav-intro");
+  const btnStartVerses = document.getElementById("btn-start-verses");
+  const btnStartVersesBottom = document.getElementById("btn-start-verses-bottom");
+  const introGalleryEl = document.getElementById("intro-gallery");
+
+  const introViewEl = document.getElementById("intro-view");
+  const verseStageEl = document.getElementById("verse-stage");
+  const insightsPanelEl = document.getElementById("insights-panel");
+
   const stanzaBadgeEl = document.getElementById("stanza-badge");
   const stanzaTitleEl = document.getElementById("stanza-title");
   const visualContainerEl = document.getElementById("visual-container");
@@ -52,9 +63,12 @@
   }
 
   function refreshSidebarBadges() {
-    document.querySelectorAll(".stanza-item").forEach((el, idx) => {
+    if (btnNavIntro) {
+      btnNavIntro.classList.toggle("active", showingIntro);
+    }
+    document.querySelectorAll("#stanza-list .stanza-item").forEach((el, idx) => {
       const stanza = ABIRAMI_DATA[idx];
-      el.classList.toggle("active", idx === currentIndex);
+      el.classList.toggle("active", !showingIntro && idx === currentIndex);
       el.classList.toggle("paused-verse", pausedVerses.has(stanza.id));
     });
   }
@@ -65,6 +79,7 @@
       const li = document.createElement("li");
       const btn = document.createElement("button");
       btn.className = "stanza-item";
+      btn.type = "button";
       btn.dataset.index = String(idx);
       btn.innerHTML = `
         <div class="stanza-item-top">
@@ -78,16 +93,40 @@
     });
   }
 
+  function showIntroPage() {
+    showingIntro = true;
+    AudioController.stopPlayback();
+    refreshSidebarBadges();
+
+    if (explorerLayoutEl) explorerLayoutEl.classList.add("is-intro");
+    if (introViewEl) introViewEl.classList.remove("hidden");
+    if (verseStageEl) verseStageEl.classList.add("hidden");
+    if (insightsPanelEl) insightsPanelEl.classList.add("hidden");
+
+    if (introGalleryEl && typeof VisualRenderer !== "undefined" && VisualRenderer.renderIntroGallery) {
+      VisualRenderer.renderIntroGallery(introGalleryEl, [
+        "images/image-1",
+        "images/image-2"
+      ]);
+    }
+  }
+
   function selectStanza(index) {
+    showingIntro = false;
     currentIndex = Math.max(0, Math.min(ABIRAMI_DATA.length - 1, index));
     const stanza = ABIRAMI_DATA[currentIndex];
+
+    if (explorerLayoutEl) explorerLayoutEl.classList.remove("is-intro");
+    if (introViewEl) introViewEl.classList.add("hidden");
+    if (verseStageEl) verseStageEl.classList.remove("hidden");
+    if (insightsPanelEl) insightsPanelEl.classList.remove("hidden");
 
     refreshSidebarBadges();
 
     // Update Header & Nav Buttons
     stanzaBadgeEl.textContent = stanza.number;
     stanzaTitleEl.textContent = stanza.shortTitle;
-    btnPrev.disabled = currentIndex === 0;
+    btnPrev.disabled = false;
     btnNext.disabled = currentIndex === ABIRAMI_DATA.length - 1;
 
     // Render Visual Iconography
@@ -142,10 +181,22 @@
     );
   }
 
-  btnPrev.addEventListener("click", () => selectStanza(currentIndex - 1));
-  btnNext.addEventListener("click", () => selectStanza(currentIndex + 1));
+  if (btnNavIntro) btnNavIntro.addEventListener("click", showIntroPage);
+  if (btnStartVerses) btnStartVerses.addEventListener("click", () => selectStanza(0));
+  if (btnStartVersesBottom) btnStartVersesBottom.addEventListener("click", () => selectStanza(0));
+
+  btnPrev.addEventListener("click", () => {
+    if (showingIntro) return;
+    if (currentIndex === 0) showIntroPage();
+    else selectStanza(currentIndex - 1);
+  });
+  btnNext.addEventListener("click", () => {
+    if (showingIntro) selectStanza(0);
+    else selectStanza(currentIndex + 1);
+  });
 
   toggleChain.addEventListener("change", () => {
+    if (showingIntro) return;
     const stanza = ABIRAMI_DATA[currentIndex];
     VocalSync.renderInteractiveVerse(
       tamilVerseEl,
@@ -162,11 +213,19 @@
 
   // Keyboard Navigation
   document.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowLeft") selectStanza(currentIndex - 1);
-    if (e.key === "ArrowRight") selectStanza(currentIndex + 1);
+    if (e.key === "ArrowLeft") {
+      if (!showingIntro) {
+        if (currentIndex === 0) showIntroPage();
+        else selectStanza(currentIndex - 1);
+      }
+    }
+    if (e.key === "ArrowRight") {
+      if (showingIntro) selectStanza(0);
+      else selectStanza(currentIndex + 1);
+    }
   });
 
   initTheme();
   buildSidebar();
-  selectStanza(0);
+  showIntroPage();
 })();

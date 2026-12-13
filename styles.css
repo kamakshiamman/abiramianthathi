@@ -767,3 +767,136 @@ html[data-theme="dark"] .footer-content a {
     line-height: 1.85;
   }
 }
+
+
+/* Intro Page (Abirami Anthathi & Abirami Pattar) */
+.explorer-layout.is-intro {
+  grid-template-columns: 260px minmax(0, 1fr);
+}
+
+@media (max-width: 768px) {
+  .explorer-layout.is-intro {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sidebar-intro-wrap {
+  margin-bottom: 0.65rem;
+}
+
+.sidebar-section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin: 0.35rem 0 0.45rem;
+}
+
+.intro-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.intro-hero-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.5rem;
+  box-shadow: var(--shadow-glow);
+}
+
+.intro-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.15rem;
+}
+
+.intro-title {
+  font-family: 'Noto Sans Tamil', 'Cinzel', serif;
+  font-size: 1.4rem;
+  color: var(--accent-crimson);
+  margin-top: 0.25rem;
+}
+
+html[data-theme="dark"] .intro-title {
+  color: var(--accent-gold);
+}
+
+.intro-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.2rem;
+}
+
+.intro-start-btn {
+  white-space: nowrap;
+}
+
+.intro-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .intro-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+.intro-img-card {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid rgba(212, 160, 56, 0.45);
+  background: #1e0e07;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro-deity-img {
+  max-height: 260px;
+}
+
+@media (max-width: 768px) {
+  .intro-deity-img {
+    max-height: 45vh;
+  }
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+@media (max-width: 860px) {
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.intro-spaced {
+  margin-top: 0.7rem;
+}
+
+.intro-bullet-list {
+  list-style: disc;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.intro-footer-cta {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}

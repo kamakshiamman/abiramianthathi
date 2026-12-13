@@ -13,44 +13,66 @@ const VisualRenderer = (() => {
     ".GIF"
   ];
 
-  function buildCandidates(stanza) {
-    const base = stanza.templeImageBase || "images/image-0";
+  function buildCandidatesFromBase(basePath) {
+    const base = basePath || "images/image-0";
     return SUPPORTED_EXTENSIONS.map((ext) => `${base}${ext}`);
+  }
+
+  function buildCandidates(stanza) {
+    return buildCandidatesFromBase(stanza && stanza.templeImageBase);
+  }
+
+  function buildImgTag(basePath, altLabel, extraClass = "") {
+    const candidates = buildCandidatesFromBase(basePath);
+    const firstSrc = candidates[0];
+    const encodedCandidates = encodeURIComponent(JSON.stringify(candidates));
+    const cls = ["deity-img", extraClass].filter(Boolean).join(" ");
+    return `
+      <img
+        class="${cls}"
+        src="${firstSrc}"
+        data-candidates="${encodedCandidates}"
+        data-cand-index="0"
+        alt="${altLabel || "Deity Image"}"
+        decoding="async"
+        onerror="
+          try {
+            const list = JSON.parse(decodeURIComponent(this.dataset.candidates || '[]'));
+            const nextIdx = (Number(this.dataset.candIndex || 0) + 1);
+            if (nextIdx < list.length) {
+              this.dataset.candIndex = String(nextIdx);
+              this.src = list[nextIdx];
+            }
+          } catch (_) {}
+        "
+      />
+    `;
   }
 
   function render(container, stanza) {
     if (!container || !stanza) return;
-
     const altLabel = stanza.templeName || "Deity Image";
-    const candidates = buildCandidates(stanza);
-    const firstSrc = candidates[0];
-    const encodedCandidates = encodeURIComponent(JSON.stringify(candidates));
-
     container.innerHTML = `
       <figure class="deity-figure">
         <div class="deity-frame">
-          <img
-            class="deity-img"
-            src="${firstSrc}"
-            data-candidates="${encodedCandidates}"
-            data-cand-index="0"
-            alt="${altLabel}"
-            decoding="async"
-            onerror="
-              try {
-                const list = JSON.parse(decodeURIComponent(this.dataset.candidates || '[]'));
-                const nextIdx = (Number(this.dataset.candIndex || 0) + 1);
-                if (nextIdx < list.length) {
-                  this.dataset.candIndex = String(nextIdx);
-                  this.src = list[nextIdx];
-                }
-              } catch (_) {}
-            "
-          />
+          ${buildImgTag(stanza.templeImageBase, altLabel)}
         </div>
       </figure>
     `;
   }
 
-  return { render };
+  function renderIntroGallery(container, bases = ["images/image-1", "images/image-2"]) {
+    if (!container) return;
+    container.innerHTML = bases
+      .map(
+        (base, i) => `
+        <div class="intro-img-card">
+          ${buildImgTag(base, `Abirami Ambal ${i + 1}`, "intro-deity-img")}
+        </div>
+      `
+      )
+      .join("");
+  }
+
+  return { render, renderIntroGallery, buildImgTag };
 })();
