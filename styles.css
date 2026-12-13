@@ -900,3 +900,36 @@ html[data-theme="dark"] .intro-title {
   display: flex;
   justify-content: flex-end;
 }
+
+
+/* Expandable Story Toggle on Overview */
+.card-header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.6rem;
+}
+
+.card-header-flex h3 {
+  margin-bottom: 0;
+}
+
+.story-expand-btn {
+  padding: 0.3rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.story-expanded {
+  border-top: 1px dashed var(--divider-subtle);
+  margin-top: 0.75rem;
+  padding-top: 0.15rem;
+}
+
+.story-footer-action {
+  margin-top: 0.9rem;
+  display: flex;
+  justify-content: flex-end;
+}

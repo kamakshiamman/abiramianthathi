@@ -25,4 +25,3 @@ Standalone, mobile-friendly static web application for exploring **Abirami Antha
 ## GitHub Pages Hosting
 
 Push the project files to your GitHub Pages repository (such as `https://thunderbirdgit.github.io/abiramianthathi.github.io/`) with `index.html` at the root of the published branch/folder, and enable GitHub Pages under **Settings → Pages**.
-
