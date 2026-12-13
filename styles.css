@@ -339,7 +339,7 @@ html[data-theme="dark"] .stanza-pill {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   padding: 1.25rem;
-  min-height: 230px;
+  min-height: 205px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -655,7 +655,7 @@ html[data-theme="dark"] .footer-content a {
 
 .deity-frame {
   width: 100%;
-  max-width: 680px;
+  max-width: 540px;
   border-radius: 14px;
   overflow: hidden;
   border: 2px solid rgba(212, 160, 56, 0.55);
@@ -668,7 +668,7 @@ html[data-theme="dark"] .footer-content a {
   width: 100%;
   max-width: 100%;
   height: auto;
-  max-height: 430px;
+  max-height: 345px;
   object-fit: contain;
   margin: 0 auto;
 }
@@ -730,7 +730,7 @@ html[data-theme="dark"] .footer-content a {
 
   .visual-card {
     padding: 0.75rem;
-    min-height: 180px;
+    min-height: 165px;
   }
 
   .deity-frame {
@@ -738,7 +738,7 @@ html[data-theme="dark"] .footer-content a {
   }
 
   .deity-img {
-    max-height: 58vh;
+    max-height: 48vh;
   }
 
   .verse-card,
@@ -759,7 +759,7 @@ html[data-theme="dark"] .footer-content a {
 
 @media (max-width: 480px) {
   .deity-img {
-    max-height: 50vh;
+    max-height: 42vh;
   }
 
   .tamil-text {
@@ -860,12 +860,12 @@ html[data-theme="dark"] .intro-title {
 }
 
 .intro-deity-img {
-  max-height: 260px;
+  max-height: 220px;
 }
 
 @media (max-width: 768px) {
   .intro-deity-img {
-    max-height: 45vh;
+    max-height: 38vh;
   }
 }
 
@@ -932,4 +932,27 @@ html[data-theme="dark"] .intro-title {
   margin-top: 0.9rem;
   display: flex;
   justify-content: flex-end;
+}
+
+.tamil-porul-box {
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed var(--divider-subtle);
+}
+
+.porul-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-saffron);
+  margin-bottom: 0.35rem;
+}
+
+.tamil-porul-text {
+  font-family: 'Noto Sans Tamil', sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
 }

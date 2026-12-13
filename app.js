@@ -22,6 +22,7 @@
   const transliterationEl = document.getElementById("transliteration");
   const chainIndicatorEl = document.getElementById("chain-indicator");
   const englishMeaningEl = document.getElementById("english-meaning");
+  const tamilPorulEl = document.getElementById("tamil-porul");
   const glossaryListEl = document.getElementById("glossary-list");
   const esotericPanelEl = document.getElementById("esoteric-panel");
   const esotericTextEl = document.getElementById("esoteric-text");
@@ -145,6 +146,7 @@
 
     // Render Meaning, Glossary & Symbolic Insights
     englishMeaningEl.textContent = stanza.meaning;
+    if (tamilPorulEl) tamilPorulEl.textContent = stanza.tamilPorul || "";
     glossaryListEl.innerHTML = stanza.glossary
       .map(
         (item) => `

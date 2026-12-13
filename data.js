@@ -28,6 +28,7 @@ const ABIRAMI_DATA = [
       "Before contemplating pure cosmic energy (Shakti), consciousness invokes Ganesha—the principle of grounded stability and obstacle removal—ensuring mental coherence and focus.",
     visualType: "ganapathi",
     visualCaption: "Sacred Invocation: Golden Halo & Lotus Sanctuary of Ganapathi",
+    tamilPorul: "கொன்றைப்பூ மாலை அணியும் தில்லை வாழ் கூத்த பிரானுக்கும் சண்பகப்பூ மாலையணிந்து அவரின் இடப்பாகத்தில் அமைந்த உமையவளுக்கும் தோன்றிய மைந்தனே! கருநிறம் பொருந்திய கணபதியே! ஏழு உலகங்களையும் பெற்ற சிறப்பு மிக்க அன்னையின் பேரில் நான் தொடுக்கும் அபிராமி அந்தாதி என் நெஞ்சில் நிலைத்திருக்க அருளுவாயாக!",
     glossary: [
       { term: "கொன்றை (Konrai)", def: "Golden shower blossoms sacred to Lord Shiva" },
       { term: "அந்தாதி (Anthathi)", def: "Poetic garland where the end (antham) of one verse forms the beginning (aathi) of the next" },
@@ -61,6 +62,7 @@ const ABIRAMI_DATA = [
       "Dawn crimson light symbolizes primordial electromagnetic awakening—the transition from unmanifest stillness into vibrant luminous energy.",
     visualType: "crimson-dawn",
     visualCaption: "Uthikkinra Sengkathir: Divine Vermilion & Golden Dawn of Abirami",
+    tamilPorul: "உதிக்கின்ற செங்கதிரோனும் நெற்றியின் மையத்திலி டுகின்ற சிந்தூரத் திலகமும், ஞானம் கைவரப் பெற்றவர்களே மதிக்கின்ற மாணிக்கமும், மாதுளை மலரும், தாமரை மலரில் தோன்றிய இலக்குமி துதி செய்கின்ற மின்னற் கொடியும், மென் மணம் வீசும் குங்குமக் குழம்பும் ஆகிய அனைத்தையும் போன்ற தென்று நூல்கள் யாவும் பாராட்டிக் கூறும் திருமேனியைக் கொண்ட அபிராமி அன்னையே எனக்கு மேலான துணையாவாள்.",
     glossary: [
       { term: "செங்கதிர் (Sengkathir)", def: "Crimson rays of the rising morning sun" },
       { term: "மாதுளம்போது", def: "Bud of the pomegranate flower, glowing deep coral-red" },
@@ -94,6 +96,7 @@ const ABIRAMI_DATA = [
       "The sugarcane bow represents the mind, the flower arrows represent the five senses, while the noose (attraction) and goad (repulsion) govern universal binding and liberating forces.",
     visualType: "tripurasundari-emblems",
     visualCaption: "Tripurasundari's Sacred Attributes: Sugarcane Bow, Flower Arrows, Noose & Goad",
+    tamilPorul: "எங்களுக்கு உயிர்த்துணையும் நாங்கள் தொழுகின்ற தெய்வமும் எம்மையெல்லாம் ஈன்றெடுத்த அன்னையும், வேதமென் னும் விருட்சத்தின் கிளையும், அதன் முடிவிலுள்ள கொழுந்தும், கீழே பரவிப் பதிந்துள்ள அதன் வேரும் குளிர்ச்சி பொருந்தியவை யான மலரம்புகள், கரும்பு வில், மென்மைமிகு பாசாங்குசம் ஆகிய வற்றைத் திருக்கரத்தில் ஏந்தி நிற்கும் திரிபுரசுந்தரியே என்னும் உண்மையை நாங்கள் உணர்ந்து கொண்டோம்.",
     glossary: [
       { term: "சுருதிகள் (Suruthigal)", def: "The eternal revealed scriptures (Vedas)" },
       { term: "கருப்புச் சிலை", def: "Bow crafted from sweet sugarcane" },
@@ -127,6 +130,7 @@ const ABIRAMI_DATA = [
       "True knowledge ('marai') is direct inner resonance rather than mere intellectual accumulation, shifting alignment from entropy toward coherence.",
     visualType: "sacred-feet",
     visualCaption: "Thiruvaḍi: Radiant Lotus Feet of Divine Grace",
+    tamilPorul: "அருட்செல்வம் மிக்க திருவே! வேறெவரும் அறிய முடி யாத ரகசியத்தை நான் அறிந்து, அதன் காரணமாக உன் திருவடிக ளை அடைந்தேன். உன் அடியவர்களின் பெருமையை உணரத் தவ றிய நெஞ்சத்தின் காரணமாக நரகலோகத்தின் தொடர்பு கொண்ட மனிதரைக் கண்டு அஞ்சி விலகிக்கொண்டேன். இனி நீயே எனக்கு த் துணை.",
     glossary: [
       { term: "மறை (Marai)", def: "Subtle spiritual secret or Vedic mystery" },
       { term: "செறிந்தேன்", def: "Became deeply absorbed and united" },
@@ -160,6 +164,7 @@ const ABIRAMI_DATA = [
       "Shiva (static awareness) and Shakti (dynamic energy) represent the inseparable wave-particle duality of cosmic existence.",
     visualType: "ardhanari-elements",
     visualCaption: "Celestial Crescent, Ganga & Sacred Union of Shiva-Shakti",
+    tamilPorul: "மனிதர்களும் தேவர்களும் பெருமைமிக்க முனிவர் களும் வந்து தலை தாழ்த்தி நின்று வணங்கிப் போற்றும் செம்மையாகிய திருவடிகளையும் மெல்லியல்பும் கொண்ட கோமளவல்லி அன்னை யே! கொன்றைக் கண்ணியை அணிந்த சடா மகுடத்தின் மேல் பனியை உண்டாக்கும் சந்திரனையும், கங்கையையும் மற்றும் பாம் பையும் கொண்ட தூயோனாம் சிவபிரானும் நீயும் என் சிந்தையை விட்டு எந்நாளும் நீங்காமல் பொருந்தியிருப்பீர்களாக!",
     glossary: [
       { term: "கோமளம் (Kōmaḷam)", def: "Exquisite tenderness and youthful grace" },
       { term: "பகீரதி (Bagīrathi)", def: "The celestial river Ganges flowing from Shiva's locks" },
@@ -193,6 +198,7 @@ const ABIRAMI_DATA = [
       "Transmuting Halahala poison into Amrita mirrors high-energy transformation—converting destructive chaos into sustaining order.",
     visualType: "lotus-nectar",
     visualCaption: "Amrita Chalice & Blooming Golden Lotus of Manonmani",
+    tamilPorul: "அடியவர்களாகிய எங்களுக்குத் திருவருள் புரியும் திரி புரையும் தனங்களின் பாரம் தாங்காது வருந்தும் வஞ்சிக் கொடி யைப் போன்ற மெல்லிடையைக் கொண்ட மனோன்மணியும், நீள் சடைகொண்ட சிவபிரான் உண்ட நஞ்சைக் கழுத்தளவில் நிறுத்தி அமுதமாக்கிய அம்பிகையும், அழகிய தாமரை மலரின்மேல் அமர்ந்தருளும் சுந்தரியும், அந்தரியும் ஆன அபிராமி அன்னையின் பொன்னடி என் தலையின் மீது பொருந்தியுள்ளது. அதை நான் வணங்குகிறேன்.",
     glossary: [
       { term: "முப்புரை (Muppurai)", def: "Sovereign over the three states/worlds (Tripura)" },
       { term: "மனோன்மணி", def: "Jewel of the mind; higher transcendent consciousness" },
@@ -226,6 +232,7 @@ const ABIRAMI_DATA = [
       "Aligns thought (mantra), action (Agamic discipline), and surrender (crown) into a single resonant harmonic circuit.",
     visualType: "mantra-yantra",
     visualCaption: "Sacred Sri Yantra Geometry & Vermilion Mantra Radiance",
+    tamilPorul: "சிந்தூரத்தின் செந்நிறத்தையொத்த திருமேனியைக் கொண்ட அபிராமி அன்னையே! பொலிவுமிக்க பொன்னான உன் திருவடிகள் என்னும் அழகிய தாமரை மலர்கள் என் சிரசின் மேல் இருக்க, என் நெஞ்சினுள்ளே உன் அழகிய திருமந்திரச் சொல் நிலை பெற்றுள்ளது. உன்னையே வணங்கி நிற்கும் உன் அடியவ ர்களுடன் சேர்ந்து மீண்டும் மீண்டும் நான் பாராயணம் செய்து வருவது, உன் பெருமைகளைக் கூறும் மேலான நூல்களையே யாகும்.",
     glossary: [
       { term: "சிந்துர வண்ணம்", def: "Luminous vermilion-crimson hue" },
       { term: "திருமந்திரம்", def: "Sacred seed syllables (Sri Vidya mantra)" },
@@ -259,6 +266,7 @@ const ABIRAMI_DATA = [
       "The churning rod metaphor captures oscillatory kinetic agitation in samsara, resolved only when anchored to the invariant center.",
     visualType: "cosmic-churn",
     visualCaption: "Sacred Axis & Stillness Beyond the Cosmic Churn",
+    tamilPorul: "தாமரை மலரில் உறைகின்ற பிரமதேவனும், பிறைச் சந்திரனைச் சிரசில் தரித்த உன் பாதியாகிய சிவபிரானும், பாற் கடலில் பள்ளி கொண்ட திருமாலும், வணங்கி எந்நாளும் துதித்து மகிழும் செம்மைமிக்க திருவடிகளையும் செந்தூரத் திலகமணி ந்த திருமுகத்தையும் கொண்ட பேரழகுமிக்க அன்னையே! தயிர் கடையும் மத்தைப் போல, பிறவிக் கடலாம் சுழலில் சிக்கி அலை யாமல், ஒப்பற்ற பேரின் நிலைலை நான் அடையும்படி திரு வுள்ளம் கொண்டருள்வாயாக!",
     glossary: [
       { term: "ததி (Thathi)", def: "Curd being churned" },
       { term: "மத்து (Matthu)", def: "Wooden churning rod spinning back and forth" },
@@ -292,6 +300,7 @@ const ABIRAMI_DATA = [
       "Severing 'pasa-thodar' represents breaking inertial attachment loops through fierce, transformative clarity.",
     visualType: "mahishasuramardini",
     visualCaption: "Luminous Trishula & Victorious Grace of Devi",
+    tamilPorul: "என் தந்தையாம் ஈசனின் துணைவியான தேவியே! பேரழகு மிக்க அன்னையே! பாசமாம் தளைகளையெல்லாம் ஓடி வந்து அழிக்கும் சிந்தூர நிறம் கொண்டவள், மகிடன் என்னும் அசுரனின் சிரத்தின் மேல் நிற்கும் அந்தரி நீல நிறங்கொண்டவள், என்றும் அழிவில்லாத இளங்கன்னி, பிரமதேவனின் கபாலத் தைத் தாங்கும் திருக்கரத்தைக் கொண்டவள் ஆகிய அபிராமி அன்னையே! தாமரை மலரைப் போன்ற உன் அழகிய திருவடிகள் என் உள்ளத்தில் என்றென்றும் பொருந்தி நிற்கின்றன.",
     glossary: [
       { term: "பாசத்தொடர்", def: "Chain of worldly attachments and karmic bondage" },
       { term: "மகிடன் (Magiḍan)", def: "Mahishasura, symbolizing dense inertia and ego" },
@@ -325,6 +334,7 @@ const ABIRAMI_DATA = [
       "Nourishing the child with 'Jnana-paal' (milk of wisdom) signifies direct transmission of intuitive knowledge.",
     visualType: "jnana-grace",
     visualCaption: "Golden Cup of Jnana-Paal & Jasmine Radiance of Mother",
+    tamilPorul: "அன்னையே! என் தந்தையாம் சிவபிரானின் சிந்தையில் நீங்காது நிற்பனவும், திருவிழிகளில் காட்சி தருவனவும், அழகிய பொன் மலையாம் மேருவைப் போன்று பருத்தனவும், அழுத பிள்ளையான ஞானசம்பந்தப் பெருமானுக்குப் பாலூட்டியதுமான திருத்தனங்களும், அவற்றின்மேல் புரளும் முத்துமாலையும், சிவந்த திருக்கரத்திலுள்ள கரும்பு வில், மலர் அம்புகள் ஆகியன வும், மயிலிறகின் அடிப்பாகம் போன்ற அழகிய புன்னகையும் காட்டி, உன் முழுமையான திருக்கோலக் காட்சியை எனக்குக் காட்டியருள்க.",
     glossary: [
       { term: "கனகவெற்பு", def: "Golden Mount Meru" },
       { term: "பால் அழும் பிள்ளை", def: "Allusion to child-saint Thirugnanasambandar receiving divine milk" },
@@ -358,6 +368,7 @@ const ABIRAMI_DATA = [
       "Continuous awareness across all four physical postures dissolves the boundary between formal meditation and daily motion.",
     visualType: "four-postures",
     visualCaption: "Snow-Crowned Himalaya Peaks & Eternal Bliss of Uma",
+    tamilPorul: "எழுதாமல் கேட்கப்படுவது மட்டுமான வேதத்தில் பொருந் தக் கூடிய அரும் பொருளாயும், சிவபிரானின் திருவருள் வடிவ மாயும் விளங்கும் உமையன்னையே! நான் நின்றவாறும், இருந்தவாறும் படுத்தவாறும், நடந்தவாறும், தியானம் செய்வதும் உன்னை த்தான்; என்றென்றும் மறவாமல் வழிபடுவதும் உன்னு டைய திரு வடித் தாமரையையேதான்.",
     glossary: [
       { term: "எழுதாமறை", def: "The unwritten oral Vedas transmitted through sacred sound" },
       { term: "இமயத்து பிறந்தவள்", def: "Parvati/Uma, daughter of Himavan (the Himalayas)" },
