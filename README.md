@@ -1,5 +1,7 @@
 # Abirami Anthathi Visual Explorer
 
+Live Website: [https://kamakshiamman.github.io/abiramianthathi/](https://kamakshiamman.github.io/abiramianthathi/)
+
 Standalone, mobile-friendly static web application for exploring **Abirami Anthathi** (currently covering the **Introduction** view, **Kaappu**, and **Verses 1–10**, designed to scale toward all 100 verses).
 
 ## Features & Structure
@@ -14,14 +16,3 @@ Standalone, mobile-friendly static web application for exploring **Abirami Antha
 1. Extract the archive and make sure you `cd` into the folder containing `index.html` (not your home directory `~`):
    ```bash
    cd path/to/abirami-anthathi-explorer
-   ```
-2. Place your local images in `images/` and your `.mp3` files in `audio/` (`kaappu.mp3`, `verse-01.mp3`–`verse-10.mp3`).
-3. Start a local static server on port `4173`:
-   ```bash
-   python3 -m http.server 4173
-   ```
-4. Open **http://localhost:4173** in your browser (and use a hard refresh `Ctrl+Shift+R` / `Cmd+Shift+R` after updates).
-
-## GitHub Pages Hosting
-
-Push the project files to your GitHub Pages repository (such as `https://thunderbirdgit.github.io/abiramianthathi.github.io/`) with `index.html` at the root of the published branch/folder, and enable GitHub Pages under **Settings → Pages**.
