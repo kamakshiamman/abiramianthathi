@@ -16,3 +16,12 @@ Standalone, mobile-friendly static web application for exploring **Abirami Antha
 1. Extract the archive and make sure you `cd` into the folder containing `index.html` (not your home directory `~`):
    ```bash
    cd path/to/abirami-anthathi-explorer
+   ```
+2. Place your local images in `images/` and your `.mp3` files in `audio/` (`kaappu.mp3`, `verse-01.mp3`–`verse-10.mp3`).
+3. Start a local static server on port `4173`:
+   ```bash
+   python3 -m http.server 4173
+   ```
+4. Open **http://localhost:4173** in your browser (and use a hard refresh `Ctrl+Shift+R` / `Cmd+Shift+R` after updates).
+
+<img width="1323" height="789" alt="image" src="https://github.com/user-attachments/assets/35941a68-f9ab-4cc5-ac37-e28f270f96de" />
