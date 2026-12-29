@@ -1,11 +1,25 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-INPUT_FILE="kaappu.mp3"
+INPUT_FILE="abhirami-anthadi-51-to-60.mp3"
 OUTPUT_DIR="abhirami_split"
 mkdir -p "$OUTPUT_DIR"
 
 # Format: "filename|start_time|end_time"
+SEGMENTS=(
+  "verse-51|00:00:00|00:00:16.900"
+)
+
+for item in "${SEGMENTS[@]}"; do
+  IFS='|' read -r name start end <<< "$item"
+  out_file="${OUTPUT_DIR}/${name}.mp3"
+  ffmpeg -nostdin -y -i "$INPUT_FILE" -ss "$start" -to "$end" -c copy "$out_file"
+  echo "Created: $out_file"
+done
+
+
+: '
+INPUT_FILE="kaappu.mp3"
 SEGMENTS=(
   "kaappu|00:00:00|00:00:20"
   "verse-01|00:00:20|00:00:38"
@@ -20,10 +34,58 @@ SEGMENTS=(
   "verse-10|00:03:07.950|00:03:26"
 )
 
-for item in "${SEGMENTS[@]}"; do
-  IFS='|' read -r name start end <<< "$item"
-  out_file="${OUTPUT_DIR}/${name}.mp3"
-  ffmpeg -nostdin -y -i "$INPUT_FILE" -ss "$start" -to "$end" -c copy "$out_file"
-  echo "Created: $out_file"
-done
+INPUT_FILE="abhirami-anthadi-11-to-20.mp3"
+ "verse-11|00:00:00|00:00:17.500"
+  "verse-12|00:00:17.510|00:00:35.500"
+  "verse-13|00:00:35.510|00:00:53.100"
+  "verse-14|00:00:53.200|00:01:11.400"
+  "verse-15|00:01:11.500|00:01:28.950"
+  "verse-16|00:01:29.000|00:01:46.500"
+  "verse-17|00:01:46.600|00:02:04.500"
+  "verse-18|00:02:04.520|00:02:23.700"
+  "verse-19|00:02:23.750|00:02:41.600"
+  "verse-20|00:02:41.650|00:03:00.500"
 
+INPUT_FILE="abhirami-anthadi-21-to-30.mp3"
+  "verse-21|00:00:00|00:00:19.100"
+  "verse-22|00:00:19.200|00:00:37.900"
+  "verse-23|00:00:38|00:00:57.500"
+  "verse-24|00:00:57.600|00:01:14.500"
+  "verse-25|00:01:14.900|00:01:33.500"
+  "verse-26|00:01:33.550|00:01:50.500"
+  "verse-27|00:01:50.550|00:02:07.950"
+  "verse-28|00:02:08.000|00:02:25.100"
+  "verse-29|00:02:25.200|00:02:42.100"
+  "verse-30|00:02:42.200|00:03:01.900"
+
+INPUT_FILE="abhirami-anthadi-31-to-40.mp3"
+
+# Format: "filename|start_time|end_time"
+SEGMENTS=(
+  "verse-31|00:00:00|00:00:19.000"
+  "verse-32|00:00:19.200|00:00:37.500"
+  "verse-33|00:00:37.600|00:00:57.100"
+  "verse-34|00:00:57.200|00:01:15.200"
+  "verse-35|00:01:15.300|00:01:33.500"
+  "verse-36|00:01:33.600|00:01:52.400"
+  "verse-37|00:01:52.500|00:02:08.200"
+  "verse-38|00:02:08.500|00:02:25.400"
+  "verse-39|00:02:25.500|00:02:44.200"
+  "verse-40|00:02:25.500|00:03:02.500"
+
+INPUT_FILE="abhirami-anthadi-41-to-50.mp3"
+
+# Format: "filename|start_time|end_time"
+SEGMENTS=(
+  "verse-41|00:00:00|00:00:16.900"
+  "verse-42|00:00:16.950|00:00:33.200"
+  "verse-43|00:00:33.300|00:00:52.700"
+  "verse-44|00:00:52.900|00:01:11.400"
+  "verse-45|00:01:11.600|00:01:28.900"
+  "verse-46|00:01:29.000|00:01:46.900"
+  "verse-47|00:01:47.000|00:02:03.000"
+  "verse-48|00:02:03.100|00:02:22.200"
+  "verse-49|00:02:22.300|00:02:41.500"
+  "verse-50|00:02:41.700|00:03:02.500"
+)
+# '
