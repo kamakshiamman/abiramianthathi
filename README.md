@@ -24,4 +24,6 @@ Standalone, mobile-friendly static web application for exploring **Abirami Antha
    ```
 4. Open **http://localhost:4173** in your browser (and use a hard refresh `Ctrl+Shift+R` / `Cmd+Shift+R` after updates).
 
-<img width="1323" height="789" alt="image" src="https://github.com/user-attachments/assets/35941a68-f9ab-4cc5-ac37-e28f270f96de" />
+## GitHub Pages Hosting
+
+Push the project files to your GitHub Pages repository (such as `https://thunderbirdgit.github.io/abiramianthathi.github.io/`) with `index.html` at the root of the published branch/folder, and enable GitHub Pages under **Settings → Pages**.
