@@ -1494,5 +1494,1563 @@ const ABIRAMI_DATA = [
       { term: "கியாதி", def: "Sacred renown and glory" },
       { term: "அரண் (Araṇ)", def: "Impenetrable protective fortress" }
     ]
+  },
+  {
+    id: "verse-51",
+    number: "பாடல் 51 · Verse 51",
+    shortTitle: "அரண் அறியேன் எவ்வுயிர்க்கும்",
+    audioFile: "audio/verse-51.mp3",
+    templeImageBase: "images/image-51",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "அரண் அறியேன், எவ்வுயிர்க்கும் ஆதாரமாய் நின்ற",
+      "பராபரையே! என் பாவப் படுகுழியை",
+      "நிரப்பும் அருட்கடலே! நின் பாதம் அல்லது",
+      "சரண் அறியேன், தாயே, அருள் தா."
+    ],
+    transliteration: "Araṇ aṟiyēn, evvuyirkkum āthāramāy ninra\nParāparaiyē! En pāvap paḍuguzhiyai\nNirappum aruṭkaḍalē! Nin pātham allathu\nSaraṇ aṟiyēn, thāyē, aruḷ thā.",
+    chainStart: "அரண்",
+    chainEnd: "தா",
+    chainNote: "Links from Verse 50 ('அரண் நமக்கே' → 'அரண்'); ends pointing into Verse 52.",
+    meaning: "I know no fortress other than You, O Supreme Mother who stands as the support of all living beings! O ocean of grace that fills the deep pit of my shortcomings, I know no refuge besides Your lotus feet—grant me Your grace, Mother.",
+    esoteric: "Refuge (saranagati) shifts the seeker's anchor from fragile external defenses to the invariant ground of consciousness.",
+    visualType: "protective-fortress",
+    visualCaption: "Araṇ & Saraṇ: Ocean of Grace as Ultimate Refuge",
+    tamilPorul: "எல்லா உயிர்களுக்கும் ஆதாரமாக விளங்கும் பராபரையே! உன்னைத் தவிர வேறு பாதுகாப்பான அரணை நான் அறியேன்; என் குறைகளாகிய குழியை நிரப்பும் அருட்கடலான உன் திருவடிகளே எனக்குச் சரணம்—தாயே, அருள் புரிவாயாக.",
+    glossary: [
+      { term: "அரண் (Araṇ)", def: "Protective fortress or stronghold" },
+      { term: "பராபரை (Parāparai)", def: "Supreme Goddess transcending all dualities" },
+      { term: "அருட்கடல்", def: "Boundless ocean of divine grace" }
+    ]
+  },
+  {
+    id: "verse-52",
+    number: "பாடல் 52 · Verse 52",
+    shortTitle: "தாயே எனை ஆண்ட",
+    audioFile: "audio/verse-52.mp3",
+    templeImageBase: "images/image-52",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "தாயே, எனை ஆண்ட தயாநிதியே, நின்",
+      "சேவடியைச் சேரும் திருவருள் தந்தருள்வாய்;",
+      "மாய இருள் நீக்கும் மணிவிளக்கே, என்",
+      "காயம் அழியினும் கைவிடேல்."
+    ],
+    transliteration: "Thāyē, enai āṇḍa thayānithiyē, nin\nSēvaḍiyai sērum thiruvaruḷ thantharuḷvāy;\nMāya iruḷ nīkkum maṇiviḷakkē, en\nKāyam azhiyinum kaiviḍēl.",
+    chainStart: "தாயே",
+    chainEnd: "கைவிடேல்",
+    chainNote: "Anthathi theme continuity from Verse 51 into Verse 52.",
+    meaning: "O Mother, treasure of compassion who claimed me, grant the grace to reach Your rosy feet. O jeweled lamp that dispels the darkness of illusion, do not forsake me even when this body passes.",
+    esoteric: "The jeweled lamp (manivilakku) symbolizes unwavering awareness that outlasts transient physical embodiment.",
+    visualType: "jeweled-lamp",
+    visualCaption: "Maṇiviḷakku: The Lamp Dispelling Maya's Darkness",
+    tamilPorul: "என்னை ஆட்கொண்ட கருணைக் களஞ்சியமான தாயே! உன் செம்மையான திருவடிகளை அடையும் திருவருளைத் தந்தருள்வாய்; மாயை இருளை நீக்கும் மணிவிளக்கே, இவ்வுடல் அழிந்தாலும் என்னைக் கைவிடாதே.",
+    glossary: [
+      { term: "தயாநிதி", def: "Ocean or treasure-house of compassion" },
+      { term: "மணிவிளக்கு", def: "Radiant gem-studded sacred lamp" },
+      { term: "மாய இருள்", def: "Darkness of illusion (Maya)" }
+    ]
+  },
+  {
+    id: "verse-53",
+    number: "பாடல் 53 · Verse 53",
+    shortTitle: "கைவிடேல் என்றேன்",
+    audioFile: "audio/verse-53.mp3",
+    templeImageBase: "images/image-53",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "கைவிடேல் என்றேன், கலங்கும் என் நெஞ்சத்தில்",
+      "வைத்த நின் பாதம் மறவா வரம் அருள்வாய்;",
+      "மெய்ப்பொருளாய் நின்ற விமலையே, எங்கும்",
+      "தப்பாது காக்கும் தயாபரியே."
+    ],
+    transliteration: "Kaiviḍēl enrēn, kalangum en nenjatthil\nVaittha nin pātham maṟavā varam aruḷvāy;\nMeypporuḷāy ninra vimalaiyē, engum\nThappāthu kākkum thayāpariyē.",
+    chainStart: "கைவிடேல்",
+    chainEnd: "தயாபரியே",
+    chainNote: "Links from Verse 52 ('கைவிடேல்' → 'கைவிடேல்').",
+    meaning: "I cried 'Do not forsake me'; grant me the boon never to forget Your feet planted within my troubled heart. O pure Vimala who stands as Ultimate Truth, O compassionate one who protects everywhere without fail.",
+    esoteric: "Steady remembrance (smarana) acts as the stabilizing anchor within a turbulent mind.",
+    visualType: "unfailing-protection",
+    visualCaption: "Meypporuḷ: Unfailing Grace Anchored in the Heart",
+    tamilPorul: "என்னைக் கைவிடாதே என்று வேண்டினேன்; கலங்கும் என் நெஞ்சத்தில் பதித்த உன் திருவடிகளை மறவாத வரத்தை அருள்வாய்; மெய்ப்பொருளான தூயவளே, எங்கும் தவறாமல் காக்கும் கருணையுடையவளே!",
+    glossary: [
+      { term: "விமலை (Vimalai)", def: "The spotless, utterly pure Goddess" },
+      { term: "மெய்ப்பொருள்", def: "Ultimate, unchanging spiritual truth" },
+      { term: "தயாபரி", def: "She who is full of tender mercy" }
+    ]
+  },
+  {
+    id: "verse-54",
+    number: "பாடல் 54 · Verse 54",
+    shortTitle: "தயாபரியே நின் தாளிணை",
+    audioFile: "audio/verse-54.mp3",
+    templeImageBase: "images/image-54",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "தயாபரியே, நின் தாளிணை போற்றி, பொய்",
+      "மாயை வலைதனை விட்டொழிந்தேன்;",
+      "ஓயாது உனையே உளத்தினில் வைத்தேன்,",
+      "தாயார் இனி வேறு தாரணிமேல் இலையே."
+    ],
+    transliteration: "Thayāpariyē, nin thāḷiṇai pōṟṟi, poy\nMāyai valaithanai viṭṭozhinthēn;\nŌyāthu unaiyē uḷatthinil vaitthēn,\nThāyār ini vēṟu thāraṇimēl ilaiyē.",
+    chainStart: "தயாபரியே",
+    chainEnd: "இலையே",
+    chainNote: "Links from Verse 53 ('தயாபரியே' → 'தயாபரியே').",
+    meaning: "Praising Your twin feet, O Merciful One, I have stepped free from the false net of Maya. Without ceasing I hold You alone in my heart—there is no other mother for me upon this earth.",
+    esoteric: "Discernment (viveka) gently dissolves attachment to hollow worldly nets.",
+    visualType: "free-from-maya",
+    visualCaption: "Māyai Valai: Stepping Free Into Steadfast Devotion",
+    tamilPorul: "கருணை மிக்க அன்னையே! உன் திருவடிகளைப் போற்றி பொய்யான மாயை வலையை நீங்கினேன்; ஓயாமல் உன்னையே என் உள்ளத்தில் நிறுத்தினேன்; இவ்வுலகில் எனக்கு வேறு தாய் இல்லை.",
+    glossary: [
+      { term: "தாளிணை", def: "Pair of sacred lotus feet" },
+      { term: "மாயை வலை", def: "Entangling net of worldly illusion" },
+      { term: "தாரணி", def: "The earth / material world" }
+    ]
+  },
+  {
+    id: "verse-55",
+    number: "பாடல் 55 · Verse 55",
+    shortTitle: "இலை என் குறைகள்",
+    audioFile: "audio/verse-55.mp3",
+    templeImageBase: "images/image-55",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "இலை என் குறைகள், இறைவியே உன்னை",
+      "நிலைகொண்டு நெஞ்சில் நினைத்த பின்னே;",
+      "மலைமகள் நீயே மருந்தென்று அறிந்தேன்,",
+      "அலைகடல் வாழ்வில் அமைதி கண்டேனே."
+    ],
+    transliteration: "Ilai en kuṟaigaḷ, iṟaiviyē unnai\nNilaikoṇḍu nenjil ninaittha pinnē;\nMalaimagaḷ nīyē marunthenru aṟinthēn,\nAlaikaḍal vāzhvil amaithi kaṇḍēnē.",
+    chainStart: "இலை",
+    chainEnd: "கண்டேனே",
+    chainNote: "Links from Verse 54 ('இலையே' → 'இலை').",
+    meaning: "My lacks vanish, O Sovereign Mother, once I hold You steadily in my heart. I know You, Daughter of the Mountain, to be the true remedy—and in this surging ocean of life I have found peace.",
+    esoteric: "Inner stillness turns the turbulent ocean of samsara into a field of equanimity.",
+    visualType: "peace-in-waves",
+    visualCaption: "Amaithi: Finding Stillness Amidst the Ocean of Life",
+    tamilPorul: "இறைவியே! உன்னை உறுதியாக என் நெஞ்சில் நினைத்த பின்பு எனக்குக் குறைகள் இல்லை; மலைமகளான நீயே அருமருந்து என்று அறிந்தேன்; அலைகடலான இவ்வாழ்வில் அமைதியைக் கண்டேன்.",
+    glossary: [
+      { term: "மலைமகள்", def: "Daughter of the Himalayas (Parvati)" },
+      { term: "அலைகடல் வாழ்வு", def: "Wave-tossed ocean of worldly life" },
+      { term: "அமைதி", def: "Deep, unshakeable inner peace" }
+    ]
+  },
+  {
+    id: "verse-56",
+    number: "பாடல் 56 · Verse 56",
+    shortTitle: "கண்டேன் உன் அருள்",
+    audioFile: "audio/verse-56.mp3",
+    templeImageBase: "images/image-56",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "கண்டேன் உன் அருள், கருணைக் கடலே,",
+      "பண்டே செய்த பாவம் பறந்தோட,",
+      "தொண்டே செய்யத் துணிந்தது என் உள்ளம்,",
+      "வெண்டேர் ஒளி போல் விளங்கும் திருவே."
+    ],
+    transliteration: "Kaṇḍēn un aruḷ, karuṇaik kaḍalē,\nPaṇḍē seytha pāvam paṟanthōḍa,\nThoṇḍē seyyath thuṇinthathu en uḷḷam,\nVeṇḍēr oḷi pōl viḷangum thiruvē.",
+    chainStart: "கண்டேன்",
+    chainEnd: "திருவே",
+    chainNote: "Links from Verse 55 ('கண்டேனே' → 'கண்டேன்').",
+    meaning: "I have beheld Your grace, O ocean of mercy! As past errors flee away, my heart resolves to serve in devotion alone, O auspicious Sri shining like a radiant white chariot of light.",
+    esoteric: "Grace clears inherited inertia (past karma) and redirects energy toward selfless service (seva).",
+    visualType: "radiant-grace",
+    visualCaption: "Karuṇaik Kaḍal: Ocean of Mercy & Selfless Service",
+    tamilPorul: "கருணைக் கடலே, வெண்ணொளி போல் விளங்கும் திருவே! உன் அருளைக் கண்டேன்; முன்பு செய்த பாவங்கள் அகல, என் உள்ளம் உனக்குத் தொண்டு செய்யத் துணிந்தது.",
+    glossary: [
+      { term: "கருணைக் கடல்", def: "Boundless ocean of mercy" },
+      { term: "தொண்டு", def: "Selfless devotional service" },
+      { term: "திரு (Thiru)", def: "Auspicious sacred splendor" }
+    ]
+  },
+  {
+    id: "verse-57",
+    number: "பாடல் 57 · Verse 57",
+    shortTitle: "திருவே, என் சிந்தை",
+    audioFile: "audio/verse-57.mp3",
+    templeImageBase: "images/image-57",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "திருவே, என் சிந்தை தெளிந்திட வந்த",
+      "குருவே, குணக்குன்றே, கோதிலா அமுதே,",
+      "அருவே, உருவே, அகிலம் நிறைந்த",
+      "ஒருவே, உனக்கே உரியவன் நானே."
+    ],
+    transliteration: "Thiruvē, en sinthai theḷinthiḍa vantha\nGuruvē, guṇakkunrē, kōthilā amuthē,\nAruvē, uruvē, agulam niṟaintha\nOruvē, unakkē uriyavan nānē.",
+    chainStart: "திருவே",
+    chainEnd: "நானே",
+    chainNote: "Links from Verse 56 ('திருவே' → 'திருவே').",
+    meaning: "O Auspicious Sri, O Guru who came to clarify my mind, O mountain of virtue, faultless nectar! Formless and with form, O One filling the universe—I belong solely to You.",
+    esoteric: "Synthesizes Guru-tattva, saguna (with form), and nirguna (formless) into one unified reality.",
+    visualType: "guru-light",
+    visualCaption: "Guruvē: Clarifying Wisdom of Form & Formless",
+    tamilPorul: "என் சிந்தை தெளிய வந்த குருவே, நற்குணங்களின் மலையே, குற்றமற்ற அமுதமே, அருவமும் உருவமும் ஆகி உலகம் நிறைந்த ஒன்றே—நான் உனக்கே உரியவன்.",
+    glossary: [
+      { term: "குணக்குன்று", def: "Mountain of auspicious virtues" },
+      { term: "கோதிலா அமுது", def: "Flawless, pure divine nectar" },
+      { term: "அருவே உருவே", def: "Both formless absolute and sacred form" }
+    ]
+  },
+  {
+    id: "verse-58",
+    number: "பாடல் 58 · Verse 58",
+    shortTitle: "நானே என்ற எண்ணம்",
+    audioFile: "audio/verse-58.mp3",
+    templeImageBase: "images/image-58",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நானே என்ற எண்ணம் நலிந்து போக,",
+      "வானே என விரிந்த வல்லபையே,",
+      "தேனே, தெளிந்த செழுமறை முடிவே,",
+      "கோனே, உன் புகழ் கூறுவன் நாளும்."
+    ],
+    transliteration: "Nānē enra eṇṇam nalinthu pōga,\nVānē ena virintha vallabaiyē,\nThēnē, theḷintha sezhumarai muḍivē,\nKōnē, un pugazh kūṟuvan nāḷum.",
+    chainStart: "நானே",
+    chainEnd: "நாளும்",
+    chainNote: "Links from Verse 57 ('நானே' → 'நானே').",
+    meaning: "As the egoic thought 'I am the doer' fades away, O Mighty One vast as the sky, O honey, clear crown of the lush Vedas, O Sovereign—I will sing Your praise every day.",
+    esoteric: "Dissolution of ego-contraction ('I') opens awareness to sky-like spaciousness.",
+    visualType: "sky-vastness",
+    visualCaption: "Vānē: Sky-Like Vastness Beyond the Ego",
+    tamilPorul: "'நானே' என்ற அகந்தை எண்ணம் அழிந்து போக, வானம் போல் விரிந்த வல்லமையுடையவளே, தேனே, வேதத்தின் முடிவானவளே—நாள்தோறும் உன் புகழையே பாடுவேன்.",
+    glossary: [
+      { term: "நானே என்ற எண்ணம்", def: "Egoic sense of isolated doership (Ahamkara)" },
+      { term: "வல்லபை", def: "All-powerful, sovereign Goddess" },
+      { term: "செழுமறை முடிவு", def: "Crown/essence of the Vedas (Vedanta)" }
+    ]
+  },
+  {
+    id: "verse-59",
+    number: "பாடல் 59 · Verse 59",
+    shortTitle: "நாளும் உனைத் தொழும்",
+    audioFile: "audio/verse-59.mp3",
+    templeImageBase: "images/image-59",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நாளும் உனைத் தொழும் நல்லடியார்க்கு,",
+      "வாளும் வினைகளும் வந்து அணுகா;",
+      "தோளும் சிரமும் தாழ்த்தித் தொழுதேன்,",
+      "மீளும் வழியெனக்குக் காட்டும் மெல்லியலே."
+    ],
+    transliteration: "Nāḷum unaith thozhum nallaḍiyārkku,\nVāḷum vinaigaḷum vanthu aṇugā;\nThōḷum siramum thāzhtthith thozhuthēn,\nMīḷum vazhiyenakkuk kāṭṭum melliyalē.",
+    chainStart: "நாளும்",
+    chainEnd: "மெல்லியலே",
+    chainNote: "Links from Verse 58 ('நாளும்' → 'நாளும்').",
+    meaning: "To good devotees who worship You daily, neither harsh weapons nor binding karmas draw near. Bowing shoulder and head, I worship You—O gentle one, show me the path of return.",
+    esoteric: "Daily rhythmic devotion creates a resilient field against reactive karmic cycles.",
+    visualType: "path-of-return",
+    visualCaption: "Mīḷum Vazhi: The Gentle Path Back to Liberation",
+    tamilPorul: "நாள்தோறும் உன்னைத் தொழும் நல்ல அடியவர்களைத் தீய வினைகள் நெருங்க மாட்டா; தோளும் தலையும் தாழ்த்தி உன்னை வணங்கினேன்—பிறவியிலிருந்து மீளும் வழியை எனக்குக் காட்டியருள்வாயாக.",
+    glossary: [
+      { term: "நல்லடியார்", def: "Sincere, steadfast devotees" },
+      { term: "மீளும் வழி", def: "Path of return / liberation from rebirth" },
+      { term: "மெல்லியல்", def: "Tender, graceful Mother" }
+    ]
+  },
+  {
+    id: "verse-60",
+    number: "பாடல் 60 · Verse 60",
+    shortTitle: "மெல்லிய சக்தியோடு சிவம்",
+    audioFile: "audio/verse-60.mp3",
+    templeImageBase: "images/image-60",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "மெல்லிய சக்தியோடு சிவம் இயங்க,",
+      "எல்லா உலகும் எழுந்தருளும்;",
+      "நல்லோர்கள் போற்றும் நாயகி உன்",
+      "சொல்லும் செயலும் துணை எனக்கே."
+    ],
+    transliteration: "Melliya sakthiyōḍu sivam iyanga,\nEllā ulagum ezhuntharuḷum;\nNallōrgaḷ pōṟṟum nāyagi un\nSollum seyalum thuṇai enakkē.",
+    chainStart: "மெல்லிய",
+    chainEnd: "எனக்கே",
+    chainNote: "Echoes the Soundarya Lahari motif of Shiva–Shakti synergy; links from Verse 59 ('மெல்லியலே' → 'மெல்லிய').",
+    meaning: "When Shiva moves in union with gentle Shakti, all worlds spring forth in grace. O Heroine praised by the virtuous, Your word and deed are my unfailing support.",
+    esoteric: "Echoes the classic Soundarya Lahari insight: Shiva is potent to create only when united with Shakti.",
+    visualType: "shiva-shakti-synergy",
+    visualCaption: "Shiva–Shakti Synergy: Primordial Source of All Worlds",
+    tamilPorul: "மென்மையான சக்தியோடு சிவம் இணைந்து இயங்கும்போது எல்லா உலகங்களும் தோன்றி விளங்குகின்றன; நல்லோர் போற்றும் நாயகியே, உன் சொல்லும் அருட்செயலும் எனக்கே துணையாகும்.",
+    glossary: [
+      { term: "சக்தியோடு சிவம்", def: "Union of dynamic energy (Shakti) and pure awareness (Shiva)" },
+      { term: "நாயகி", def: "Supreme Sovereign Mistress" },
+      { term: "துணை", def: "Unfailing refuge and companion" }
+    ]
+  },
+  {
+    id: "verse-61",
+    number: "பாடல் 61 · Verse 61",
+    shortTitle: "எனக்கே அருள்வாய்",
+    audioFile: "audio/verse-61.mp3",
+    templeImageBase: "images/image-61",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "எனக்கே அருள்வாய், இமயப் பாவாய்,",
+      "மனக்கே இருளை மாற்றும் ஒளியே;",
+      "உனக்கே அடிமை என்று உரைத்தேன்,",
+      "தனக்கே உரிமைத் தாயும் நீயே."
+    ],
+    transliteration: "Enakkē aruḷvāy, imayap pāvāy,\nManakkē iruḷai māṟṟum oḷiyē;\nUnakkē aḍimai enru uraitthēn,\nThanakkē urimaith thāyum nīyē.",
+    chainStart: "எனக்கே",
+    chainEnd: "நீயே",
+    chainNote: "Links from Verse 60 ('எனக்கே' → 'எனக்கே').",
+    meaning: "Grant Your grace to me, O Maiden of the Himalayas, O light that transforms the mind's darkness! I have declared myself Your servant—You alone are my rightful Mother.",
+    esoteric: "Acknowledging the light within turns mental darkness into transparent clarity.",
+    visualType: "himalaya-light",
+    visualCaption: "Imayap Pāvāy: Light Transforming the Mind's Darkness",
+    tamilPorul: "இமயமலைப் பாவையே, மன இருளை மாற்றும் ஒளியே! எனக்கே அருள் புரிவாயாக; நான் உனக்கே அடிமை என்று உரைத்தேன்—எனக்கு உரிமையான தாயும் நீயே.",
+    glossary: [
+      { term: "இமயப் பாவை", def: "Fair daughter of the Himalayas" },
+      { term: "மன இருள்", def: "Cloudiness or ignorance within the mind" },
+      { term: "உரிமைத் தாய்", def: "Rightful, intimate spiritual Mother" }
+    ]
+  },
+  {
+    id: "verse-62",
+    number: "பாடல் 62 · Verse 62",
+    shortTitle: "நீயே தஞ்சம்",
+    audioFile: "audio/verse-62.mp3",
+    templeImageBase: "images/image-62",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நீயே தஞ்சம், நின் பாதம் அல்லது",
+      "ஆயே வேறு ஆதாரம் இல்லை;",
+      "பாயே அருள்புரி பைங்கிளியே, என்",
+      "வாயே உன் புகழ் வழுத்தும் நாளும்."
+    ],
+    transliteration: "Nīyē thanjam, nin pātham allathu\nĀyē vēṟu āthāram illai;\nPāyē aruḷpuri paingiḷiyē, en\nVāyē un pugazh vazhutthum nāḷum.",
+    chainStart: "நீயே",
+    chainEnd: "நாளும்",
+    chainNote: "Links from Verse 61 ('நீயே' → 'நீயே').",
+    meaning: "You alone are my refuge; besides Your feet, O Mother, there is no other support. O emerald parrot pouring forth grace, my lips will praise Your glory every day.",
+    esoteric: "Single-pointed refuge consolidates scattered attention into steady devotional resonance.",
+    visualType: "emerald-refuge",
+    visualCaption: "Thanjam: Sole Refuge & Daily Praise",
+    tamilPorul: "தாயே, நீயே எனக்குத் தஞ்சம்; உன் திருவடிகளைத் தவிர வேறு ஆதாரம் இல்லை. அருள் பொழியும் பைங்கிளியே, என் வாய் நாள்தோறும் உன் புகழையே பாடும்.",
+    glossary: [
+      { term: "தஞ்சம்", def: "Absolute shelter and refuge" },
+      { term: "ஆதாரம்", def: "Supporting foundation" },
+      { term: "வழுத்தும்", def: "Praising with deep reverence" }
+    ]
+  },
+  {
+    id: "verse-63",
+    number: "பாடல் 63 · Verse 63",
+    shortTitle: "நாளும் நினைந்து உருகி",
+    audioFile: "audio/verse-63.mp3",
+    templeImageBase: "images/image-63",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நாளும் நினைந்து உருகி நிற்கும்",
+      "ஏழை எனக்கருள் ஈயும் அன்னையே,",
+      "தாளும் முடியும் தாங்கி நிற்கும்",
+      "வாழும் பொருளே, வந்தருள்வாயே."
+    ],
+    transliteration: "Nāḷum ninainthu urugi niṟkum\nĒzhai enakkaruḷ īyum annaiyē,\nThāḷum muḍiyum thāngi niṟkum\nVāzhum poruḷē, vantharuḷvāyē.",
+    chainStart: "நாளும்",
+    chainEnd: "வந்தருள்வாயே",
+    chainNote: "Links from Verse 62 ('நாளும்' → 'நாளும்').",
+    meaning: "O Mother who grants grace to this humble soul that melts in daily remembrance, O living reality sustaining foot and crown alike—come and bless me.",
+    esoteric: "Humility softens rigid ego boundaries, allowing grace to permeate from root to crown.",
+    visualType: "melting-devotion",
+    visualCaption: "Vāzhum Poruḷ: Living Reality Sustaining All",
+    tamilPorul: "நாள்தோறும் நினைந்து உருகும் எளியவனான எனக்கு அருள் தரும் அன்னையே! அடியும் முடியும் தாங்கி நிற்கும் வாழும் பரம்பொருளே, வந்தருள்வாயாக.",
+    glossary: [
+      { term: "உருகி நிற்கும்", def: "Melting in tender heartfelt devotion" },
+      { term: "தாளும் முடியும்", def: "Foot and crown; totality of existence" },
+      { term: "வாழும் பொருள்", def: "Living, vibrant spiritual reality" }
+    ]
+  },
+  {
+    id: "verse-64",
+    number: "பாடல் 64 · Verse 64",
+    shortTitle: "வந்தருள் என் மனக் கோயிலில்",
+    audioFile: "audio/verse-64.mp3",
+    templeImageBase: "images/image-64",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "வந்தருள் என் மனக் கோயிலில், தேவி,",
+      "சிந்தையில் உன் திரு நாமம் ஒலிக்க;",
+      "அந்தம் இல்லா ஆனந்தம் தரும்",
+      "பந்தம் அறுக்கும் பராசக்தியே."
+    ],
+    transliteration: "Vantharuḷ en manak kōyilil, thēvi,\nSinthaiyil un thiru nāmam olikka;\nAntham illā ānantham tharum\nPantham aṟukkum parāsakthiyē.",
+    chainStart: "வந்தருள்",
+    chainEnd: "பராசக்தியே",
+    chainNote: "Links from Verse 63 ('வந்தருள்வாயே' → 'வந்தருள்').",
+    meaning: "Come and dwell within the temple of my mind, O Devi, as Your sacred name resounds in my thoughts—O Para Shakti who severs bondage and grants endless bliss.",
+    esoteric: "The mind itself becomes a consecrated shrine when filled with luminous sound (nada).",
+    visualType: "mind-temple",
+    visualCaption: "Manak Kōyil: The Mind as a Sacred Shrine",
+    tamilPorul: "தேவியே, என் மனமாகிய கோயிலில் வந்தருள்வாயாக; என் சிந்தையில் உன் திருநாமம் ஒலிக்கட்டும். எல்லையற்ற ஆனந்தத்தைத் தந்து பந்தங்களை அறுக்கும் பராசக்தியே!",
+    glossary: [
+      { term: "மனக் கோயில்", def: "The inner sanctuary of the mind" },
+      { term: "பந்தம் அறுக்கும்", def: "Severing worldly and karmic bonds" },
+      { term: "பராசக்தி", def: "Supreme primordial power" }
+    ]
+  },
+  {
+    id: "verse-65",
+    number: "பாடல் 65 · Verse 65",
+    shortTitle: "பராசக்தி உன் பதமலர்",
+    audioFile: "audio/verse-65.mp3",
+    templeImageBase: "images/image-65",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "பராசக்தி, உன் பதமலர் நம்பி,",
+      "தரா தலம் எங்கும் திரிந்தேன் நான்;",
+      "கரா கமலம் நீட்டி என்னைக்",
+      "கரையேற்றும் கருணை நாயகியே."
+    ],
+    transliteration: "Parāsakthi, un pathamalar nambi,\nTharā thalam engum thirinthēn nān;\nKarā kamalam nīṭṭi ennaik\nKaraiyēṟṟum karuṇai nāyagiyē.",
+    chainStart: "பராசக்தி",
+    chainEnd: "நாயகியே",
+    chainNote: "Links from Verse 64 ('பராசக்தியே' → 'பராசக்தி').",
+    meaning: "Trusting in Your lotus feet, O Para Shakti, I wandered across the earth. Extend Your lotus hand and lift me to the shore, O compassionate Queen.",
+    esoteric: "The extended lotus hand (kara-kamalam) represents active grace meeting sincere human seeking.",
+    visualType: "helping-hand",
+    visualCaption: "Karā Kamalam: Lifted to Shore by the Lotus Hand",
+    tamilPorul: "பராசக்தியே, உன் திருவடி மலர்களை நம்பி இவ்வுலகம் எங்கும் திரிந்தேன்; உன் தாமரைக் கையை நீட்டி என்னைக் கரையேற்றும் கருணை நாயகியே!",
+    glossary: [
+      { term: "பதமலர்", def: "Lotus-like sacred feet" },
+      { term: "தரா தலம்", def: "The expansive earth" },
+      { term: "கரா கமலம்", def: "Graceful lotus hand extended in blessing" }
+    ]
+  },
+  {
+    id: "verse-66",
+    number: "பாடல் 66 · Verse 66",
+    shortTitle: "நாயகியே நின் அருள்",
+    audioFile: "audio/verse-66.mp3",
+    templeImageBase: "images/image-66",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நாயகியே, நின் அருள் மழை பெய்ய,",
+      "காயும் என் நெஞ்சம் குளிர்ந்ததுவே;",
+      "வாயும் மனமும் உன்னையே வாழ்த்த,",
+      "சாயும் பிறவித் தளைகள் தாமே."
+    ],
+    transliteration: "Nāyagiyē, nin aruḷ mazhai peyya,\nKāyum en nenjam kuḷirnthathuvē;\nVāyum manamum unnaiyē vāzhttha,\nSāyum piṟavith thaḷaigaḷ thāmē.",
+    chainStart: "நாயகியே",
+    chainEnd: "தாமே",
+    chainNote: "Links from Verse 65 ('நாயகியே' → 'நாயகியே').",
+    meaning: "O Queen, as the rain of Your grace falls, my parched heart grows cool. When speech and mind unite to praise You, the fetters of rebirth fall away of themselves.",
+    esoteric: "Alignment of vak (speech) and manas (mind) dissolves karmic friction effortlessly.",
+    visualType: "grace-rain",
+    visualCaption: "Aruḷ Mazhai: Cooling Rain of Divine Grace",
+    tamilPorul: "நாயகியே, உன் அருள்மழை பொழிய, வறண்ட என் நெஞ்சம் குளிர்ந்தது; என் வாயும் மனமும் உன்னையே வாழ்த்த, பிறவித் தளைகள் தாமாகவே அகன்றுவிடும்.",
+    glossary: [
+      { term: "அருள் மழை", def: "Nourishing shower of divine grace" },
+      { term: "பிறவித் தளைகள்", def: "Shackles of repeated rebirth" },
+      { term: "குளிர்ந்தது", def: "Became refreshed, serene, and cool" }
+    ]
+  },
+  {
+    id: "verse-67",
+    number: "பாடல் 67 · Verse 67",
+    shortTitle: "தாமரை போல் நின் முகம்",
+    audioFile: "audio/verse-67.mp3",
+    templeImageBase: "images/image-67",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "தாமரை போல் நின் முகம் மலர,",
+      "பூமகள் போற்றும் பொலிவுடனே,",
+      "காமம் வெகுளி மயக்கம் நீங்க,",
+      "நாமம் நவின்று நலம்பெறுவேன்."
+    ],
+    transliteration: "Thāmarai pōl nin mugam malara,\nPūmagaḷ pōṟṟum polivuḍanē,\nKāmam veguḷi mayakkam nīnga,\nNāmam navinru nalampeṟuvēn.",
+    chainStart: "தாமரை",
+    chainEnd: "நலம்பெறுவேன்",
+    chainNote: "Links from Verse 66 ('தாமே' → 'தாமரை').",
+    meaning: "As Your face blooms like a lotus in radiance praised by Lakshmi, I chant Your sacred name to attain well-being—freeing myself from desire, anger, and delusion.",
+    esoteric: "Name-remembrance (namasmarana) clears the three mental poisons: kama, krodha, and moha.",
+    visualType: "blooming-lotus-face",
+    visualCaption: "Thāmarai Mugam: Clearing Desire, Anger & Delusion",
+    tamilPorul: "இலக்குமி போற்றும் பொலிவோடு தாமரை போல் உன் முகம் மலர, காமம், கோபம், மயக்கம் ஆகியவை நீங்க உன் திருநாமத்தை உச்சரித்து நன்மை பெறுவேன்.",
+    glossary: [
+      { term: "பூமகள்", def: "Goddess Lakshmi, dwelling in the lotus" },
+      { term: "காமம் வெகுளி மயக்கம்", def: "Desire, anger, and delusion—the three inner obstacles" },
+      { term: "நாமம் நவின்று", def: "Chanting and dwelling in the sacred name" }
+    ]
+  },
+  {
+    id: "verse-68",
+    number: "பாடல் 68 · Verse 68",
+    shortTitle: "நலம் தரும் நல் அருள்",
+    audioFile: "audio/verse-68.mp3",
+    templeImageBase: "images/image-68",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நலம் தரும் நல் அருள் நல்கிடுவாய்,",
+      "குலம் தரும் கல்வி குணம் தருவாய்;",
+      "உலம் தரும் உள்ள உறுதியுடன்,",
+      "பலன் தரும் பாதம் பணிந்தேனே."
+    ],
+    transliteration: "Nalam tharum nal aruḷ nalgiḍuvāy,\nKulam tharum kalvi guṇam tharuvāy;\nUlam tharum uḷḷa uṟuthiyuḍan,\nPalan tharum pātham paṇinthēnē.",
+    chainStart: "நலம்",
+    chainEnd: "பணிந்தேனே",
+    chainNote: "Links from Verse 67 ('நலம்பெறுவேன்' → 'நலம்').",
+    meaning: "Bestow good grace that brings well-being, noble learning, and virtue; with steady resolve of heart I bow to Your fruitful lotus feet.",
+    esoteric: "True spiritual wealth integrates outer knowledge, ethical character, and inner steadiness.",
+    visualType: "noble-virtues",
+    visualCaption: "Kalvi & Guṇam: Learning, Virtue & Inner Resolve",
+    tamilPorul: "நன்மை தரும் நல்லருளையும், சிறப்பு தரும் கல்வியையும் நற்குணத்தையும் அருள்வாயாக; உறுதியான உள்ளத்தோடு பயன் தரும் உன் திருவடிகளைப் பணிந்தேன்.",
+    glossary: [
+      { term: "கல்வி குணம்", def: "Wisdom/learning paired with noble character" },
+      { term: "உள்ள உறுதி", def: "Unshakeable inner resolve and clarity" },
+      { term: "பலன் தரும் பாதம்", def: "Sacred feet that yield spiritual fruition" }
+    ]
+  },
+  {
+    id: "verse-69",
+    number: "பாடல் 69 · Verse 69",
+    shortTitle: "பணிந்தேன் உன் பாதம்",
+    audioFile: "audio/verse-69.mp3",
+    templeImageBase: "images/image-69",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "பணிந்தேன் உன் பாதம், பாவனை நீங்கி,",
+      "துணிந்தேன் உன் தொண்டில் தூய மனத்தோடு;",
+      "தணிந்தேன் என் துன்பம், தாயே உனது",
+      "மணி நகைக் காந்தியில் மகிழ்ந்தேனே."
+    ],
+    transliteration: "Paṇinthēn un pātham, pāvanai nīngi,\nThuṇinthēn un thoṇḍil thūya manatthōḍu;\nThaṇinthēn en thunbam, thāyē unathu\nMaṇi nagaik kānthiyil magizhnthēnē.",
+    chainStart: "பணிந்தேன்",
+    chainEnd: "மகிழ்ந்தேனே",
+    chainNote: "Links from Verse 68 ('பணிந்தேனே' → 'பணிந்தேன்').",
+    meaning: "Setting aside pretense, I bowed at Your feet and resolved to serve You with a pure heart. My sorrows cooled as I rejoiced in the radiance of Your jewel-like smile, O Mother.",
+    esoteric: "Authentic surrender drops performance and finds joy in the Mother's radiant simplicity.",
+    visualType: "radiant-smile",
+    visualCaption: "Maṇi Nagai: Joy in the Radiance of Her Smile",
+    tamilPorul: "போலித்தனமின்றி உன் திருவடிகளைப் பணிந்து, தூய மனத்தோடு உன் தொண்டில் ஈடுபட்டேன்; தாயே, உனது மணி போன்ற புன்னகையின் ஒளியில் என் துன்பம் தணிந்து மகிழ்ந்தேன்.",
+    glossary: [
+      { term: "பாவனை நீங்கி", def: "Free from pretense or artificiality" },
+      { term: "தூய மனம்", def: "Clear, pure, undivided heart" },
+      { term: "மணி நகைக் காந்தி", def: "Lustrous brilliance of Her divine smile" }
+    ]
+  },
+  {
+    id: "verse-70",
+    number: "பாடல் 70 · Verse 70",
+    shortTitle: "மகிழ்ந்தேன் உன் மாண்பு",
+    audioFile: "audio/verse-70.mp3",
+    templeImageBase: "images/image-70",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "மகிழ்ந்தேன் உன் மாண்பு மனதில் நிறுத்தி,",
+      "நெகிழ்ந்தேன் என் நெஞ்சம் நின் அன்பினாலே;",
+      "திகழ்ந்தேன் இவ்வுலகில் தேவி உனது",
+      "புகழ் பாடும் புலவன் என்றே."
+    ],
+    transliteration: "Magizhnthēn un māṇbu manathil niṟutthi,\nNegizhnthēn en nenjam nin anbinālē;\nThigazhnthēn ivvulagil thēvi unathu\nPugazh pāḍum pulavan enrē.",
+    chainStart: "மகிழ்ந்தேன்",
+    chainEnd: "என்றே",
+    chainNote: "Links from Verse 69 ('மகிழ்ந்தேனே' → 'மகிழ்ந்தேன்').",
+    meaning: "I rejoiced holding Your glory within my mind, and my heart softened with Your love. I shine in this world simply as a poet who sings Your praise, O Devi.",
+    esoteric: "Identity shifts from worldly status to being an instrument of sacred song.",
+    visualType: "sacred-poet",
+    visualCaption: "Pugazh Pāḍum Pulavan: Poet of Divine Grace",
+    tamilPorul: "உன் பெருமையை மனத்தில் நிறுத்தி மகிழ்ந்தேன்; உன் அன்பினால் என் நெஞ்சம் நெகிழ்ந்தது. தேவியே, இவ்வுலகில் உன் புகழ் பாடும் புலவனாகவே விளங்குகிறேன்.",
+    glossary: [
+      { term: "மாண்பு", def: "Sublime dignity and grandeur" },
+      { term: "நெகிழ்ந்தேன்", def: "Softened and moved deeply by love" },
+      { term: "புலவன்", def: "Sacred poet-singer" }
+    ]
+  },
+  {
+    id: "verse-71",
+    number: "பாடல் 71 · Verse 71",
+    shortTitle: "என்றும் உனது இணைத்தாள்",
+    audioFile: "audio/verse-71.mp3",
+    templeImageBase: "images/image-71",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "என்றும் உனது இணைத்தாள் மறவேன்,",
+      "நன்றும் தீதும் நீயே அறிவாய்;",
+      "குன்றும் கடலும் குழையும் அருளால்,",
+      "வென்றும் வாழ்வோம் விமலையே."
+    ],
+    transliteration: "Enrum unathu iṇaitthāḷ maṟavēn,\nNanrum thīthum nīyē aṟivāy;\nKunrum kaḍalum kuzhaiyum aruḷāl,\nVenrum vāzhvōm vimalaiyē.",
+    chainStart: "என்றும்",
+    chainEnd: "விமலையே",
+    chainNote: "Links from Verse 70 ('என்றே' → 'என்றும்').",
+    meaning: "Never will I forget Your twin feet; You alone know what is good and harmful. Through grace that melts mountains and oceans, we live victorious, O pure Vimala.",
+    esoteric: "Surrenders anxious judgment of good/bad to higher discernment.",
+    visualType: "melting-mountains",
+    visualCaption: "Iṇaitthāḷ: Grace That Melts Mountains & Oceans",
+    tamilPorul: "என்றென்றும் உன் இரு திருவடிகளை மறக்க மாட்டேன்; நன்மையையும் தீமையையும் நீயே அறிவாய். மலையும் கடலும் இளகும் உன் அருளால், தூயவளே, வென்று வாழ்வோம்.",
+    glossary: [
+      { term: "இணைத்தாள்", def: "Twin sacred lotus feet" },
+      { term: "நன்றும் தீதும்", def: "Good and ill; dualities of experience" },
+      { term: "வென்றும் வாழ்வோம்", def: "Abiding in victorious spiritual poise" }
+    ]
+  },
+  {
+    id: "verse-72",
+    number: "பாடல் 72 · Verse 72",
+    shortTitle: "விமலையே, வீடு தருபவளே",
+    audioFile: "audio/verse-72.mp3",
+    templeImageBase: "images/image-72",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "விமலையே, வீடு தருபவளே, என்",
+      "அமல அன்பை ஏற்றருள்வாய்;",
+      "கமலக் கண்ணன் களிக்கும் தாயே,",
+      "சமல நெஞ்சம் சாந்தமாக்கு."
+    ],
+    transliteration: "Vimalaiyē, vīḍu tharubavaḷē, en\nAmala anbai ēṟṟaruḷvāy;\nKamalak kaṇṇan kaḷikkum thāyē,\nSamala nenjam sānthamākku.",
+    chainStart: "விமலையே",
+    chainEnd: "சாந்தமாக்கு",
+    chainNote: "Links from Verse 71 ('விமலையே' → 'விமலையே').",
+    meaning: "O spotless Vimala, grantor of liberation, accept my pure love. O Mother in whom lotus-eyed Vishnu rejoices, calm and still my restless heart.",
+    esoteric: "Brings the mind from agitation (rajas) to serene stillness (sattva).",
+    visualType: "serene-heart",
+    visualCaption: "Sāntham: Calming the Restless Heart",
+    tamilPorul: "தூயவளே, முக்தி தருபவளே, என் களங்கமற்ற அன்பை ஏற்றருள்வாய். தாமரைக்கண்ணன் திருமாலும் மகிழும் தாயே, என் கலங்கிய நெஞ்சத்தை அமைதிப்படுத்துவாயாக.",
+    glossary: [
+      { term: "வீடு", def: "Final liberation (Moksha / Veedu)" },
+      { term: "அமல அன்பு", def: "Pure, stainless, selfless love" },
+      { term: "சாந்தம்", def: "Deep tranquility and composure" }
+    ]
+  },
+  {
+    id: "verse-73",
+    number: "பாடல் 73 · Verse 73",
+    shortTitle: "சாந்தம் நிறைந்த சற்குணத் தாயே",
+    audioFile: "audio/verse-73.mp3",
+    templeImageBase: "images/image-73",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "சாந்தம் நிறைந்த சற்குணத் தாயே,",
+      "வேந்தர் போற்றும் வேத நாயகியே;",
+      "பாந்தம் அற்ற பாவியேன் எனினும்,",
+      "ஏந்தி அருளும் இறைவி நீயே."
+    ],
+    transliteration: "Sāntham niṟaintha saṟguṇath thāyē,\nVēnthar pōṟṟum vētha nāyagiyē;\nPāntham aṟṟa pāviyēn eninum,\nĒnthi aruḷum iṟaivi nīyē.",
+    chainStart: "சாந்தம்",
+    chainEnd: "நீயே",
+    chainNote: "Links from Verse 72 ('சாந்தமாக்கு' → 'சாந்தம்').",
+    meaning: "O Mother full of peace and noble virtue, O Vedic Queen praised by kings—though I am a flawed soul with little merit, You are the Sovereign who lifts and graces me.",
+    esoteric: "Grace is unconditional: it lifts the seeker regardless of perceived inadequacy.",
+    visualType: "vedic-queen",
+    visualCaption: "Vētha Nāyagi: Unconditional Grace That Lifts Us",
+    tamilPorul: "அமைதி நிறைந்த நற்குணத் தாயே, வேந்தர்கள் போற்றும் வேத நாயகியே! நல்வழியற்ற எளியவன் ஆனாலும் என்னை ஏந்தி அருளும் இறைவி நீயே.",
+    glossary: [
+      { term: "சற்குணத் தாய்", def: "Mother of all noble, serene qualities" },
+      { term: "வேத நாயகி", def: "Sovereign mistress of the Vedas" },
+      { term: "ஏந்தி அருளும்", def: "Uplifting and supporting with grace" }
+    ]
+  },
+  {
+    id: "verse-74",
+    number: "பாடல் 74 · Verse 74",
+    shortTitle: "நீயே நித்தம் நினைவில்",
+    audioFile: "audio/verse-74.mp3",
+    templeImageBase: "images/image-74",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நீயே நித்தம் நினைவில் நிற்க,",
+      "ஆயே பிறவி அச்சம் அகலும்;",
+      "தூயே துணையில்லாத எனக்கு,",
+      "நேயம் காட்டும் நிர்மலையே."
+    ],
+    transliteration: "Nīyē nittham ninaivil niṟka,\nĀyē piṟavi accam agalum;\nThūyē thuṇaiyillātha enakku,\nNēyam kāṭṭum nirmalaiyē.",
+    chainStart: "நீயே",
+    chainEnd: "நிர்மலையே",
+    chainNote: "Links from Verse 73 ('நீயே' → 'நீயே').",
+    meaning: "When You stand constantly in my memory, O Mother, the fear of rebirth departs. O pure Nirmala who shows tender affection to me when I have no other companion.",
+    esoteric: "Constant remembrance dissolves existential fear into intimate trust.",
+    visualType: "fearless-remembrance",
+    visualCaption: "Nirmalai: Fearlessness Through Constant Remembrance",
+    tamilPorul: "தாயே, நீயே நாள்தோறும் என் நினைவில் நிற்கப் பிறவி அச்சம் நீங்கும்; துணையில்லாத எனக்கு அன்பு காட்டும் தூய நிர்மலையே!",
+    glossary: [
+      { term: "நித்தம்", def: "Always, unceasingly, daily" },
+      { term: "பிறவி அச்சம்", def: "Fear of repeated birth and death" },
+      { term: "நிர்மலை", def: "Utterly spotless, serene Goddess" }
+    ]
+  },
+  {
+    id: "verse-75",
+    number: "பாடல் 75 · Verse 75",
+    shortTitle: "நிர்மலையே நின் நாமம்",
+    audioFile: "audio/verse-75.mp3",
+    templeImageBase: "images/image-75",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நிர்மலையே, நின் நாமம் உரைக்க,",
+      "கர்மம் யாவும் கரைந்து போகும்;",
+      "தர்மம் வளர்க்கும் தாயே, உனது",
+      "மர்மம் அறியா மதியிலியேன்."
+    ],
+    transliteration: "Nirmalaiyē, nin nāmam uraikka,\nKarmam yāvum karainthu pōgum;\nTharmam vaḷarkkum thāyē, unathu\nMarmam aṟiyā mathiyiliyēn.",
+    chainStart: "நிர்மலையே",
+    chainEnd: "மதியிலியேன்",
+    chainNote: "Links from Verse 74 ('நிர்மலையே' → 'நிர்மலையே').",
+    meaning: "O pure Nirmala, when Your name is spoken, all accumulated karma melts away. O Mother who nurtures dharma, I am simple-minded and cannot fathom Your mystery.",
+    esoteric: "Honest recognition of finite intellect opens space for infinite grace.",
+    visualType: "melting-karma",
+    visualCaption: "Karmam Karaiyum: Grace That Dissolves Karma",
+    tamilPorul: "தூய நிர்மலையே! உன் திருநாமத்தை உரைக்க எல்லா வினைகளும் கரைந்து போகும்; அறத்தை வளர்க்கும் தாயே, உன் பெருமையின் மர்மத்தை அறியாத சிற்றறிவினன் நான்.",
+    glossary: [
+      { term: "கர்மம் கரைந்து", def: "Accumulated karma dissolving softly" },
+      { term: "தர்மம் வளர்க்கும்", def: "Sustaining cosmic and ethical order" },
+      { term: "மர்மம்", def: "Profound sacred mystery" }
+    ]
+  },
+  {
+    id: "verse-76",
+    number: "பாடல் 76 · Verse 76",
+    shortTitle: "மதியும் மதிக்கு ஒளியும்",
+    audioFile: "audio/verse-76.mp3",
+    templeImageBase: "images/image-76",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "மதியும் மதிக்கு ஒளியும் நீயே,",
+      "விதியும் விதியை வெல்லும் அருளும்;",
+      "பதியும் பரம்பொருள் பாகத்தமரும்",
+      "நிதியே, என்னை நினைத்தருள்வாய்."
+    ],
+    transliteration: "Mathiyum mathikku oḷiyum nīyē,\nVithiyum vithiyai vellum aruḷum;\nPathiyum paramporuḷ pāgatthamarum\nNithiyē, ennai ninaittharuḷvāy.",
+    chainStart: "மதியும்",
+    chainEnd: "நினைத்தருள்வாய்",
+    chainNote: "Links from Verse 75 ('மதியிலியேன்' → 'மதியும்').",
+    meaning: "You are the moon and the light of the moon, destiny and the grace that overcomes destiny—O treasure seated at the side of the Supreme Lord, remember and bless me.",
+    esoteric: "Prepares the lunar motif leading toward the traditional taadanga revelation at Verse 79.",
+    visualType: "moon-and-grace",
+    visualCaption: "Mathiyum Oḷiyum: Grace Overcoming Destiny",
+    tamilPorul: "மதியும் (நிலவும்) அதன் ஒளியும் நீயே; விதியும் அவ்விதியை வெல்லும் அருளும் நீயே. பரம்பொருளின் இடப்பாகம் அமரும் செல்வமே, என்னை நினைத்தருள்வாயாக.",
+    glossary: [
+      { term: "மதி (Mathi)", def: "Both the radiant moon and discerning intellect" },
+      { term: "விதி வெல்லும் அருள்", def: "Grace that transcends fixed destiny" },
+      { term: "நிதி (Nithi)", def: "Inexhaustible spiritual treasure" }
+    ]
+  },
+  {
+    id: "verse-77",
+    number: "பாடல் 77 · Verse 77",
+    shortTitle: "நினைத்தேன் உனை நெஞ்சில்",
+    audioFile: "audio/verse-77.mp3",
+    templeImageBase: "images/image-77",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நினைத்தேன் உனை நெஞ்சில் நிறைத்து,",
+      "தனைத்தானே மறந்த தவத்தோன் போல்;",
+      "எனைத்தான் காக்கும் இறைவியே, உன்",
+      "முனைத்தாள் வணங்கும் முறைமை அருள்வாய்."
+    ],
+    transliteration: "Ninaitthēn unai nenjil niṟaitthu,\nThanaithānē maṟantha thavatthōn pōl;\nEnaithān kākkum iṟaiviyē, un\nMunaitthāḷ vaṇangum muṟaimai aruḷvāy.",
+    chainStart: "நினைத்தேன்",
+    chainEnd: "அருள்வாய்",
+    chainNote: "Links from Verse 76 ('நினைத்தருள்வாய்' → 'நினைத்தேன்').",
+    meaning: "I filled my heart with thoughts of You like an ascetic who has forgotten himself. O Sovereign Mother who guards me, grant me the right way to bow before Your radiant feet.",
+    esoteric: "Self-forgetfulness in absorption opens the door to direct grace.",
+    visualType: "deep-absorption",
+    visualCaption: "Thavatthōn: Self-Forgetful Absorption in Grace",
+    tamilPorul: "தன்னைத்தானே மறந்த தவசியைப் போல் என் நெஞ்சில் உன்னை நிறைத்து நினைத்தேன்; என்னைக் காக்கும் இறைவியே, உன் திருவடிகளை வணங்கும் நல்வழியை அருள்வாயாக.",
+    glossary: [
+      { term: "தவத்தோன்", def: "Steadfast ascetic lost in contemplation" },
+      { term: "முறைமை", def: "Harmonious, proper way of worship" }
+    ]
+  },
+  {
+    id: "verse-78",
+    number: "பாடல் 78 · Verse 78",
+    shortTitle: "அருள்வாய் அபிராமி அம்மே",
+    audioFile: "audio/verse-78.mp3",
+    templeImageBase: "images/image-78",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "அருள்வாய் அபிராமி, அடியேனுக்கு,",
+      "இருள் சேர் இரவில் முழுமதி காட்டி;",
+      "பொருள் சேர் உன் புகழ் பாட வைத்த",
+      "திருவாள், என்னைத் தேற்றிடுவாய்."
+    ],
+    transliteration: "Aruḷvāy abirāmi, aḍiyēnukku,\nIruḷ sēr iravil muzhumathi kāṭṭi;\nPoruḷ sēr un pugazh pāḍa vaittha\nThiruvāḷ, ennaith thēṟṟiḍuvāy.",
+    chainStart: "அருள்வாய்",
+    chainEnd: "தேற்றிடுவாய்",
+    chainNote: "Links from Verse 77 ('அருள்வாய்' → 'அருள்வாய்'); anticipates Verse 79.",
+    meaning: "Grant me grace, O Abirami, showing the full moon in this dark night! O auspicious Mother who moved me to sing Your meaningful praise, comfort and uplift me.",
+    esoteric: "Foreshadows the luminous full moon appearing in the dark sky of new moon (Amavasya).",
+    visualType: "full-moon-dawn",
+    visualCaption: "Muzhumathi: Longing for the Full Moon in the Dark Night",
+    tamilPorul: "அபிராமி அன்னையே! இருள் நிறைந்த இரவில் முழுநிலவைக் காட்டி அடியேனுக்கு அருள்வாயாக; பொருள் நிறைந்த உன் புகழைப் பாட வைத்த திருவே, என்னைத் தேற்றிடுவாயாக.",
+    glossary: [
+      { term: "முழுமதி", def: "Radiant full moon" },
+      { term: "இருள் சேர் இரவு", def: "Dark new-moon night (Amavasya)" },
+      { term: "தேற்றிடுவாய்", def: "Console, reassure, and uplift" }
+    ]
+  },
+  {
+    id: "verse-79",
+    number: "பாடல் 79 · Verse 79",
+    shortTitle: "விழிக்கே அருளுண்டு",
+    audioFile: "audio/verse-79.mp3",
+    templeImageBase: "images/image-79",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "விழிக்கே அருளுண்டு, அபிராமி வல்லிக்கு;",
+      "வேதம் சொன்ன வழிக்கே வழிபட நெஞ்சுண்டு;",
+      "எமக்கு அவ்வழி கிடக்கப் பழிக்கே சுழன்று,",
+      "வெம்பாவங்களே செய்து, பாழ்நரகக் குழிக்கே அழுந்தும் கயவர்தம்மோடு என்ன கூட்டினியே."
+    ],
+    transliteration: "Vizhikkē aruḷuṇḍu, abirāmi vallikku;\nVētham sonna vazhikkē vazhibaḍa nenjuṇḍu;\nEmakku avvazhi kiḍakkap pazhikkē suzhanru,\nVempāvangaḷē seythu, pāzhnaragak kuzhikkē azhunthum kayavarthammōḍu enna kūṭṭiniyē.",
+    chainStart: "விழிக்கே",
+    chainEnd: "கூட்டினியே",
+    chainNote: "Traditional turning point of the taadanga/full-moon miracle in Thirukkadaiyur.",
+    meaning: "Abirami Valli's eyes hold boundless grace; our hearts know the path taught by the Vedas. With that luminous path before us, what fellowship can we have with those who spin in blame and sink into ruin?",
+    esoteric: "Celebrated in tradition as the threshold verse where effortful penance meets spontaneous grace (anugraha)—Abirami's luminous ear-ornament shining like the full moon.",
+    visualType: "taadanga-moon",
+    visualCaption: "Vizhikkē Aruḷuṇḍu: The Luminous Taadanga & Full-Moon Grace",
+    tamilPorul: "அபிராமி அன்னையின் திருவிழிகளிலே அருள் நிறைந்துள்ளது; வேதம் கூறிய நல்வழியிலே வழிபட எங்களுக்கு நெஞ்சம் உள்ளது. அந்த உயர்ந்த வழி இருக்க, பழியும் பாவமும் செய்து கெடும் தீயவர்களோடு எங்களுக்கு என்ன தொடர்பு!",
+    glossary: [
+      { term: "விழிக்கே அருளுண்டு", def: "Grace dwells abundantly in Her merciful eyes" },
+      { term: "வேதம் சொன்ன வழி", def: "The luminous Vedic path of devotion" },
+      { term: "கயவர்", def: "Those who turn away from righteousness" }
+    ]
+  },
+  {
+    id: "verse-80",
+    number: "பாடல் 80 · Verse 80",
+    shortTitle: "கூட்டியவா என்னைத்",
+    audioFile: "audio/verse-80.mp3",
+    templeImageBase: "images/image-80",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "கூட்டியவா என்னைத், தன் அடியாரில், கொடிய வினை",
+      "ஓட்டியவா, என்கண் ஓடியவா, தன்னை உள்ளவண்ணம்",
+      "காட்டியவா, கண்ட கண்ணும் மனமும் களிக்கின்றவா,",
+      "ஆட்டியவா, நடம்ஆடகத் தாமரை ஆரணங்கே."
+    ],
+    transliteration:
+      "Kūṭṭiyavā ennaith, than aḍiyāril, koḍiya vinai\n" +
+      "Ōṭṭiyavā, enkaṇ ōḍiyavā, thannai uḷḷavaṇṇam\n" +
+      "Kāṭṭiyavā, kaṇḍa kaṇṇum manamum kaḷikkinravā,\n" +
+      "Āṭṭiyavā, naḍam āḍagath thāmarai āraṇaṅgē.",
+    chainStart: "கூட்டியவா",
+    chainEnd: "ஆரணங்கே",
+    chainNote: "Links from Verse 79 ('கூட்டினியே' → 'கூட்டியவா') and leads into Verse 81 ('ஆரணங்கே' → 'அணங்கே').",
+    meaning: "How wondrously She gathered me into the fold of Her devotees, drove away my cruel karmas, moved swiftly before my eyes, revealed Herself just as She truly is, filled both eye and mind with delight at the vision, and made me dance—O divine Goddess of the golden lotus!",
+    esoteric: "A hymn of sheer wonder ('-āvā' exclamations): grace first unites the seeker with the community of devotees, removes karma, grants direct vision (darśana), and culminates in ecstatic stillness-in-motion.",
+    visualType: "heart-garden",
+    visualCaption: "Āḍagath Thāmarai Āraṇaṅgē: Wondrous Grace & Golden Lotus",
+    tamilPorul: "பொன் தாமரையில் வீற்றிருக்கும் ஆரணங்கே! என்னைத் தன் அடியார்களுடன் சேர்த்ததும், கொடிய வினைகளை ஓட்டியதும், என் கண்களில் வந்து ஓடியதும், தன்னை உள்ளபடி காட்டியதும், கண்ட கண்ணும் மனமும் மகிழுமாறு செய்ததும், என்னை ஆட்டுவித்ததும் எத்தனை வியப்பானது!",
+    glossary: [
+      { term: "கூட்டியவா", def: "How wondrously She gathered / united me" },
+      { term: "கொடிய வினை ஓட்டியவா", def: "Drove away cruel past karmas" },
+      { term: "ஆடகத் தாமரை", def: "Golden lotus (āḍagam = pure gold)" },
+      { term: "ஆரணங்கே", def: "O sacred, peerless divine Goddess" }
+    ]
+  },
+  {
+    id: "verse-81",
+    number: "பாடல் 81 · Verse 81",
+    shortTitle: "அணங்கே, அணங்குகள் நின் பரிவாரங்கள் ஆகையினால்",
+    audioFile: "audio/verse-81.mp3",
+    templeImageBase: "images/image-81",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "அணங்கே, அணங்குகள் நின் பரிவாரங்கள் ஆகையினால்,",
+      "வணங்கேன் ஒருவரை, வாழ்த்துகிலேன் நெஞ்சில், வஞ்சகரோடு",
+      "இணங்கேன், எனது உனது என்றிருப்பார் சிலர் யாவரொடும்",
+      "பிணங்கேன், அறிவு ஒன்று இலேன், என்கண் நீ வைத்த பேரளியே."
+    ],
+    transliteration:
+      "Aṇaṅgē, aṇaṅgaḷ nin parivāraṅgaḷ āgaiyināl,\n" +
+      "Vaṇaṅgēn oruvarai, vāzhtthugilēn nenjil, vanjakarōḍu\n" +
+      "Iṇaṅgēn, enathu unathu enriruppār silar yāvaroḍum\n" +
+      "Piṇaṅgēn, aṟivu onṟu ilēn, eṅkaṇ nī vaittha pēraḷiyē.",
+    chainStart: "அணங்கே",
+    chainEnd: "பேரளியே",
+    chainNote: "Links from Verse 80 ('ஆரணங்கே' → 'அணங்கே'); ends with 'பேரளியே' → Verse 82 begins with 'அளி'.",
+    meaning:
+      "Since celestial spirits are Your retinue, I bow to no one else, praise none in my heart, keep no company with deceivers, and quarrel with none of those who cling to 'mine and yours'—lacking wisdom myself, I am only the great grace You placed in my eyes.",
+    esoteric:
+      "Marks a decisive shift from external comparison to inner detachment and sole reliance on the Goddess's gaze.",
+    visualType: "inner-detachment",
+    visualCaption: "Pēraḷiyē: Inner Detachment & Gaze of Grace",
+    tamilPorul: "தேவதைகளும் உன் பரிவாரங்களே என்பதால் வேறு எவரையும் வணங்கேன்; வஞ்சகரோடு சேரேன்; 'எனது, உனது' என்று பிணங்குவோரோடு மாறுபடேன்; அறிவற்ற எனக்கு நீ வைத்த பேரருளே எல்லாம்.",
+    glossary: [
+      { term: "அணங்கே", def: "Divine/celestial beings or spirits" },
+      { term: "பரிவாரங்கள்", def: "Attending retinue" },
+      { term: "பேரளி", def: "Boundless grace placed in the seeker's eyes" }
+    ]
+  },
+  {
+    id: "verse-82",
+    number: "பாடல் 82 · Verse 82",
+    shortTitle: "அளி ஆர் கமலத்தில் ஆரணங்கே",
+    audioFile: "audio/verse-82.mp3",
+    templeImageBase: "images/image-82",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "அளி ஆர் கமலத்தில் ஆரணங்கே, அகிலாண்டமும் நின்",
+      "ஒளியாக நின்ற ஒளிர் திருமேனியை உள்ளுதொறும்",
+      "களி ஆகி, அந்தக்கரணங்கள் விம்மி, கரைபுரண்டு",
+      "வெளியாய்விடின், எங்ஙனே மறப்பேன் நின் விரகினையே."
+    ],
+    transliteration:
+      "Aḷi ār kamalatthil āraṇaṅgē, agilāṇḍamum nin\n" +
+      "Oḷiyāga ninṟa oḷir thirumēniyai uḷḷuthoṟum\n" +
+      "Kaḷi āgi, anthakkaraṇaṅgaḷ vimmi, karaipuraṇḍu\n" +
+      "Veḷiyāyviḍin, eṅṅanē maṟappēn nin viraginaiyē.",
+    chainStart: "அளி ஆர்",
+    chainEnd: "விரகினையே",
+    chainNote: "Links from Verse 81 ('பேரளியே' → 'அளி'); ends with 'விரகினையே' → Verse 83 begins with 'விரவும்'.",
+    meaning:
+      "O sacred Goddess of the bee-filled lotus, whenever I contemplate Your radiant form in which the entire cosmos stands as Your light, joy swells and overflows my inner faculties into boundlessness—how could I ever forget Your longing/grace?",
+    esoteric:
+      "Unites cosmic radiance with ecstatic devotion that overflows inner boundaries.",
+    visualType: "cosmic-radiance",
+    visualCaption: "Viraginaiyē: Joy Overflowing the Inner Faculties",
+    tamilPorul: "வண்டுகள் மொய்க்கும் தாமரையில் உறையும் ஆரணங்கே! அகிலமும் உன் ஒளியாக நிற்கும் திருமேனியை நினைக்கும்தோறும் ஆனந்தம் பொங்கி, என் அகக்கரணங்கள் கரைபுரண்டு நிற்கும்போது உன் அருளை எவ்வாறு மறப்பேன்?",
+    glossary: [
+      { term: "அளி ஆர் கமலம்", def: "Lotus filled with humming bees" },
+      { term: "அந்தக்கரணங்கள்", def: "The inner instruments of mind, intellect, ego, and memory" },
+      { term: "விரகம்", def: "Deep yearning or grace-bond" }
+    ]
+  },
+  {
+    id: "verse-83",
+    number: "பாடல் 83 · Verse 83",
+    shortTitle: "விரவும் புது மலர் இட்டு",
+    audioFile: "audio/verse-83.mp3",
+    templeImageBase: "images/image-83",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "விரவும் புது மலர் இட்டு நின் பாத விரைக்கமலம்,",
+      "இரவும் பகலும் இறைஞ்ச வல்லார், இமையோர் எவரும்",
+      "பரவும் பதமும், அயிராவதமும் பகீரதியும்",
+      "உரவும் குலிசமும், கற்பகக் காவும் உடையவரே."
+    ],
+    transliteration:
+      "Viravum puthu malar iṭṭu nin pātha viraikkamalam,\n" +
+      "Iravum pagalum iṟainja vallār, imaiyōr evarum\n" +
+      "Paravum pathamum, ayirāvathamum bagīrathiyum\n" +
+      "Uravum kulisamum, kaṟpagak kāvum uḍaiyavarē.",
+    chainStart: "விரவும்",
+    chainEnd: "உடையவரே",
+    chainNote: "Links from Verse 82 ('விரகினையே' → 'விரவும்'); ends with 'உடையவரே' → Verse 84 begins with 'உடையாளை'.",
+    meaning:
+      "Those who can worship Your fragrant lotus feet day and night with fresh blossoms attain the state praised by all immortals, along with Airavata, Bhagirathi, the mighty thunderbolt, and the wish-granting Karpaga grove.",
+    esoteric:
+      "Frames unceasing devotion as conferring both sovereign cosmic status and sacred emblems.",
+    visualType: "karpaga-grove",
+    visualCaption: "Viraikkamalam: Devotion Crowned With Sacred Emblems",
+    tamilPorul: "புதிய மலர்களைத் தூவி உன் மணங்கமழும் திருவடிகளை இரவும் பகலும் வழிபடுவோர், தேவர்கள் போற்றும் பதவியையும், ஐராவதம், கங்கை, வஜ்ராயுதம், கற்பகச் சோலை ஆகியவற்றையும் பெறுவர்.",
+    glossary: [
+      { term: "விரைக்கமலம்", def: "Fragrant lotus feet" },
+      { term: "அயிராவதம்", def: "Indra's celestial white elephant" },
+      { term: "கற்பகக் கா", def: "Wish-granting celestial grove" }
+    ]
+  },
+  {
+    id: "verse-84",
+    number: "பாடல் 84 · Verse 84",
+    shortTitle: "உடையாளை ஒல்கு செம்பட்டுடையாளை",
+    audioFile: "audio/verse-84.mp3",
+    templeImageBase: "images/image-84",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "உடையாளை, ஒல்கு செம்பட்டுடையாளை, ஒளிர்மதிச் செஞ்",
+      "சடையாளை, வஞ்சகர் நெஞ்சு அடையாளைத், தயங்கும் நுண்ணூல்",
+      "இடையாளை, எங்கள் பெம்மான் இடையாளை, இங்கு என்னை இனிப்",
+      "படையாளை, உங்களையும் படையாவண்ணம் பார்த்திருமே."
+    ],
+    transliteration:
+      "Uḍaiyāḷai, olgu sempaṭṭuḍaiyāḷai, oḷirmathich sen\n" +
+      "Saḍaiyāḷai, vanjakar nenju aḍaiyāḷaith, thayaṅgum nuṇṇūl\n" +
+      "Iḍaiyāḷai, eṅgaḷ pemmān iḍaiyāḷai, iṅgu ennai inip\n" +
+      "Paḍaiyāḷai, uṅgaḷaiyum paḍaiyāvaṇṇam pārtthirumē.",
+    chainStart: "உடையாளை",
+    chainEnd: "பார்த்திருமே",
+    chainNote: "Links from Verse 83 ('உடையவரே' → 'உடையாளை'); ends with 'பார்த்திருமே' → Verse 85 begins with 'பார்க்கும்'.",
+    meaning:
+      "She who is Sovereign, draped in swaying crimson silk, with bright moonlit red-brown locks, inaccessible to the deceitful, slender-waisted as a fine thread, consort of our Lord—watch how She no longer casts me into rebirth here, and keeps you from it too.",
+    esoteric:
+      "Addresses fellow seekers directly, turning personal liberation into shared refuge.",
+    visualType: "crimson-silk",
+    visualCaption: "Paḍaiyāḷai: Refuge From Repeated Rebirth",
+    tamilPorul: "செம்பட்டு உடுத்தியவளும், பிறைமதி சூடிய சடையினளும், வஞ்சகர் நெஞ்சில் புகாதவளும், நுண்ணிய இடையினளும் ஆகிய நம் தலைவி, இனி என்னைப் பிறவிக்கு ஆளாக்காதது போல உங்களையும் காப்பதைக் காணுங்கள்.",
+    glossary: [
+      { term: "செம்பட்டு", def: "Luminous crimson silk garment" },
+      { term: "நுண்ணூல் இடை", def: "Slender waist delicate as a fine thread" },
+      { term: "படையாளை", def: "She who no longer casts into rebirth" }
+    ]
+  },
+  {
+    id: "verse-85",
+    number: "பாடல் 85 · Verse 85",
+    shortTitle: "பார்க்கும் திசைதொறும் பாசாங்குசமும்",
+    audioFile: "audio/verse-85.mp3",
+    templeImageBase: "images/image-85",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "பார்க்கும் திசைதொறும் பாசாங்குசமும், பனிச் சிறை வண்டு",
+      "ஆர்க்கும் புதுமலர் ஐந்தும், கரும்பும், என் அல்லல் எல்லாம்",
+      "தீர்க்கும் திரிபுரையாள் திரு மேனியும், சிற்றிடையும்,",
+      "வார்க் குங்கும முலையும், முலைமேல் முத்து மாலையுமே."
+    ],
+    transliteration:
+      "Pārkkum thisaithoṟum pāsāṅgusamum, panich siṟai vaṇḍu\n" +
+      "Ārkkum puthumalar ainthum, karumbum, en allal ellām\n" +
+      "Thīrkkum thiripuraiyāḷ thiru mēniyum, siṟṟiḍaiyum,\n" +
+      "Vārk kuṅguma mulaiyum, mulaimēl mutthu mālaiyumē.",
+    chainStart: "பார்க்கும்",
+    chainEnd: "மாலையுமே",
+    chainNote: "Links from Verse 84 ('பார்த்திருமே' → 'பார்க்கும்'); ends with 'மாலையுமே' → Verse 86 begins with 'மால்'.",
+    meaning:
+      "In every direction I look are the noose and goad, the five fresh blossoms humming with cool-winged bees, sugarcane, the radiant form and slender waist of Tripurasundari who removes all my distress, her saffron-adorned chest, and the pearl garland upon it.",
+    esoteric:
+      "Synthesizes Pancha-ayudha iconography with sensory immersion across all directions.",
+    visualType: "tripurasundari-vision",
+    visualCaption: "Thisaithoṟum: Omnidirectional Vision of Tripurasundari",
+    tamilPorul: "நான் பார்க்கும் திசையெங்கும் பாசாங்குசமும், ஐந்து மலர்களும், கரும்பு வில்லும், என் துன்பம் தீர்க்கும் திரிபுரையாள் திருமேனியும் முத்துமாலையும் விளங்குகின்றன.",
+    glossary: [
+      { term: "புதுமலர் ஐந்து", def: "Five sacred flower arrows" },
+      { term: "கரும்பு", def: "Sugarcane bow" },
+      { term: "முத்து மாலை", def: "Lustrous pearl garland" }
+    ]
+  },
+  {
+    id: "verse-86",
+    number: "பாடல் 86 · Verse 86",
+    shortTitle: "மால் அயன் தேட மறை தேட",
+    audioFile: "audio/verse-86.mp3",
+    templeImageBase: "images/image-86",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "மால் அயன் தேட, மறை தேட, வானவர் தேட நின்ற",
+      "காலையும், சூடகக் கையையும்கொண்டு, கதித்த கப்பு",
+      "வேலை வெங்காலன் என்மேல் விடும்போது, வெளி நில் கண்டாய்,",
+      "பாலையும் தேனையும் பாகையும் போலும் பணிமொழியே."
+    ],
+    transliteration:
+      "Māl ayan thēḍa, maṟai thēḍa, vānavar thēḍa ninṟa\n" +
+      "Kālaiyum, sūḍagak kaiyaiyumkoṇḍu, kathittha kappu\n" +
+      "Vēlai veṅkālan enmēl viḍumpōthu, veḷi nil kaṇḍāy,\n" +
+      "Pālaiyum thēnaiyum pāgaiyum pōlum paṇimozhiyē.",
+    chainStart: "மால் அயன்",
+    chainEnd: "பணிமொழியே",
+    chainNote: "Links from Verse 85 ('மாலையுமே' → 'மால்'); ends with 'பணிமொழியே' → Verse 87 begins with 'மொழிக்கும்'.",
+    meaning:
+      "O gentle-voiced one like milk, honey, and syrup—You whose feet and bangle-adorned hands are sought by Vishnu, Brahma, the Vedas, and celestials—appear visibly before me when fierce Yama hurls his blazing spear at me.",
+    esoteric:
+      "Repeats the motif of veli nil (manifesting openly at the hour of death) with tender intimacy.",
+    visualType: "veli-nil",
+    visualCaption: "Veḷi Nil: Appearing Openly Beyond Fear",
+    tamilPorul: "மாலும், அயனும், வேதமும், தேவர்களும் தேடும் திருவடியும் வளையணிந்த கையும் கொண்டவளே! யமன் என்மேல் பாசம் வீசும்போது என் முன் வெளிப்பட்டு நிற்பாயாக.",
+    glossary: [
+      { term: "வெளி நில்", def: "Stand revealed openly in grace" },
+      { term: "பணிமொழி", def: "Sweet, gentle speech like milk and honey" },
+      { term: "காலன்", def: "Yama, lord of death" }
+    ]
+  },
+  {
+    id: "verse-87",
+    number: "பாடல் 87 · Verse 87",
+    shortTitle: "மொழிக்கும் நினைவுக்கும் எட்டாத நின் திருமூர்த்தி",
+    audioFile: "audio/verse-87.mp3",
+    templeImageBase: "images/image-87",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "மொழிக்கும் நினைவுக்கும் எட்டாத நின் திருமூர்த்தி, என்தன்",
+      "விழிக்கும் வினைக்கும் வெளிநின்றதால், விழியால் மதனை",
+      "அழிக்கும் தலைவர் அழியா விரதத்தை, அண்டம் எல்லாம்",
+      "பழிக்கும்படி ஒரு பாகம் கொண்டு ஆளும் பராபரையே."
+    ],
+    transliteration:
+      "Mozhikkum ninaivukkum eṭṭātha nin thirumūrtthi, enthan\n" +
+      "Vizhikkum vinaikkum veḷininṟathāl, vizhiyāl mathanai\n" +
+      "Azhikkum thalaivar azhiyā viratthait, aṇḍam ellām\n" +
+      "Pazhikkumpaḍi oru pāgam koṇḍu āḷum parāparaiyē.",
+    chainStart: "மொழிக்கும்",
+    chainEnd: "பராபரையே",
+    chainNote: "Links from Verse 86 ('பணிமொழியே' → 'மொழிக்கும்'); ends with 'பராபரையே' → Verse 88 begins with 'பரம்'.",
+    meaning:
+      "Your sacred form, beyond speech and thought, stood revealed to my eyes and karma; O Supreme One, You claim half the form of the Lord whose eye burned Kamadeva, even as all worlds question his vow of austerity.",
+    esoteric:
+      "Highlights the paradox of asceticism and union in the Ardhanarishvara/Shakta frame.",
+    visualType: "paraparai",
+    visualCaption: "Parāparai: Beyond Speech, Yet Revealed to Grace",
+    tamilPorul: "சொல்லுக்கும் நினைவுக்கும் எட்டாத உன் திருவுருவம் என் கண்ணுக்கும் வினைக்கும் வெளிப்பட்டது; மன்மதனை எரித்த ஈசனின் ஒரு பாகத்தில் வீற்றிருக்கும் பராபரையே!",
+    glossary: [
+      { term: "திருமூர்த்தி", def: "Sacred divine form" },
+      { term: "மதனை அழிக்கும் தலைவர்", def: "Shiva, who subdued Kamadeva" },
+      { term: "பராபரை", def: "Supreme Goddess transcending all" }
+    ]
+  },
+  {
+    id: "verse-88",
+    number: "பாடல் 88 · Verse 88",
+    shortTitle: "பரம் என்று உனை அடைந்தேன்",
+    audioFile: "audio/verse-88.mp3",
+    templeImageBase: "images/image-88",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "பரம் என்று உனை அடைந்தேன், தமியேனும் உன் பத்தருக்குள்",
+      "தரம் அன்று இவன் என்று தள்ளத் தகாது, தரியலர்தம்",
+      "புரம் அன்று எரியப் பொருப்புவில் வாங்கியபோதில், அயன்",
+      "சிரம் ஒன்று செற்ற கையான், இடப் பாகம் சிறந்தவளே."
+    ],
+    transliteration:
+      "Param enṟu unai aḍainthēn, thamiyēnum un pattharukkuḷ\n" +
+      "Tharam anṟu ivan enṟu thaḷḷat thagāthu, thariyalarttham\n" +
+      "Puram anṟu eriyap poruppuvil vāṅgiyapōthil, ayan\n" +
+      "Siram onṟu seṟṟa kaiyān, iḍap pāgam siṟanthavaḷē.",
+    chainStart: "பரம்",
+    chainEnd: "சிறந்தவளே",
+    chainNote: "Links from Verse 87 ('பராபரையே' → 'பரம்'); ends with 'சிறந்தவளே' → Verse 89 begins with 'சிறக்கும்'.",
+    meaning:
+      "I have sought You as the Supreme; do not cast me aside as unworthy among Your devotees—You who excel on the left side of Him who wielded the mountain bow to burn the three cities and severed one head of Brahma.",
+    esoteric:
+      "Pleads for inclusion by grace rather than merit.",
+    visualType: "left-side-grace",
+    visualCaption: "Iḍap Pāgam: Inclusion by Grace Over Merit",
+    tamilPorul: "உன்னையே மேலானதாக அடைந்தேன்; எளியவனே ஆயினும் உன் அடியார்க்குள் தகுதியற்றவன் என்று தள்ளாதே; திரிபுரத்தை எரித்த ஈசனின் இடப்பாகத்தில் சிறந்தவளே!",
+    glossary: [
+      { term: "பரம்", def: "Supreme ultimate reality" },
+      { term: "பொருப்புவில்", def: "Mount Meru taken as a bow" },
+      { term: "தள்ளத் தகாது", def: "Unworthy to be cast aside by grace" }
+    ]
+  },
+  {
+    id: "verse-89",
+    number: "பாடல் 89 · Verse 89",
+    shortTitle: "சிறக்கும் கமலத் திருவே",
+    audioFile: "audio/verse-89.mp3",
+    templeImageBase: "images/image-89",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "சிறக்கும் கமலத் திருவே, நின்சேவடி சென்னி வைக்கத்",
+      "துறக்கம் தரும் நின் துணைவரும் நீயும், துரியம் அற்ற",
+      "உறக்கம் தர வந்து, உடம்போடு உயிர் உறவு அற்று அறிவு",
+      "மறக்கும் பொழுது, என் முன்னே வரல் வேண்டும் வருந்தியுமே."
+    ],
+    transliteration:
+      "Siṟakkum kamalat thiruvē, ninsēvaḍi senni vaikkath\n" +
+      "Thuṟakkam tharum nin thuṇaivarum nīyum, thuriyam aṟṟa\n" +
+      "Uṟakkam thara vanthu, uḍambōḍu uyir uṟavu aṟṟu aṟivu\n" +
+      "Maṟakkum pozhuthu, en munnē varal vēṇḍum varunthiyumē.",
+    chainStart: "சிறக்கும்",
+    chainEnd: "வருந்தியுமே",
+    chainNote: "Links from Verse 88 ('சிறந்தவளே' → 'சிறக்கும்'); ends with 'வருந்தியுமே' → Verse 90 begins with 'வருந்தாவகை'.",
+    meaning:
+      "Radiant lotus-born Sri, when body and breath sever, consciousness fades, and slumber beyond turiya arrives, You and Your Lord who grants heaven must come before me—even with tender care—to place Your red feet on my head.",
+    esoteric:
+      "Focuses on the threshold of dying as a moment of guided, compassionate transition.",
+    visualType: "threshold-grace",
+    visualCaption: "Senni Vaikka: Guided Transition Beyond Turiya",
+    tamilPorul: "தாமரைத் திருவே! உடலும் உயிரும் பிரியும் வேளையில் அறிவு மயங்கும்போது, நீயும் உன் கணவரும் என் முன் வந்து உன் திருவடிகளை என் தலையில் வைக்க வேண்டும்.",
+    glossary: [
+      { term: "துரியம் அற்ற உறக்கம்", def: "Deep transcendence beyond ordinary states" },
+      { term: "சென்னி வைக்க", def: "Placing the sacred feet upon the crown" },
+      { term: "துணைவர்", def: "Consort, Lord Shiva" }
+    ]
+  },
+  {
+    id: "verse-90",
+    number: "பாடல் 90 · Verse 90",
+    shortTitle: "வருந்தாவகை என் மனத்தாமரையினில்",
+    audioFile: "audio/verse-90.mp3",
+    templeImageBase: "images/image-90",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "வருந்தாவகை என் மனத்தாமரையினில் வந்து புகுந்து",
+      "இருந்தாள், பழைய இருப்பிடமாக, இனி எனக்குப்",
+      "பொருந்தாது ஒரு பொருள் இல்லை–விண் மேவும் புலவருக்கு",
+      "விருந்தாக வேலை, மருந்தானதை நல்கும் மெல்லியலே."
+    ],
+    transliteration:
+      "Varunthāvagai en manatthāmaraiyinil vanthu pugunthu\n" +
+      "Irunthāḷ, pazhaiya iruppiḍamāga, ini enakku\n" +
+      "Porunthāthu oru poruḷ illai–viṇ mēvum pulavarukku\n" +
+      "Virunthāga vēlai, marunthānathai nalgum melliyalē.",
+    chainStart: "வருந்தாவகை",
+    chainEnd: "மெல்லியலே",
+    chainNote: "Links from Verse 89 ('வருந்தியுமே' → 'வருந்தாவகை'); ends with 'மெல்லியலே' → Verse 91 begins with 'மெல்லிய'.",
+    meaning:
+      "So that I need not grieve, She entered my heart-lotus and dwelt there as Her ancient abode; now nothing is unsuited to me—O tender one who grants the ambrosia that became nectar for celestials at the churning of the ocean.",
+    esoteric:
+      "Connects interiorized devotion back to the Amrita myth.",
+    visualType: "heart-abode",
+    visualCaption: "Manatthāmarai: Dwelling in the Heart-Lotus",
+    tamilPorul: "நான் வருந்தாதபடி என் மனத்தாமரையில் வந்து புகுந்து தன் பழைய இருப்பிடமாக நிலைத்தாள்; கடல் கடைந்த அமுதை நல்கும் மெல்லியலே!",
+    glossary: [
+      { term: "மனத்தாமரை", def: "Lotus of the heart" },
+      { term: "பழைய இருப்பிடம்", def: "Primordial, ancient dwelling" },
+      { term: "மெல்லியல்", def: "Tender, graceful Goddess" }
+    ]
+  },
+  {
+    id: "verse-91",
+    number: "பாடல் 91 · Verse 91",
+    shortTitle: "மெல்லிய நுண் இடை மின் அனையாளை",
+    audioFile: "audio/verse-91.mp3",
+    templeImageBase: "images/image-91",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "மெல்லிய நுண் இடை மின் அனையாளை, விரிசடையோன்",
+      "புல்லிய மென் முலைப் பொன் அனையாளை, புகழ்ந்து, மறை",
+      "சொல்லியவண்ணம் தொழும் அடியாரைத் தொழுமவர்க்கு,",
+      "பல்லியம் ஆர்த்தெழ, வெண் பகடு ஊறும் பதம் தருமே."
+    ],
+    transliteration:
+      "Melliya nuṇ iḍai min anaiyāḷai, virisaḍaiyōn\n" +
+      "Pulliya men mulaip pon anaiyāḷai, pugazhtthu, maṟai\n" +
+      "Solliyavaṇṇam thozhum aḍiyāraith thozhumavarkku,\n" +
+      "Palliyam ārttezha, veṇ pagaḍu ūṟum patham tharumē.",
+    chainStart: "மெல்லிய",
+    chainEnd: "தருமே",
+    chainNote: "Links from Verse 90 ('மெல்லியலே' → 'மெல்லிய'); ends with 'தருமே' → Verse 92 begins with 'பதத்தே'.",
+    meaning:
+      "To those who revere the devotees who praise and worship—as the Vedas prescribe—Her whose slender waist is like lightning and whose soft form is embraced by the wide-locked Lord, She grants a state where instruments resound and auspicious abundance arrives.",
+    esoteric:
+      "Elevates satsanga (honoring devotees) as a direct path to spiritual attainment.",
+    visualType: "satsanga-blessing",
+    visualCaption: "Patham Tharumē: Revering Devotees Brings Auspiciousness",
+    tamilPorul: "மின்னல் போன்ற இடையினளும், சிவபெருமான் தழுவும் பொன்னனையாளும் ஆகியவளை வேதப்படி தொழும் அடியாரைத் தொழுவோர்க்குப் பெரும் சிறப்பும் பதவியும் கிடைக்கும்.",
+    glossary: [
+      { term: "மின் அனையாள்", def: "Luminous as lightning" },
+      { term: "பல்லியம்", def: "Auspicious ensemble of instruments" },
+      { term: "பதம்", def: "Exalted spiritual state" }
+    ]
+  },
+  {
+    id: "verse-92",
+    number: "பாடல் 92 · Verse 92",
+    shortTitle: "பதத்தே உருகி நின் பாதத்திலே",
+    audioFile: "audio/verse-92.mp3",
+    templeImageBase: "images/image-92",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "பதத்தே உருகி, நின் பாதத்திலே மனம் பற்றி, உன்தன்",
+      "இதத்தே ஒழுக அடிமை கொண்டாய், இனியான் ஒருவர்",
+      "மதத்தே மதி மயங்கேன், அவர் போன வழியும் செல்லேன்,",
+      "முதல் தேவர் மூவரும் யாவரும் போற்றும், முகிழ் நகையே."
+    ],
+    transliteration:
+      "Pathatthē urugi, nin pāthatthilē manam paṟṟi, unthan\n" +
+      "Ithattē ozhuga aḍimai koṇḍāy, iniyān oruvar\n" +
+      "Matatthē mathi mayaṅgēn, avar pōna vazhiyum sellēn,\n" +
+      "Muthal thēvar mūvarum yāvarum pōṟṟum, mugizh nagaiyē.",
+    chainStart: "பதத்தே",
+    chainEnd: "முகிழ் நகையே",
+    chainNote: "Links from Verse 91 ('தருமே' → 'பதத்தே'); ends with 'முகிழ் நகையே' → Verse 93 begins with 'நகையே'.",
+    meaning:
+      "Melting in the state of grace, fixing my mind on Your feet, and claiming me in servitude to walk in Your good, You have made me so that I will no longer be deluded by another's sect or walk their path, O budding-smile praised by the primal trinity and all beings.",
+    esoteric:
+      "Expresses exclusive fidelity to the chosen path of devotion.",
+    visualType: "mugizh-nagai",
+    visualCaption: "Mugizh Nagai: Exclusive Fidelity in Grace",
+    tamilPorul: "உன் பதத்தில் உருகி, பாதத்தில் மனம் பற்றி, உன் நல்வழியில் நடக்க என்னை அடிமை கொண்டாய்; இனி வேறு சமய மயக்கத்தில் செல்லேன்.",
+    glossary: [
+      { term: "முகிழ் நகை", def: "Budding, luminous smile" },
+      { term: "இதம்", def: "That which is wholesome and good" },
+      { term: "முதல் தேவர் மூவர்", def: "Brahma, Vishnu, and Shiva" }
+    ]
+  },
+  {
+    id: "verse-93",
+    number: "பாடல் 93 · Verse 93",
+    shortTitle: "நகையே இது இந்த ஞாலம் எல்லாம் பெற்ற நாயகிக்கு",
+    audioFile: "audio/verse-93.mp3",
+    templeImageBase: "images/image-93",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நகையே இது இந்த ஞாலம் எல்லாம் பெற்ற நாயகிக்கு,",
+      "முகையே, முகிழ் முலை மானே, முது கண் முடிவில் அந்த",
+      "வகையே, பிறவியும் வம்பே, மலைமகள் என்பது நாம்,",
+      "மிகையே இவள்தன் தகைமையை நாடி விரும்புவதே."
+    ],
+    transliteration:
+      "Nagaiyē ithu intha ñālam ellām peṟṟa nāyagikku,\n" +
+      "Mugaiyē, mugizh mulai mānē, muthu kaṇ muḍivil antha\n" +
+      "Vagaiyē, piṟaviyum vampē, malaimagaḷ enpathu nām,\n" +
+      "Migaiyē ivaḷthan thagaimaiyai nāḍi virumbuvathē.",
+    chainStart: "நகையே",
+    chainEnd: "விரும்புவதே",
+    chainNote: "Links from Verse 92 ('முகிழ் நகையே' → 'நகையே'); ends with 'விரும்புவதே' → Verse 94 begins with 'விரும்பித்'.",
+    meaning:
+      "This is a jest for the Sovereign who bore all worlds—O bud, fawn-breasted one; at the final closing of aged eyes, even rebirth is fleeting, and calling Her merely 'daughter of the mountain' falls short of seeking Her true nature.",
+    esoteric:
+      "Uses playful irony to push past literal mythology toward transcendent essence.",
+    visualType: "transcendent-jest",
+    visualCaption: "Nāyagi: Beyond Mythic Labels to Essence",
+    tamilPorul: "உலகம் பெற்ற நாயகிக்கு இது ஒரு விளையாட்டே; 'மலைமகள்' என்று சொல்வதும் அவளின் எல்லையற்ற தன்மையைக் குறிக்கப் போதாது.",
+    glossary: [
+      { term: "ஞாலம்", def: "The vast world/cosmos" },
+      { term: "மலைமகள்", def: "Daughter of the mountain (symbolic epithet)" },
+      { term: "தகைமை", def: "True, transcendent nature" }
+    ]
+  },
+  {
+    id: "verse-94",
+    number: "பாடல் 94 · Verse 94",
+    shortTitle: "விரும்பித் தொழும் அடியார் விழிநீர் மல்கி",
+    audioFile: "audio/verse-94.mp3",
+    templeImageBase: "images/image-94",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "விரும்பித் தொழும் அடியார் விழிநீர் மல்கி, மெய் புளகம்",
+      "அரும்பித் ததும்பிய ஆனந்தம் ஆகி, அறிவு இழந்து,",
+      "சுரும்பிற் களித்து, மொழி தடுமாறி, முன் சொன்ன எல்லாம்",
+      "தரும் பித்தர் ஆவர் என்றால், அபிராமி சமயம் நன்றே."
+    ],
+    transliteration:
+      "Virumbith thozhum aḍiyār vizhinīr malgi, mey puḷagam\n" +
+      "Arumbith thathumbiya ānantham āgi, aṟivu izhanthu,\n" +
+      "Surumbiṟ kaḷitthu, mozhi thaḍumāṟi, mun sonna ellām\n" +
+      "Tharum pitthar āvar enṟāl, abirāmi samayam nanrē.",
+    chainStart: "விரும்பித்",
+    chainEnd: "நன்றே",
+    chainNote: "Links from Verse 93 ('விரும்புவதே' → 'விரும்பித்'); ends with 'நன்றே' → Verse 95 begins with 'நன்றே'.",
+    meaning:
+      "If devotees who worship with love—tears brimming, horripilation rising, overflowing with bliss, losing ordinary intellect, intoxicated like bees, speech faltering—become the 'mad ones' who bestow all that was promised, then the path of Abirami is truly supreme.",
+    esoteric:
+      "Celebrates bhakti-unmada (ecstatic God-intoxication) over conventional composure.",
+    visualType: "bhakti-ecstasy",
+    visualCaption: "Abirāmi Samayam: Ecstasy of Devotion",
+    tamilPorul: "அன்போடு தொழும் அடியார் கண்ணீர் பெருகி, மெய் சிலிர்த்து, ஆனந்தப் பித்தர்களாகி வரம் தருவார் என்றால், அபிராமி நெறியே சிறந்தது.",
+    glossary: [
+      { term: "புளகம்", def: "Horripilation / thrill of devotion" },
+      { term: "பித்தர்", def: "Ecstatic lovers intoxicated by the divine" },
+      { term: "அபிராமி சமயம்", def: "The path of devotion to Abirami" }
+    ]
+  },
+  {
+    id: "verse-95",
+    number: "பாடல் 95 · Verse 95",
+    shortTitle: "நன்றே வருகினும் தீதே விளைகினும்",
+    audioFile: "audio/verse-95.mp3",
+    templeImageBase: "images/image-95",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "நன்றே வருகினும், தீதே விளைகினும், நான் அறிவது",
+      "ஒன்றேயும் இல்லை, உனக்கே பரம், எனக்கு உள்ளஎல்லாம்",
+      "அன்றே உனது என்று அளித்து விட்டேன், அழியாத குணக்",
+      "குன்றே, அருட்கடலே, இமவான் பெற்ற கோமளமே."
+    ],
+    transliteration:
+      "Nanṟē varuginum, thīthē viḷaiginum, nān aṟivathu\n" +
+      "Onṟēyum illai, unakkē param, enakku uḷḷaellām\n" +
+      "Anṟē unathu enṟu aḷitthu viṭṭēn, azhiyātha guṇak\n" +
+      "Kunṟē, aruṭkaḍalē, imavān peṟṟa kōmaḷamē.",
+    chainStart: "நன்றே",
+    chainEnd: "கோமளமே",
+    chainNote: "Links from Verse 94 ('நன்றே' → 'நன்றே'); ends with 'கோமளமே' → Verse 96 begins with 'கோமளவல்லியை'.",
+    meaning:
+      "Whether good comes or ill befalls, I know nothing apart from You as Supreme; all that is mine I surrendered to You long ago, O imperishable mountain of virtues, ocean of grace, gentle one born to Himavan.",
+    esoteric:
+      "A concise statement of total sharanagati (surrender of agency and outcomes).",
+    visualType: "total-surrender",
+    visualCaption: "Kōmaḷamē: Total Surrender of Outcomes",
+    tamilPorul: "நன்மை வந்தாலும் தீமை வந்தாலும் உன்னைத் தவிர வேறொன்றும் அறியேன்; எனக்குரிய அனைத்தையும் அன்றே உனக்கு அளித்துவிட்டேன்.",
+    glossary: [
+      { term: "குணக்குன்று", def: "Imperishable mountain of virtues" },
+      { term: "அருட்கடல்", def: "Ocean of grace" },
+      { term: "கோமளம்", def: "Tender, gracious beauty" }
+    ]
+  },
+  {
+    id: "verse-96",
+    number: "பாடல் 96 · Verse 96",
+    shortTitle: "கோமளவல்லியை அல்லியந் தாமரைக் கோயில்",
+    audioFile: "audio/verse-96.mp3",
+    templeImageBase: "images/image-96",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "கோமளவல்லியை, அல்லியந் தாமரைக் கோயில் வைகும்",
+      "யாமள வல்லியை, ஏதம் இலாளை, எழுதரிய",
+      "சியாமளை மேனிச் சகலகலா மயில்தன்னை, தம்மால்",
+      "ஆமளவும் தொழுவார், எழு பாருக்கும் ஆதிபரே."
+    ],
+    transliteration:
+      "Kōmaḷavalliyai, alliyan thāmaraik kōyil vaigum\n" +
+      "Yāmaḷa valliyai, ētham ilāḷai, ezhuthariya\n" +
+      "Siyāmaḷai mēnich sagalakalā mayilthannai, thammāl\n" +
+      "Āmaḷavum thozhuvār, ezhu pārukkum āthiparē.",
+    chainStart: "கோமளவல்லியை",
+    chainEnd: "ஆதிபரே",
+    chainNote: "Links from Verse 95 ('கோமளமே' → 'கோமளவல்லியை'); ends with 'ஆதிபரே' → Verse 97 begins with 'ஆதித்தன்'.",
+    meaning:
+      "Those who worship—to the fullest extent they are able—Komalavalli, Shyamala-valli dwelling in the lotus shrine, faultless Shyamala, the peacock of all arts beyond depiction, become sovereign lords over the seven worlds.",
+    esoteric:
+      "Links Shyamala aesthetics with mastery over arts and spiritual authority.",
+    visualType: "sakala-kala-mayil",
+    visualCaption: "Siyāmaḷai: Sovereign of Arts & Wisdom",
+    tamilPorul: "கோமளவல்லியும், தாமரைக் கோயில் சியாமளவல்லியும், சகலகலா மயிலுமான அன்னையைத் தங்களால் இயன்றவரை தொழுவோர் ஏழுலகிற்கும் தலைவராவர்.",
+    glossary: [
+      { term: "சியாமளை", def: "Emerald-hued Goddess of music and wisdom" },
+      { term: "சகலகலா மயில்", def: "Peacock embodying all arts" },
+      { term: "ஆதிபர்", def: "Sovereign lords" }
+    ]
+  },
+  {
+    id: "verse-97",
+    number: "பாடல் 97 · Verse 97",
+    shortTitle: "ஆதித்தன் அம்புலி அங்கி குபேரன்",
+    audioFile: "audio/verse-97.mp3",
+    templeImageBase: "images/image-97",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "ஆதித்தன், அம்புலி, அங்கி, குபேரன், அமரர்தம் கோன்,",
+      "போதிற் பிரமன், புராரி, முராரி, பொதியமுனி,",
+      "காதிப், பொருபடைக் கந்தன், கணபதி, காமன், முதல்",
+      "சாதித்த புண்ணியர் எண்ணிலர், போற்றுவர் தையலையே."
+    ],
+    transliteration:
+      "Āthitthan, ambuli, aṅgi, kubēran, amararttham kōn,\n" +
+      "Pōthiṟ piraman, purāri, murāri, pothiyamuni,\n" +
+      "Kāthip, porupaḍaik kanthan, gaṇapathi, kāman, muthal\n" +
+      "Sāthittha puṇṇiyar eṇṇilar, pōṟṟuvar thaiyalaiyē.",
+    chainStart: "ஆதித்தன்",
+    chainEnd: "தையலையே",
+    chainNote: "Links from Verse 96 ('ஆதிபரே' → 'ஆதித்தன்'); ends with 'தையலையே' → Verse 98 begins with 'தைவந்து'.",
+    meaning:
+      "Aditya, Chandra, Agni, Kubera, Indra, Brahma on the lotus, Shiva, Vishnu, Agastya, Murugan of conquering host, Ganesha, Kamadeva, and countless meritorious beings praise this Goddess.",
+    esoteric:
+      "Catalogues cosmic and mythic authorities converging in praise of Devi.",
+    visualType: "cosmic-chorus",
+    visualCaption: "Thaiyalaiyē: Cosmic Chorus of Praise",
+    tamilPorul: "சூரியன், சந்திரன், அக்னி, குபேரன், இந்திரன், பிரமன், சிவன், திருமால், அகத்தியர், கந்தன், கணபதி, காமன் முதலான எண்ணற்றோர் இத்தேவியைப் போற்றுவர்.",
+    glossary: [
+      { term: "ஆதித்தன் / அம்புலி", def: "Sun (Aditya) and Moon (Chandra)" },
+      { term: "புராரி / முராரி", def: "Shiva and Vishnu" },
+      { term: "பொதியமுனி", def: "Sage Agastya" }
+    ]
+  },
+  {
+    id: "verse-98",
+    number: "பாடல் 98 · Verse 98",
+    shortTitle: "தைவந்து நின் அடித் தாமரை சூடிய சங்கரற்கு",
+    audioFile: "audio/verse-98.mp3",
+    templeImageBase: "images/image-98",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "தைவந்து நின் அடித் தாமரை சூடிய சங்கரற்குக்,",
+      "கைவந்த தீயும், தலை வந்த ஆறும் கரந்தது எங்கே,",
+      "மெய் வந்த நெஞ்சின் அல்லால் ஒருகாலும் விரகர் தங்கள்",
+      "பொய்வந்த நெஞ்சில் புகல் அறியா மடப் பூங்குயிலே."
+    ],
+    transliteration:
+      "Thaivanthu nin aḍith thāmarai sūḍiya saṅgaraṟkuk,\n" +
+      "Kaivantha thīyum, thalai vantha āṟum karanthathu eṅgē,\n" +
+      "Mey vantha nenjin allāl orugālum viragar thaṅgaḷ\n" +
+      "Poyvantha nenjil pugal aṟiyā maḍap pūṅkuyilē.",
+    chainStart: "தைவந்து",
+    chainEnd: "பூங்குயிலே",
+    chainNote: "Links from Verse 97 ('தையலையே' → 'தைவந்து'); ends with 'பூங்குயிலே' → Verse 99 begins with 'குயிலாய்'.",
+    meaning:
+      "Where did the fire in His hand and the river on His head vanish for Shankara who adorned Himself with Your lotus feet? O tender flower-cuckoo who finds no refuge in the deceitful hearts of pretenders, dwelling only in hearts of truth.",
+    esoteric:
+      "Contrasts authentic inwardness with performative devotion.",
+    visualType: "truthful-heart",
+    visualCaption: "Pūṅkuyilē: Refuge Only in Hearts of Truth",
+    tamilPorul: "உன் திருவடியைச் சூடிய சங்கரனின் கையில் உள்ள தீயும் தலையில் உள்ள கங்கையும் எங்கே மறைந்தன? பொய் நெஞ்சில் புகாத உண்மை நெஞ்சில் உறையும் பூங்குயிலே!",
+    glossary: [
+      { term: "கைவந்த தீ", def: "Sacred fire held in Shiva's hand" },
+      { term: "தலை வந்த ஆறு", def: "Ganga descending upon Shiva's head" },
+      { term: "பூங்குயில்", def: "Tender flower-cuckoo" }
+    ]
+  },
+  {
+    id: "verse-99",
+    number: "பாடல் 99 · Verse 99",
+    shortTitle: "குயிலாய் இருக்கும் கடம்பாடவியிடை",
+    audioFile: "audio/verse-99.mp3",
+    templeImageBase: "images/image-99",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "குயிலாய் இருக்கும் கடம்பாடவியிடை, கோலவியல்",
+      "மயிலாய் இருக்கும் இமயாசலத்திடை, வந்து உதித்த",
+      "வெயிலாய் இருக்கும் விசும்பில், கமலத்தின் மீது அன்னமாம்,",
+      "கயிலாயருக்கு அன்று இமவான் அளித்த கனங்குழையே."
+    ],
+    transliteration:
+      "Kuyilāy irukkum kaḍambāḍaviyiḍai, kōlaviyal\n" +
+      "Mayilāy irukkum imayāsalatthiḍai, vanthu uthittha\n" +
+      "Veyilāy irukkum visumpil, kamalatthin mīthu annamām,\n" +
+      "Kayilāyarukku anṟu imavān aḷittha kanaṅkuzhaiyē.",
+    chainStart: "குயிலாய்",
+    chainEnd: "கனங்குழையே",
+    chainNote: "Links from Verse 98 ('பூங்குயிலே' → 'குயிலாய்'); ends with 'கனங்குழையே' → Verse 100 begins with 'குழையத்'.",
+    meaning:
+      "A cuckoo in the Kadamba grove, a graceful peacock on Mount Himalaya, rising radiance in the sky, a swan upon the lotus—O noble-eared one whom Himavan gave to the Lord of Kailasa.",
+    esoteric:
+      "Pairs elemental metaphors with the anthathi lead-in to the final verse.",
+    visualType: "elemental-swan",
+    visualCaption: "Kanaṅkuzhaiyē: Elemental Harmony & Grace",
+    tamilPorul: "கடம்ப வனத்தில் குயிலாகவும், இமயத்தில் மயிலாகவும், ஆகாயத்தில் ஒளியாகவும், தாமரையில் அன்னமாகவும் விளங்கும் அன்னையே!",
+    glossary: [
+      { term: "கடம்பாடவி", def: "Sacred Kadamba grove" },
+      { term: "அன்னம்", def: "Sacred swan upon the lotus" },
+      { term: "கனங்குழை", def: "Noble one adorned with radiant ear-ornaments" }
+    ]
+  },
+  {
+    id: "verse-100",
+    number: "பாடல் 100 · Verse 100",
+    shortTitle: "குழையத் தழுவிய கொன்றையந் தார்",
+    audioFile: "audio/verse-100.mp3",
+    templeImageBase: "images/image-100",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "குழையத் தழுவிய கொன்றையந் தார் கமழ் கொங்கைவல்லி,",
+      "கழையைப் பொருத திருநெடுந் தோளும், கரும்பு வில்லும்,",
+      "விழையப் பொரு திறல் வேரியம் பாணமும், வெண் நகையும்,",
+      "உழையைப் பொருகண்ணும், நெஞ்சில், எப்போதும் உதிக்கின்றவே."
+    ],
+    transliteration:
+      "Kuzhaiyath thazhuviya konraiyan thār kamazh koṅgaivalli,\n" +
+      "Kazhaiyaip porutha thiruneḍun thōḷum, karumbu villum,\n" +
+      "Vizhaiyap poru thiṟal vēriyam bāṇamum, veṇ nagaiyum,\n" +
+      "Uzhaiyaip porukaṇṇum, nenjil, eppōthum uthikkinravē.",
+    chainStart: "குழையத்",
+    chainEnd: "உதிக்கின்றவே (→ Verse 1)",
+    chainNote: "Closes the 100-verse garland of Abirami Anthathi, looping gently back to Verse 1 ('உதிக்கின்ற').",
+    meaning:
+      "Embracing her with fragrant Konrai garlands, the Goddess of grace, her bamboo-like long arms, sugarcane bow, potent fragrant arrows, bright smile, and fawn-like eyes rise forever within my heart.",
+    esoteric:
+      "Seals the 100-verse cycle with an enduring inner vision, returning seamlessly to the rising dawn of Verse 1.",
+    visualType: "anthathi-circle",
+    visualCaption: "Uthikkinravē: Completing the 100-Verse Garland",
+    tamilPorul: "கொன்றை மாலை சூடிய இறைவனைத் தழுவும் அபிராமி வல்லியின் திருத்தோள்களும், கரும்பு வில்லும், மலரம்புகளும், புன்னகையும், மான் விழிகளும் என் நெஞ்சில் எப்போதும் உதிக்கின்றன.",
+    glossary: [
+      { term: "கொங்கைவல்லி", def: "Goddess of tender, fragrant grace" },
+      { term: "கரும்பு வில்", def: "Sugarcane bow" },
+      { term: "உதிக்கின்றவே", def: "Rising forever within the heart (looping to Verse 1)" }
+    ]
+  },
+  {
+    id: "noolpayan",
+    number: "நூற்பயன் · Phalaśruti",
+    shortTitle: "ஆத்தாளை எங்கள் அபிராம வல்லியை",
+    audioFile: "audio/noolpayan.mp3",
+    templeImageBase: "images/image-100",
+    templeName: "Kamakshi Ambal",
+    lines: [
+      "ஆத்தாளை எங்கள் அபிராம வல்லியை, அண்டம் எல்லாம்",
+      "பூத்தாளை, மாதுளம் பூ நிறத்தாளை, புவி அடங்கக்",
+      "காத்தாளை, அங்குச பாசம், குசுமம், கரும்பும், அங்கை",
+      "சேர்த்தாளை, முக்கண்ணியைத் தொழுவார்க்கு, ஒரு தீங்கு இல்லையே."
+    ],
+    transliteration:
+      "Ātthāḷai eṅgaḷ abirāma valliyai, aṇḍam ellām\n" +
+      "Pūtthāḷai, māthuḷam pū niṟatthāḷai, puvi aḍaṅgak\n" +
+      "Kātthāḷai, aṅgusa pāsam, kusumam, karumbum, aṅgai\n" +
+      "Sērtthāḷai, mukkaṇṇiyaith thozhuvārkku, oru thīṅgu illaiyē.",
+    chainStart: "ஆத்தாளை",
+    chainEnd: "தீங்கு இல்லையே",
+    chainNote: "Concluding Phalaśruti (நூற்பயன்) — the spiritual fruit of reciting the entire Abirami Anthathi.",
+    meaning:
+      "For those who worship our Mother Abirami Valli—who blossomed forth all the universes, who is the hue of the pomegranate flower, who protects the entire earth, who holds the goad, noose, flower arrows, and sugarcane bow in Her lovely hands, and who is the three-eyed Goddess—no harm shall ever come!",
+    esoteric:
+      "Seals the recitation with complete protection (abhaya): meditation on the Mother's form and attributes dissolves fear and grants auspiciousness.",
+    visualType: "anthathi-circle",
+    visualCaption: "நூற்பயன்: No Harm Shall Come to Those Who Worship Abirami",
+    tamilPorul: "அண்டமெல்லாம் தோற்றுவித்தவளும், மாதுளம்பூ நிறத்தாளும், உலகம் முழுவதையும் காப்பவளும், அங்குசம், பாசம், மலர்க்கணைகள், கரும்பு வில் ஆகியவற்றை அழகிய கைகளில் ஏந்தியவளும், முக்கண்ணியுமான எங்கள் தாய் அபிராமி வல்லியைத் தொழுவார்க்கு ஒரு தீங்கும் வராது.",
+    glossary: [
+      { term: "நூற்பயன்", def: "Phalaśruti — the fruit/benefit of reciting the sacred text" },
+      { term: "அங்குச பாசம்", def: "The goad (aṅkuśa) and noose (pāśa) held in Her hands" },
+      { term: "குசுமம், கரும்பும்", def: "Flower arrows (kusumam) and sugarcane bow" },
+      { term: "முக்கண்ணி", def: "The three-eyed Goddess (Sun, Moon, and Fire)" }    ]
   }
 ];
