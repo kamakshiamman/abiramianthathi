@@ -1,4 +1,4 @@
-// Abirami Anthathi Stanza Dataset (Kaappu + Verses 1–10)
+// Abirami Anthathi Stanza Dataset (Kaappu + Verses 1–100 + Noolpayan)
 // Reference credit: https://valmikiramayanam.in/?p=6348
 const ABIRAMI_DATA = [
   {
@@ -62,7 +62,7 @@ const ABIRAMI_DATA = [
       "Dawn crimson light symbolizes primordial electromagnetic awakening—the transition from unmanifest stillness into vibrant luminous energy.",
     visualType: "crimson-dawn",
     visualCaption: "Uthikkinra Sengkathir: Divine Vermilion & Golden Dawn of Abirami",
-    tamilPorul: "உதிக்கின்ற செங்கதிரோனும் நெற்றியின் மையத்திலி டுகின்ற சிந்தூரத் திலகமும், ஞானம் கைவரப் பெற்றவர்களே மதிக்கின்ற மாணிக்கமும், மாதுளை மலரும், தாமரை மலரில் தோன்றிய இலக்குமி துதி செய்கின்ற மின்னற் கொடியும், மென் மணம் வீசும் குங்குமக் குழம்பும் ஆகிய அனைத்தையும் போன்ற தென்று நூல்கள் யாவும் பாராட்டிக் கூறும் திருமேனியைக் கொண்ட அபிராமி அன்னையே எனக்கு மேலான துணையாவாள்.",
+    tamilPorul: "உதிக்கின்ற செங்கதிரோனும் நெற்றியின் மையத்திலிடுகின்ற சிந்தூரத் திலகமும், ஞானம் கைவரப் பெற்றவர்களே மதிக்கின்ற மாணிக்கமும், மாதுளை மலரும், தாமரை மலரில் தோன்றிய இலக்குமி துதி செய்கின்ற மின்னற் கொடியும், மென் மணம் வீசும் குங்குமக் குழம்பும் ஆகிய அனைத்தையும் போன்ற தென்று நூல்கள் யாவும் பாராட்டிக் கூறும் திருமேனியைக் கொண்ட அபிராமி அன்னையே எனக்கு மேலான துணையாவாள்.",
     glossary: [
       { term: "செங்கதிர் (Sengkathir)", def: "Crimson rays of the rising morning sun" },
       { term: "மாதுளம்போது", def: "Bud of the pomegranate flower, glowing deep coral-red" },
@@ -120,7 +120,7 @@ const ABIRAMI_DATA = [
       "Aṟinthēn, evarum aṟiyā maṟaiyai, aṟinthukoṇḍu\n" +
       "Seṟinthēn, ninathu thiruvaḍikkē,- thiruvē! - veruvip\n" +
       "Piṟinthēn, nin anbar perumai eṇṇātha karuma nenjāl,\n" +
-      "Maṟinthē விழும் naragukku uṟavāya manitharaiyē.",
+      "Maṟinthē vizhum naragukku uṟavāya manitharaiyē.",
     chainStart: "அறிந்தேன்",
     chainEnd: "மனிதரையே",
     chainNote: "Links from Verse 2 ('அறிந்தனமே' → 'அறிந்தேன்'); ends with 'மனிதரையே' → Verse 4 begins with 'மனிதரும்'.",
@@ -266,7 +266,7 @@ const ABIRAMI_DATA = [
       "The churning rod metaphor captures oscillatory kinetic agitation in samsara, resolved only when anchored to the invariant center.",
     visualType: "cosmic-churn",
     visualCaption: "Sacred Axis & Stillness Beyond the Cosmic Churn",
-    tamilPorul: "தாமரை மலரில் உறைகின்ற பிரமதேவனும், பிறைச் சந்திரனைச் சிரசில் தரித்த உன் பாதியாகிய சிவபிரானும், பாற் கடலில் பள்ளி கொண்ட திருமாலும், வணங்கி எந்நாளும் துதித்து மகிழும் செம்மைமிக்க திருவடிகளையும் செந்தூரத் திலகமணி ந்த திருமுகத்தையும் கொண்ட பேரழகுமிக்க அன்னையே! தயிர் கடையும் மத்தைப் போல, பிறவிக் கடலாம் சுழலில் சிக்கி அலை யாமல், ஒப்பற்ற பேரின் நிலைலை நான் அடையும்படி திரு வுள்ளம் கொண்டருள்வாயாக!",
+    tamilPorul: "தாமரை மலரில் உறைகின்ற பிரமதேவனும், பிறைச் சந்திரனைச் சிரசில் தரித்த உன் பாதியாகிய சிவபிரானும், பாற் கடலில் பள்ளி கொண்ட திருமாலும், வணங்கி எந்நாளும் துதித்து மகிழும் செம்மைமிக்க திருவடிகளையும் செந்தூரத் திலகமணி ந்த திருமுகத்தையும் கொண்ட பேரழகுமிக்க அன்னையே! தயிர் கடையும் மத்தைப் போல, பிறவிக் கடலாம் சுழலில் சிக்கி அலை யாமல், ஒப்பற்ற பேரின் நிலையை நான் அடையும்படி திரு வுள்ளம் கொண்டருள்வாயாக!",
     glossary: [
       { term: "ததி (Thathi)", def: "Curd being churned" },
       { term: "மத்து (Matthu)", def: "Wooden churning rod spinning back and forth" },
@@ -584,7 +584,7 @@ const ABIRAMI_DATA = [
       "அவ்வியம் தீர்த்து என்னை ஆண்ட, பொற் பாதமும் ஆகிவந்து,",
       "வெவ்விய காலன் என்மேல் வரும்போது, வெளி நிற்கவே."
     ],
-    transliteration: "Vavviya pāgatthu iṟaivarum nīyum magizhnthirukkum\nSevviyum, ungaḷ thirumaṇak kōlamum, sinthaiyuḷḷē\nAvviyam thīrtthu ennai āṇḍa, poṟ pāthamum āgivanthe,\nVevviya kālan enmēl varumpōthu, veḷi niṟkavē.",
+    transliteration: "Vavviya pāgatthu iṟaivarum nīyum magizhnthirukkum\nSevviyum, ungaḷ thirumaṇak kōlamum, sinthaiyuḷḷē\nAvviyam thīrtthu ennai āṇḍa, poṟ pāthamum āgivanthu,\nVevviya kālan enmēl varumpōthu, veḷi niṟkavē.",
     chainStart: "வவ்விய",
     chainEnd: "நிற்கவே",
     chainNote: "Links from Verse 17 ('வவ்வியதே' → 'வவ்விய'); ends with 'நிற்கவே' → Verse 19 begins with 'வெளிநின்ற'.",
@@ -1503,10 +1503,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-51",
     templeName: "Kamakshi Ambal",
     lines: [
-      "அரண் அறியேன், எவ்வுயிர்க்கும் ஆதாரமாய் நின்ற",
-      "பராபரையே! என் பாவப் படுகுழியை",
-      "நிரப்பும் அருட்கடலே! நின் பாதம் அல்லது",
-      "சரண் அறியேன், தாயே, அருள் தா."
+      "அரணம் பொருள் என்றுஅருள் ஒன்று இலாத அசுரர் தங்கள்",
+      "முரண் அன்று அழிய, முனிந்த பெம்மானும், முகுந்தனுமே,",
+      "சரணம் சரணம் என நின்ற நாயகி, தன் அடியார்,",
+      "மரணம் பிறவி இரண்டும் எய்தார், இந்த வையகத்தே."
     ],
     transliteration: "Araṇ aṟiyēn, evvuyirkkum āthāramāy ninra\nParāparaiyē! En pāvap paḍuguzhiyai\nNirappum aruṭkaḍalē! Nin pātham allathu\nSaraṇ aṟiyēn, thāyē, aruḷ thā.",
     chainStart: "அரண்",
@@ -1531,10 +1531,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-52",
     templeName: "Kamakshi Ambal",
     lines: [
-      "தாயே, எனை ஆண்ட தயாநிதியே, நின்",
-      "சேவடியைச் சேரும் திருவருள் தந்தருள்வாய்;",
-      "மாய இருள் நீக்கும் மணிவிளக்கே, என்",
-      "காயம் அழியினும் கைவிடேல்."
+      "வையம் துரகம் மதகரிமா மகுடம், சிவிகை,",
+      "பெய்யும் கனகம் பெருவிலை ஆரம், பிறை முடித்த",
+      "ஐயன் திருமனையாள், அடித் தாமரைக்கு, அன்பு முன்பு",
+      "செய்யும் தவமுடையார்க்கு உளவாகிய, சின்னங்களே."
     ],
     transliteration: "Thāyē, enai āṇḍa thayānithiyē, nin\nSēvaḍiyai sērum thiruvaruḷ thantharuḷvāy;\nMāya iruḷ nīkkum maṇiviḷakkē, en\nKāyam azhiyinum kaiviḍēl.",
     chainStart: "தாயே",
@@ -1559,10 +1559,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-53",
     templeName: "Kamakshi Ambal",
     lines: [
-      "கைவிடேல் என்றேன், கலங்கும் என் நெஞ்சத்தில்",
-      "வைத்த நின் பாதம் மறவா வரம் அருள்வாய்;",
-      "மெய்ப்பொருளாய் நின்ற விமலையே, எங்கும்",
-      "தப்பாது காக்கும் தயாபரியே."
+      "சின்னஞ் சிறிய மருங்கினில் சாத்திய செய்ய பட்டும்,",
+      "பென்னம் பெரிய முலையும், முத்தாரமும், பிச்சி மொய்த்த",
+      "கன்னங்கரிய குழலும், கண் மூன்றும், கருத்தில் வைத்துத்,",
+      "தன்னந்தனி இருப்பார்க்கு, இது போலும், தவம் இல்லையே."
     ],
     transliteration: "Kaiviḍēl enrēn, kalangum en nenjatthil\nVaittha nin pātham maṟavā varam aruḷvāy;\nMeypporuḷāy ninra vimalaiyē, engum\nThappāthu kākkum thayāpariyē.",
     chainStart: "கைவிடேல்",
@@ -1587,10 +1587,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-54",
     templeName: "Kamakshi Ambal",
     lines: [
-      "தயாபரியே, நின் தாளிணை போற்றி, பொய்",
-      "மாயை வலைதனை விட்டொழிந்தேன்;",
-      "ஓயாது உனையே உளத்தினில் வைத்தேன்,",
-      "தாயார் இனி வேறு தாரணிமேல் இலையே."
+      "இல்லாமை சொல்லி, ஒருவர் தம்பால் சென்று, இழிவுபட்டு",
+      "நில்லாமை நெஞ்சில் நினைகுவிரேல், நித்தம் நீடு தவம்,",
+      "கல்லாமை கற்ற கயவர் தம்பால், ஒரு காலத்திலும்",
+      "செல்லாமை வைத்த, திரிபுரை பாதங்கள் சேர்மின்களே."
     ],
     transliteration: "Thayāpariyē, nin thāḷiṇai pōṟṟi, poy\nMāyai valaithanai viṭṭozhinthēn;\nŌyāthu unaiyē uḷatthinil vaitthēn,\nThāyār ini vēṟu thāraṇimēl ilaiyē.",
     chainStart: "தயாபரியே",
@@ -1615,10 +1615,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-55",
     templeName: "Kamakshi Ambal",
     lines: [
-      "இலை என் குறைகள், இறைவியே உன்னை",
-      "நிலைகொண்டு நெஞ்சில் நினைத்த பின்னே;",
-      "மலைமகள் நீயே மருந்தென்று அறிந்தேன்,",
-      "அலைகடல் வாழ்வில் அமைதி கண்டேனே."
+      "மின் ஆயிரம் ஒரு மெய் வடிவு ஆகி விளங்குகின்ற",
+      "அன்னாள், அகமகிழ் ஆனந்தவல்லி, அருமறைக்கு",
+      "முன்னாய், நடு எங்கும் ஆய், முடிவாய முதல்வி தன்னை,",
+      "உன்னாது ஒழியினும், உன்னினும், வேண்டுவது ஒன்று இல்லையே."
     ],
     transliteration: "Ilai en kuṟaigaḷ, iṟaiviyē unnai\nNilaikoṇḍu nenjil ninaittha pinnē;\nMalaimagaḷ nīyē marunthenru aṟinthēn,\nAlaikaḍal vāzhvil amaithi kaṇḍēnē.",
     chainStart: "இலை",
@@ -1643,10 +1643,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-56",
     templeName: "Kamakshi Ambal",
     lines: [
-      "கண்டேன் உன் அருள், கருணைக் கடலே,",
-      "பண்டே செய்த பாவம் பறந்தோட,",
-      "தொண்டே செய்யத் துணிந்தது என் உள்ளம்,",
-      "வெண்டேர் ஒளி போல் விளங்கும் திருவே."
+      "ஒன்றாய் அரும்பி, பலவாய் விரிந்து, இவ் உலகு எங்குமாய்",
+      "நின்றாள், அனைத்தையும் நீங்கி நிற்பாள், என்றன் நெஞ்சினுள்ளே",
+      "பொன்றாது நின்று புரிகின்றவா, இப்பொருள் அறிவார்,",
+      "அன்று ஆலிலையில் துயின்ற பெம்மானும், என் ஐயனுமே."
     ],
     transliteration: "Kaṇḍēn un aruḷ, karuṇaik kaḍalē,\nPaṇḍē seytha pāvam paṟanthōḍa,\nThoṇḍē seyyath thuṇinthathu en uḷḷam,\nVeṇḍēr oḷi pōl viḷangum thiruvē.",
     chainStart: "கண்டேன்",
@@ -1671,12 +1671,12 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-57",
     templeName: "Kamakshi Ambal",
     lines: [
-      "திருவே, என் சிந்தை தெளிந்திட வந்த",
-      "குருவே, குணக்குன்றே, கோதிலா அமுதே,",
-      "அருவே, உருவே, அகிலம் நிறைந்த",
-      "ஒருவே, உனக்கே உரியவன் நானே."
+      "ஐயன் அளந்தபடி இரு நாழி கொண்டு, அண்டம் எல்லாம்",
+      "உய்ய அறம் செய்யும் உன்னையும் போற்றி, ஒருவர் தம்பால்",
+      "செய்ய பசுந்தமிழ்ப் பாமாலையும் கொண்டு சென்று, பொய்யும்",
+      "மெய்யும் இயம்பவைத்தாய், இதுவோ ௨ன்தன் மெய்யருளே."
     ],
-    transliteration: "Thiruvē, en sinthai theḷinthiḍa vantha\nGuruvē, guṇakkunrē, kōthilā amuthē,\nAruvē, uruvē, agulam niṟaintha\nOruvē, unakkē uriyavan nānē.",
+    transliteration: "Thiruvē, en sinthai theḷinthiḍa vantha\nGuruvē, guṇakkunrē, kōthilā amuthē,\nAruvē, uruvē, agilam niṟaintha\nOruvē, unakkē uriyavan nānē.",
     chainStart: "திருவே",
     chainEnd: "நானே",
     chainNote: "Links from Verse 56 ('திருவே' → 'திருவே').",
@@ -1699,10 +1699,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-58",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நானே என்ற எண்ணம் நலிந்து போக,",
-      "வானே என விரிந்த வல்லபையே,",
-      "தேனே, தெளிந்த செழுமறை முடிவே,",
-      "கோனே, உன் புகழ் கூறுவன் நாளும்."
+      "அருணாம்புயத்தும் என் சித்தாம்புயத்தும், அமர்ந்திருக்கும்",
+      "தருணாம்புயமுலைத் தையல் நல்லாள், தகை சேர் நயனக்",
+      "கருணாம்புயமும், வதனாம்புயமும், கராம்புயமும்,",
+      "சரணாம்புயமும் அல்லால் கண்டிலேன் ஒரு தஞ்சமுமே."
     ],
     transliteration: "Nānē enra eṇṇam nalinthu pōga,\nVānē ena virintha vallabaiyē,\nThēnē, theḷintha sezhumarai muḍivē,\nKōnē, un pugazh kūṟuvan nāḷum.",
     chainStart: "நானே",
@@ -1727,10 +1727,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-59",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நாளும் உனைத் தொழும் நல்லடியார்க்கு,",
-      "வாளும் வினைகளும் வந்து அணுகா;",
-      "தோளும் சிரமும் தாழ்த்தித் தொழுதேன்,",
-      "மீளும் வழியெனக்குக் காட்டும் மெல்லியலே."
+      "தஞ்சம் பிறிது இல்லை ஈது அல்லது என்று, உன் தவநெறிக்கே",
+      "நெஞ்சம் பயில நினைக்கின்றிலேன், ஒற்றை நீள்சிலையும்,",
+      "அஞ்சு அம்பும், இக்கு அலராகி நின்றாய், அறியார் எனினும்,",
+      "பஞ்சு அஞ்சும் மெல் அடியார், அடியார் பெற்ற பாலரையே."
     ],
     transliteration: "Nāḷum unaith thozhum nallaḍiyārkku,\nVāḷum vinaigaḷum vanthu aṇugā;\nThōḷum siramum thāzhtthith thozhuthēn,\nMīḷum vazhiyenakkuk kāṭṭum melliyalē.",
     chainStart: "நாளும்",
@@ -1755,10 +1755,10 @@ const ABIRAMI_DATA = [
     templeImageBase: "images/image-60",
     templeName: "Kamakshi Ambal",
     lines: [
-      "மெல்லிய சக்தியோடு சிவம் இயங்க,",
-      "எல்லா உலகும் எழுந்தருளும்;",
-      "நல்லோர்கள் போற்றும் நாயகி உன்",
-      "சொல்லும் செயலும் துணை எனக்கே."
+      "பாலினும் சொல் இனியாய், பனி மா மலர்ப் பாதம் வைக்க,",
+      "மாலினும்தேவர் வணங்க நின்றோன் கொன்றை வார் சடையின்",
+      "மேலினும், கீழ்நின்று வேதங்கள் பாடும் மெய்ப் பீடம் ஒரு",
+      "நாலினும் சால நன்றோ, அடியேன் முடை நாய்த் தலையே."
     ],
     transliteration: "Melliya sakthiyōḍu sivam iyanga,\nEllā ulagum ezhuntharuḷum;\nNallōrgaḷ pōṟṟum nāyagi un\nSollum seyalum thuṇai enakkē.",
     chainStart: "மெல்லிய",
@@ -3051,6 +3051,7 @@ const ABIRAMI_DATA = [
       { term: "நூற்பயன்", def: "Phalaśruti — the fruit/benefit of reciting the sacred text" },
       { term: "அங்குச பாசம்", def: "The goad (aṅkuśa) and noose (pāśa) held in Her hands" },
       { term: "குசுமம், கரும்பும்", def: "Flower arrows (kusumam) and sugarcane bow" },
-      { term: "முக்கண்ணி", def: "The three-eyed Goddess (Sun, Moon, and Fire)" }    ]
+      { term: "முக்கண்ணி", def: "The three-eyed Goddess (Sun, Moon, and Fire)" }
+    ]
   }
 ];
