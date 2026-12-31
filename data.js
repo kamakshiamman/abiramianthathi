@@ -1778,530 +1778,607 @@ const ABIRAMI_DATA = [
   {
     id: "verse-61",
     number: "பாடல் 61 · Verse 61",
-    shortTitle: "எனக்கே அருள்வாய்",
+    shortTitle: "நாயேனையும் இங்கு ஒரு பொருளாக",
     audioFile: "audio/verse-61.mp3",
     templeImageBase: "images/image-61",
     templeName: "Kamakshi Ambal",
     lines: [
-      "எனக்கே அருள்வாய், இமயப் பாவாய்,",
-      "மனக்கே இருளை மாற்றும் ஒளியே;",
-      "உனக்கே அடிமை என்று உரைத்தேன்,",
-      "தனக்கே உரிமைத் தாயும் நீயே."
+      "நாயேனையும் இங்கு ஒரு பொருளாக நயந்து வந்து,",
+      "நீயே நினைவின்றி ஆண்டு கொண்டாய், நின்னை உள்ளவண்ணம்",
+      "பேயேன் அறியும் அறிவு தந்தாய், என்ன பேறு பெற்றேன்",
+      "தாயே, மலைமகளே, செங்கண் மால் திருத் தங்கைச்சியே."
     ],
-    transliteration: "Enakkē aruḷvāy, imayap pāvāy,\nManakkē iruḷai māṟṟum oḷiyē;\nUnakkē aḍimai enru uraitthēn,\nThanakkē urimaith thāyum nīyē.",
-    chainStart: "எனக்கே",
-    chainEnd: "நீயே",
-    chainNote: "Links from Verse 60 ('எனக்கே' → 'எனக்கே').",
-    meaning: "Grant Your grace to me, O Maiden of the Himalayas, O light that transforms the mind's darkness! I have declared myself Your servant—You alone are my rightful Mother.",
-    esoteric: "Acknowledging the light within turns mental darkness into transparent clarity.",
+    transliteration:
+      "Nāyēnaiyum iṅgu oru poruḷāga nayanthu vanthu,\n" +
+      "Nīyē ninaivinṟi āṇḍu koṇḍāy, ninnai uḷḷavaṇṇam\n" +
+      "Pēyēn aṟiyum aṟivu thanthāy, enna pēṟu peṟṟēn\n" +
+      "Thāyē, malaimagaḷē, seṅgaṇ māl thiruth thaṅgaichiyē.",
+    chainStart: "நாயேனையும்",
+    chainEnd: "தங்கைச்சியே",
+    chainNote: "Links from Verse 60 ('முடை நாய்த் தலையே' → 'நாயேனையும்'); ends with 'தங்கைச்சியே' → Verse 62 begins with 'தங்கச்'.",
+    meaning: "Coming graciously to treat even a lowly soul like me as someone of worth, You unhesitatingly claimed me as Your own and gave this bewildered one the wisdom to know You as You truly are! What great blessing have I received, O Mother, Daughter of the Mountain, sacred younger sister of lotus-eyed Vishnu!",
+    esoteric: "Humility becomes the vessel for direct jnana: recognizing one's own smallness removes the barrier of ego so grace can reveal the Goddess as She truly is.",
     visualType: "himalaya-light",
-    visualCaption: "Imayap Pāvāy: Light Transforming the Mind's Darkness",
-    tamilPorul: "இமயமலைப் பாவையே, மன இருளை மாற்றும் ஒளியே! எனக்கே அருள் புரிவாயாக; நான் உனக்கே அடிமை என்று உரைத்தேன்—எனக்கு உரிமையான தாயும் நீயே.",
+    visualCaption: "Malaimagaḷē: Grace That Lifts the Humble Heart",
+    tamilPorul: "அன்னையே, மலைமகளே, செந்தாமரைக் கண்ணனான திருமாலின் திருத்தங்கையே! எளியவனான என்னையும் ஒரு பொருட்டாக மதித்து நீயே வந்து ஆட்கொண்டு, உன்னை உள்ளபடி அறியும் அறிவைத் தந்தாயே—நான் என்ன பேறு பெற்றேன்!",
     glossary: [
-      { term: "இமயப் பாவை", def: "Fair daughter of the Himalayas" },
-      { term: "மன இருள்", def: "Cloudiness or ignorance within the mind" },
-      { term: "உரிமைத் தாய்", def: "Rightful, intimate spiritual Mother" }
+      { term: "நாயேன்", def: "Humble self-reference meaning a lowly, devoted soul" },
+      { term: "மலைமகள்", def: "Daughter of the Himalayas (Parvati/Uma)" },
+      { term: "செங்கண் மால் தங்கைச்சி", def: "Sacred younger sister of lotus-eyed Vishnu" }
     ]
   },
   {
     id: "verse-62",
     number: "பாடல் 62 · Verse 62",
-    shortTitle: "நீயே தஞ்சம்",
+    shortTitle: "தங்கச் சிலை கொண்டு",
     audioFile: "audio/verse-62.mp3",
     templeImageBase: "images/image-62",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நீயே தஞ்சம், நின் பாதம் அல்லது",
-      "ஆயே வேறு ஆதாரம் இல்லை;",
-      "பாயே அருள்புரி பைங்கிளியே, என்",
-      "வாயே உன் புகழ் வழுத்தும் நாளும்."
+      "தங்கச் சிலை கொண்டுதானவர் முப்புரம் சாய்த்து, மத",
+      "வெங் கண் கரி உரி போர்த்த, செஞ்சேவகன் மெய்யடையக்,",
+      "கொங்கைக் குரும்பைக் குறியிட்ட நாயகி, கோகனகச்",
+      "செங் கைக் கரும்பும், மலரும், எப்போதும் என் சிந்தையதே."
     ],
-    transliteration: "Nīyē thanjam, nin pātham allathu\nĀyē vēṟu āthāram illai;\nPāyē aruḷpuri paingiḷiyē, en\nVāyē un pugazh vazhutthum nāḷum.",
-    chainStart: "நீயே",
-    chainEnd: "நாளும்",
-    chainNote: "Links from Verse 61 ('நீயே' → 'நீயே').",
-    meaning: "You alone are my refuge; besides Your feet, O Mother, there is no other support. O emerald parrot pouring forth grace, my lips will praise Your glory every day.",
-    esoteric: "Single-pointed refuge consolidates scattered attention into steady devotional resonance.",
+    transliteration:
+      "Thaṅgach silai koṇḍu thānavar muppuram sāytthu, matha\n" +
+      "Veṅ kaṇ kari uri pōrttha, senjēvagan meyyaḍaiyak,\n" +
+      "Koṅgaik kurumbaik kuṟiyiṭṭa nāyagi, kōganagach\n" +
+      "Seṅ kaik karumbum, malarum, eppōthum en sinthaiyathē.",
+    chainStart: "தங்கச்",
+    chainEnd: "சிந்தையதே",
+    chainNote: "Links from Verse 61 ('தங்கைச்சியே' → 'தங்கச்'); ends with 'சிந்தையதே' → Verse 63 begins with 'தேறும்படி'.",
+    meaning: "The Queen who embraced the crimson warrior—who felled the three cities of the asuras with a golden bow and wore the hide of the fierce rutting elephant—holds the sugarcane bow and flower-arrows in Her lotus-like rosy hands; they dwell forever in my thoughts.",
+    esoteric: "Unites fierce cosmic power (Tripurantaka Shiva) with tender creative force (sugarcane bow and flower arrows) inside constant contemplative remembrance.",
     visualType: "emerald-refuge",
-    visualCaption: "Thanjam: Sole Refuge & Daily Praise",
-    tamilPorul: "தாயே, நீயே எனக்குத் தஞ்சம்; உன் திருவடிகளைத் தவிர வேறு ஆதாரம் இல்லை. அருள் பொழியும் பைங்கிளியே, என் வாய் நாள்தோறும் உன் புகழையே பாடும்.",
+    visualCaption: "Kōganagach Seṅ Kai: Sugarcane Bow & Flower Arrows in Thought",
+    tamilPorul: "பொன் வில்லால் அசுரர்களின் முப்புரங்களை அழித்து யானைத்தோலைப் போர்த்த சிவபெருமானைத் தழுவிய நாயகியின் தாமரை போன்ற சிவந்த கைகளில் உள்ள கரும்பு வில்லும் மலரம்புகளும் எப்போதும் என் சிந்தையில் நிறைந்துள்ளன.",
     glossary: [
-      { term: "தஞ்சம்", def: "Absolute shelter and refuge" },
-      { term: "ஆதாரம்", def: "Supporting foundation" },
-      { term: "வழுத்தும்", def: "Praising with deep reverence" }
+      { term: "தங்கச் சிலை", def: "Golden bow (Mount Meru) wielded by Shiva" },
+      { term: "கோகனகம்", def: "Red lotus blossom" },
+      { term: "சிந்தையதே", def: "Abides continually within my thoughts" }
     ]
   },
   {
     id: "verse-63",
     number: "பாடல் 63 · Verse 63",
-    shortTitle: "நாளும் நினைந்து உருகி",
+    shortTitle: "தேறும்படி சில ஏதுவும் காட்டி",
     audioFile: "audio/verse-63.mp3",
     templeImageBase: "images/image-63",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நாளும் நினைந்து உருகி நிற்கும்",
-      "ஏழை எனக்கருள் ஈயும் அன்னையே,",
-      "தாளும் முடியும் தாங்கி நிற்கும்",
-      "வாழும் பொருளே, வந்தருள்வாயே."
+      "தேறும்படி சில ஏதுவும் காட்டி, முன் செல்கதிக்குக்",
+      "கூறும் பொருள், குன்றில் கொட்டும் தறி, குறிக்கும்சமயம்",
+      "ஆறும் தலைவி இவளாய் இருப்பது அறிந்திருந்தும்,",
+      "வேறும் சமயம் உண்டு என்று கொண்டாடிய வீணருக்கே."
     ],
-    transliteration: "Nāḷum ninainthu urugi niṟkum\nĒzhai enakkaruḷ īyum annaiyē,\nThāḷum muḍiyum thāngi niṟkum\nVāzhum poruḷē, vantharuḷvāyē.",
-    chainStart: "நாளும்",
-    chainEnd: "வந்தருள்வாயே",
-    chainNote: "Links from Verse 62 ('நாளும்' → 'நாளும்').",
-    meaning: "O Mother who grants grace to this humble soul that melts in daily remembrance, O living reality sustaining foot and crown alike—come and bless me.",
-    esoteric: "Humility softens rigid ego boundaries, allowing grace to permeate from root to crown.",
+    transliteration:
+      "Thēṟumpaḍi sila ēthuvum kāṭṭi, mun selgathikkuk\n" +
+      "Kūṟum poruḷ, kunṟil koṭṭum thaṟi, kuṟikkum samayam\n" +
+      "Āṟum thalaivi ivaḷāy iruppathu aṟinthirunthum,\n" +
+      "Vēṟum samayam uṇḍu enṟu koṇḍāḍiya vīṇarukkē.",
+    chainStart: "தேறும்படி",
+    chainEnd: "வீணருக்கே",
+    chainNote: "Links from Verse 62 ('சிந்தையதே' → 'தேறும்படி'); ends with 'வீணருக்கே' → Verse 64 begins with 'வீணே'.",
+    meaning: "Even after showing clear reasons to help them understand that She is the ultimate reality spoken of for liberation and the supreme Queen of all six spiritual paths—teaching those who stubbornly celebrate other paths is like striking a wooden stake against a stone hill.",
+    esoteric: "Highlights that all six darsanas converge in a single unified Shakti principle; sectarian clinging misses the shared core.",
     visualType: "melting-devotion",
-    visualCaption: "Vāzhum Poruḷ: Living Reality Sustaining All",
-    tamilPorul: "நாள்தோறும் நினைந்து உருகும் எளியவனான எனக்கு அருள் தரும் அன்னையே! அடியும் முடியும் தாங்கி நிற்கும் வாழும் பரம்பொருளே, வந்தருள்வாயாக.",
+    visualCaption: "Samayam Āṟum Thalaivi: One Queen of All Six Paths",
+    tamilPorul: "தெளிவடையப் பல காரணங்களைக் காட்டியும், ஆறு சமயங்களுக்கும் தலைவியான இவளே மெய்ப்பொருள் என்று அறிந்திருந்தும், வேறு சமயம் உண்டு என்று வாதிடும் வீணர்களுக்கு அறிவுறுத்துவது குன்றில் ஆணி அடிப்பது போன்றதாகும்.",
     glossary: [
-      { term: "உருகி நிற்கும்", def: "Melting in tender heartfelt devotion" },
-      { term: "தாளும் முடியும்", def: "Foot and crown; totality of existence" },
-      { term: "வாழும் பொருள்", def: "Living, vibrant spiritual reality" }
+      { term: "குன்றில் கொட்டும் தறி", def: "Idiom: driving a stake into solid rock (futile effort)" },
+      { term: "சமயம் ஆறு", def: "The six classical Vedic/spiritual traditions (Shanmatha)" },
+      { term: "தலைவி", def: "Supreme presiding Queen" }
     ]
   },
   {
     id: "verse-64",
     number: "பாடல் 64 · Verse 64",
-    shortTitle: "வந்தருள் என் மனக் கோயிலில்",
+    shortTitle: "வீணே பலி கவர் தெய்வங்கள்பால்",
     audioFile: "audio/verse-64.mp3",
     templeImageBase: "images/image-64",
     templeName: "Kamakshi Ambal",
     lines: [
-      "வந்தருள் என் மனக் கோயிலில், தேவி,",
-      "சிந்தையில் உன் திரு நாமம் ஒலிக்க;",
-      "அந்தம் இல்லா ஆனந்தம் தரும்",
-      "பந்தம் அறுக்கும் பராசக்தியே."
+      "வீணே பலி கவர் தெய்வங்கள்பால் சென்று மிக்க அன்பு",
+      "பூணேன், உனக்கு அன்பு பூண்டு கொண்டேன், நின்புகழ்ச்சி அன்றிப்",
+      "பேணேன், ஒரு பொழுதும் திருமேனி ப்ரகாசம் அன்றிக்",
+      "காணேன், இரு நிலமும் திசை நான்கும் ககனமுமே."
     ],
-    transliteration: "Vantharuḷ en manak kōyilil, thēvi,\nSinthaiyil un thiru nāmam olikka;\nAntham illā ānantham tharum\nPantham aṟukkum parāsakthiyē.",
-    chainStart: "வந்தருள்",
-    chainEnd: "பராசக்தியே",
-    chainNote: "Links from Verse 63 ('வந்தருள்வாயே' → 'வந்தருள்').",
-    meaning: "Come and dwell within the temple of my mind, O Devi, as Your sacred name resounds in my thoughts—O Para Shakti who severs bondage and grants endless bliss.",
-    esoteric: "The mind itself becomes a consecrated shrine when filled with luminous sound (nada).",
+    transliteration:
+      "Vīṇē bali kavar theyvaṅgaḷpāl senṟu mikka anbu\n" +
+      "Pūṇēn, unakku anbu pūṇḍu koṇḍēn, nin pugazhchchi anṟip\n" +
+      "Pēṇēn, oru pozhuthum thirumēni prakāsam anṟik\n" +
+      "Kāṇēn, iru nilamum thisai nāṅgum kaganamumē.",
+    chainStart: "வீணே",
+    chainEnd: "ககனமுமே",
+    chainNote: "Links from Verse 63 ('வீணருக்கே' → 'வீணே'); ends with 'ககனமுமே' → Verse 65 begins with 'ககனமும்'.",
+    meaning: "I will not go in vain to offer great devotion to lesser deities who seek offerings; I have bound my love to You alone. I cherish nothing but Your praise, and at no moment do I see anything in the vast earth, the four directions, or the sky except the radiance of Your sacred form.",
+    esoteric: "Ananya-bhakti (undivided devotion) transforms perception so every direction and element shines as a single luminous field of the Goddess.",
     visualType: "mind-temple",
-    visualCaption: "Manak Kōyil: The Mind as a Sacred Shrine",
-    tamilPorul: "தேவியே, என் மனமாகிய கோயிலில் வந்தருள்வாயாக; என் சிந்தையில் உன் திருநாமம் ஒலிக்கட்டும். எல்லையற்ற ஆனந்தத்தைத் தந்து பந்தங்களை அறுக்கும் பராசக்தியே!",
+    visualCaption: "Thirumēni Prakāsam: Radiance Filling Earth, Directions & Sky",
+    tamilPorul: "வீணாகப் பலி வாங்கும் தெய்வங்களிடம் சென்று அன்பு கொள்ளேன்; உன்னிடமே அன்பு பூண்டுவிட்டேன். உன் புகழைத் தவிர வேறொன்றையும் விரும்பேன்; பூமியும், நான்கு திசைகளும், ஆகாயமும் எங்கும் உன் திருமேனி ஒளியையே காண்கிறேன்.",
     glossary: [
-      { term: "மனக் கோயில்", def: "The inner sanctuary of the mind" },
-      { term: "பந்தம் அறுக்கும்", def: "Severing worldly and karmic bonds" },
-      { term: "பராசக்தி", def: "Supreme primordial power" }
+      { term: "திருமேனி ப்ரகாசம்", def: "Luminous radiance of the Goddess's divine form" },
+      { term: "திசை நான்கு", def: "The four cardinal directions" },
+      { term: "ககனம்", def: "The vast, boundless sky (akasha)" }
     ]
   },
   {
     id: "verse-65",
     number: "பாடல் 65 · Verse 65",
-    shortTitle: "பராசக்தி உன் பதமலர்",
+    shortTitle: "ககனமும் வானும் புவனமும் காண",
     audioFile: "audio/verse-65.mp3",
     templeImageBase: "images/image-65",
     templeName: "Kamakshi Ambal",
     lines: [
-      "பராசக்தி, உன் பதமலர் நம்பி,",
-      "தரா தலம் எங்கும் திரிந்தேன் நான்;",
-      "கரா கமலம் நீட்டி என்னைக்",
-      "கரையேற்றும் கருணை நாயகியே."
+      "ககனமும் வானும் புவனமும் காண, விற்காமன் அங்கம்",
+      "தகனம் முன் செய்த, தவப்பெருமாற்கு, தடக்கையும் செம்",
+      "முகனும், முந்நான்கு இருமூன்று எனத் தோன்றிய மூதறிவின்",
+      "மகனும், உண்டாயது அன்றோ, வல்லி, நீ செய்த வல்லபமே."
     ],
-    transliteration: "Parāsakthi, un pathamalar nambi,\nTharā thalam engum thirinthēn nān;\nKarā kamalam nīṭṭi ennaik\nKaraiyēṟṟum karuṇai nāyagiyē.",
-    chainStart: "பராசக்தி",
-    chainEnd: "நாயகியே",
-    chainNote: "Links from Verse 64 ('பராசக்தியே' → 'பராசக்தி').",
-    meaning: "Trusting in Your lotus feet, O Para Shakti, I wandered across the earth. Extend Your lotus hand and lift me to the shore, O compassionate Queen.",
-    esoteric: "The extended lotus hand (kara-kamalam) represents active grace meeting sincere human seeking.",
+    transliteration:
+      "Kaganamum vānum bhuvanamum kāṇa, viṟkāman aṅgam\n" +
+      "Thaganam mun seytha, thavapperumāṟku, thaḍakkaiyum sem\n" +
+      "Muganum, munnāṅgu irumūnṟu enath thōnṟiya mūthaṟivin\n" +
+      "Maganum, uṇḍāyathu anṟō, valli, nī seytha vallabamē.",
+    chainStart: "ககனமும்",
+    chainEnd: "வல்லபமே",
+    chainNote: "Links from Verse 64 ('ககனமுமே' → 'ககனமும்'); ends with 'வல்லபமே' → Verse 66 begins with 'வல்லபம்'.",
+    meaning: "O Valli (Creeper of Grace)! While the sky, heavens, and all worlds looked on, it was by Your supreme power that the great ascetic Lord—who earlier reduced bow-wielding Kama to ashes—came to have the mighty-handed elephant-faced son (Ganesha) and the wise son of twelve arms and six faces (Murugan).",
+    esoteric: "Celebrates Shakti's creative power (vallabam) uniting supreme detachment (Shiva) with luminous progeny: obstacle-removal (Ganesha) and piercing wisdom (Murugan).",
     visualType: "helping-hand",
-    visualCaption: "Karā Kamalam: Lifted to Shore by the Lotus Hand",
-    tamilPorul: "பராசக்தியே, உன் திருவடி மலர்களை நம்பி இவ்வுலகம் எங்கும் திரிந்தேன்; உன் தாமரைக் கையை நீட்டி என்னைக் கரையேற்றும் கருணை நாயகியே!",
+    visualCaption: "Vallabam: Creative Power Giving Birth to Ganesha & Murugan",
+    tamilPorul: "வல்லியே! வானமும் உலகமும் காணும்படி மன்மதனை எரித்த தவப்பெருமானான சிவபெருமானுக்கு, யானைமுகத்து விநாயகரும், பன்னிரு கையும் ஆறு முகமும் கொண்ட முருகப்பெருமானும் தோன்றியது நீ செய்த வல்லமை அன்றோ!",
     glossary: [
-      { term: "பதமலர்", def: "Lotus-like sacred feet" },
-      { term: "தரா தலம்", def: "The expansive earth" },
-      { term: "கரா கமலம்", def: "Graceful lotus hand extended in blessing" }
+      { term: "தடக்கை செம்முகன்", def: "Ganesha of mighty trunk and auspicious crimson face" },
+      { term: "முந்நான்கு இருமூன்று", def: "Murugan: twelve (3×4) arms and six (2×3) faces" },
+      { term: "வல்லபம்", def: "Supreme creative power and grace" }
     ]
   },
   {
     id: "verse-66",
     number: "பாடல் 66 · Verse 66",
-    shortTitle: "நாயகியே நின் அருள்",
+    shortTitle: "வல்லபம் ஒன்று அறியேன் சிறியேன்",
     audioFile: "audio/verse-66.mp3",
     templeImageBase: "images/image-66",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நாயகியே, நின் அருள் மழை பெய்ய,",
-      "காயும் என் நெஞ்சம் குளிர்ந்ததுவே;",
-      "வாயும் மனமும் உன்னையே வாழ்த்த,",
-      "சாயும் பிறவித் தளைகள் தாமே."
+      "வல்லபம் ஒன்று அறியேன், சிறியேன், நின் மலரடிச் செம்",
+      "பல்லவம் அல்லது பற்று ஒன்று இலேன், பசும் பொற் பொருப்பு",
+      "வில்லவர் தம்முடன் வீற்றிருப்பாய், வினையேன் தொடுத்த",
+      "சொல் அவமாயினும், நின் திரு நாமங்கள் தோத்திரமே."
     ],
-    transliteration: "Nāyagiyē, nin aruḷ mazhai peyya,\nKāyum en nenjam kuḷirnthathuvē;\nVāyum manamum unnaiyē vāzhttha,\nSāyum piṟavith thaḷaigaḷ thāmē.",
-    chainStart: "நாயகியே",
-    chainEnd: "தாமே",
-    chainNote: "Links from Verse 65 ('நாயகியே' → 'நாயகியே').",
-    meaning: "O Queen, as the rain of Your grace falls, my parched heart grows cool. When speech and mind unite to praise You, the fetters of rebirth fall away of themselves.",
-    esoteric: "Alignment of vak (speech) and manas (mind) dissolves karmic friction effortlessly.",
+    transliteration:
+      "Vallabam onṟu aṟiyēn, siṟiyēn, nin malaraḍich sem\n" +
+      "Pallavam allathu paṟṟu onṟu ilēn, pasum poṟ poruppu\n" +
+      "Villavar thammuḍan vīṟṟiruppāy, vinaiyēn thoḍuttha\n" +
+      "Sol avamāyinum, nin thiru nāmaṅgaḷ thōtthiramē.",
+    chainStart: "வல்லபம்",
+    chainEnd: "தோத்திரமே",
+    chainNote: "Links from Verse 65 ('வல்லபமே' → 'வல்லபம்'); ends with 'தோத்திரமே' → Verse 67 begins with 'தோத்திரம்'.",
+    meaning: "I am a small one who knows no great power; I have no support other than the tender crimson sprout of Your lotus feet. O Queen seated beside Him who wields the golden mountain bow, even if the words I string together are flawed, because they hold Your sacred names they are true hymns of praise.",
+    esoteric: "The sacred name itself sanctifies human language; sincerity of devotion elevates even imperfect speech into a hymn.",
     visualType: "grace-rain",
-    visualCaption: "Aruḷ Mazhai: Cooling Rain of Divine Grace",
-    tamilPorul: "நாயகியே, உன் அருள்மழை பொழிய, வறண்ட என் நெஞ்சம் குளிர்ந்தது; என் வாயும் மனமும் உன்னையே வாழ்த்த, பிறவித் தளைகள் தாமாகவே அகன்றுவிடும்.",
+    visualCaption: "Thōtthiram: Sacred Names Sanctifying Humble Speech",
+    tamilPorul: "பொன்மலையை வில்லாகக் கொண்ட சிவபெருமானுடன் வீற்றிருக்கும் அன்னையே! சிறியவனான நான் எந்த வல்லமையும் அறியேன்; உன் திருவடிகளே எனக்குப் பற்றுக்கோடு. நான் பாடும் சொற்கள் குறைபாடுடையவாயினும் உன் திருநாமங்களால் அவை தோத்திரமாகின்றன.",
     glossary: [
-      { term: "அருள் மழை", def: "Nourishing shower of divine grace" },
-      { term: "பிறவித் தளைகள்", def: "Shackles of repeated rebirth" },
-      { term: "குளிர்ந்தது", def: "Became refreshed, serene, and cool" }
+      { term: "செம்பல்லவம்", def: "Tender crimson sprout (the Mother's lotus feet)" },
+      { term: "பொற் பொருப்பு வில்லவர்", def: "Shiva, wielding the golden Mount Meru as a bow" },
+      { term: "தோத்திரம்", def: "Sacred hymn of praise (stotra)" }
     ]
   },
   {
     id: "verse-67",
     number: "பாடல் 67 · Verse 67",
-    shortTitle: "தாமரை போல் நின் முகம்",
+    shortTitle: "தோத்திரம் செய்து தொழுது",
     audioFile: "audio/verse-67.mp3",
     templeImageBase: "images/image-67",
     templeName: "Kamakshi Ambal",
     lines: [
-      "தாமரை போல் நின் முகம் மலர,",
-      "பூமகள் போற்றும் பொலிவுடனே,",
-      "காமம் வெகுளி மயக்கம் நீங்க,",
-      "நாமம் நவின்று நலம்பெறுவேன்."
+      "தோத்திரம் செய்துதொழுது, மின் போலும் நின் தோற்றம், ஒரு",
+      "மாத்திரைப் போதும் மனத்தில் வையாதவர், வண்மைகுலம்",
+      "கோத்திரம் கல்விகுணம் குன்றி, நாளும் குடில்கள் தொறும்",
+      "பாத்திரம் கொண்டு பலிக்கு உழலா நிற்பர்பார் எங்குமே."
     ],
-    transliteration: "Thāmarai pōl nin mugam malara,\nPūmagaḷ pōṟṟum polivuḍanē,\nKāmam veguḷi mayakkam nīnga,\nNāmam navinru nalampeṟuvēn.",
-    chainStart: "தாமரை",
-    chainEnd: "நலம்பெறுவேன்",
-    chainNote: "Links from Verse 66 ('தாமே' → 'தாமரை').",
-    meaning: "As Your face blooms like a lotus in radiance praised by Lakshmi, I chant Your sacred name to attain well-being—freeing myself from desire, anger, and delusion.",
-    esoteric: "Name-remembrance (namasmarana) clears the three mental poisons: kama, krodha, and moha.",
+    transliteration:
+      "Thōtthiram seythu thozhuthu, min pōlum nin thōṟṟam, oru\n" +
+      "Mātthiraip pōthum manatthil vaiyāthavar, vaṇmai kulam\n" +
+      "Kōtthiram kalvi guṇam kunṟi, nāḷum kuḍilgaḷ thoṟum\n" +
+      "Pātthiram koṇḍu balikku uzhalā niṟpar pār eṅgumē.",
+    chainStart: "தோத்திரம்",
+    chainEnd: "பார் எங்குமே",
+    chainNote: "Links from Verse 66 ('தோத்திரமே' → 'தோத்திரம்'); ends with 'பார் எங்குமே' → Verse 68 begins with 'பாரும்'.",
+    meaning: "Those who fail to praise, worship, and hold Your lightning-like form in their mind even for a single instant decline in generosity, lineage, learning, and virtue—wandering from hut to hut across the earth with a begging bowl in hand.",
+    esoteric: "Reminds the seeker that even a brief moment of inward alignment (one māttirai) sustains spiritual dignity and abundance.",
     visualType: "blooming-lotus-face",
-    visualCaption: "Thāmarai Mugam: Clearing Desire, Anger & Delusion",
-    tamilPorul: "இலக்குமி போற்றும் பொலிவோடு தாமரை போல் உன் முகம் மலர, காமம், கோபம், மயக்கம் ஆகியவை நீங்க உன் திருநாமத்தை உச்சரித்து நன்மை பெறுவேன்.",
+    visualCaption: "Min Pōlum Thōṟṟam: Holding Her Lightning Radiance Within",
+    tamilPorul: "மின்னல் போன்ற உன் திருவுருவைத் தோத்திரம் செய்து ஒரு நொடிப்பொழுதேனும் மனத்தில் நிறுத்தாதவர்கள் வண்மை, குலம், கல்வி, நற்குணம் ஆகியவற்றில் குன்றி உலகெங்கும் வீடுதோறும் இரந்து திரிவார்கள்.",
     glossary: [
-      { term: "பூமகள்", def: "Goddess Lakshmi, dwelling in the lotus" },
-      { term: "காமம் வெகுளி மயக்கம்", def: "Desire, anger, and delusion—the three inner obstacles" },
-      { term: "நாமம் நவின்று", def: "Chanting and dwelling in the sacred name" }
+      { term: "மாத்திரைப் போது", def: "A single instant / blink of an eye" },
+      { term: "வண்மை", def: "Generosity and noble abundance" },
+      { term: "பலிக்கு உழலா", def: "Wandering to beg for alms" }
     ]
   },
   {
     id: "verse-68",
     number: "பாடல் 68 · Verse 68",
-    shortTitle: "நலம் தரும் நல் அருள்",
+    shortTitle: "பாரும் புனலும் கனலும் வெங்காலும்",
     audioFile: "audio/verse-68.mp3",
     templeImageBase: "images/image-68",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நலம் தரும் நல் அருள் நல்கிடுவாய்,",
-      "குலம் தரும் கல்வி குணம் தருவாய்;",
-      "உலம் தரும் உள்ள உறுதியுடன்,",
-      "பலன் தரும் பாதம் பணிந்தேனே."
+      "பாரும் புனலும் கனலும் வெங்காலும் படர் விசும்பும்,",
+      "ஊரும் முருகு சுவை ஒளி, ஊறு ஒலி, ஒன்றுபடச்",
+      "சேரும் தலைவி, சிவகாம சுந்தரி சீறடிக்கே,",
+      "சாரும், தவம் உடையார், படையாத தனம் இல்லையே."
     ],
-    transliteration: "Nalam tharum nal aruḷ nalgiḍuvāy,\nKulam tharum kalvi guṇam tharuvāy;\nUlam tharum uḷḷa uṟuthiyuḍan,\nPalan tharum pātham paṇinthēnē.",
-    chainStart: "நலம்",
-    chainEnd: "பணிந்தேனே",
-    chainNote: "Links from Verse 67 ('நலம்பெறுவேன்' → 'நலம்').",
-    meaning: "Bestow good grace that brings well-being, noble learning, and virtue; with steady resolve of heart I bow to Your fruitful lotus feet.",
-    esoteric: "True spiritual wealth integrates outer knowledge, ethical character, and inner steadiness.",
+    transliteration:
+      "Pārum punalum kanalum veṅgālum paḍar visumpum,\n" +
+      "Ūrum murugu suvai oḷi, ūṟu oli, onṟubaḍach\n" +
+      "Sērum thalaivi, sivagāma sunthari sīṟaḍikkē,\n" +
+      "Sārum, thavam uḍaiyār, paḍaiyātha thanam illaiyē.",
+    chainStart: "பாரும்",
+    chainEnd: "இல்லையே",
+    chainNote: "Links from Verse 67 ('பார் எங்குமே' → 'பாரும்'); ends with 'தனம் இல்லையே' → Verse 69 begins with 'தனம் தரும்'.",
+    meaning: "There is no wealth left unattained by those blessed with the austerity to take refuge at the small sacred feet of Sivakamasundari—the Queen in whom earth, water, fire, wind, and vast space, along with scent, taste, light, touch, and sound, unite as one.",
+    esoteric: "The five great elements (pancha-bhutas) and five subtle senses (tanmatras) converge in the Goddess's lotus feet as unified cosmic wealth.",
     visualType: "noble-virtues",
-    visualCaption: "Kalvi & Guṇam: Learning, Virtue & Inner Resolve",
-    tamilPorul: "நன்மை தரும் நல்லருளையும், சிறப்பு தரும் கல்வியையும் நற்குணத்தையும் அருள்வாயாக; உறுதியான உள்ளத்தோடு பயன் தரும் உன் திருவடிகளைப் பணிந்தேன்.",
+    visualCaption: "Sivagāma Sunthari: Unity of the Five Elements & Senses",
+    tamilPorul: "மண், நீர், நெருப்பு, காற்று, ஆகாயம் ஆகிய ஐம்பூதங்களும், மணம், சுவை, ஒளி, ஊறு, ஒலி ஆகிய ஐந்து புலன்களும் ஒன்றுபடும் தலைவியான சிவகாம சுந்தரியின் திருவடிகளைச் சாரும் தவமுடையவர்கள் அடையாத செல்வமே இல்லை.",
     glossary: [
-      { term: "கல்வி குணம்", def: "Wisdom/learning paired with noble character" },
-      { term: "உள்ள உறுதி", def: "Unshakeable inner resolve and clarity" },
-      { term: "பலன் தரும் பாதம்", def: "Sacred feet that yield spiritual fruition" }
+      { term: "பார், புனல், கனல், கால், விசும்பு", def: "The five elements: earth, water, fire, wind, and space" },
+      { term: "முருகு, சுவை, ஒளி, ஊறு, ஒலி", def: "The five subtle perceptions: scent, taste, sight, touch, and sound" },
+      { term: "தனம்", def: "True wealth and spiritual abundance" }
     ]
   },
   {
     id: "verse-69",
     number: "பாடல் 69 · Verse 69",
-    shortTitle: "பணிந்தேன் உன் பாதம்",
+    shortTitle: "தனம் தரும் கல்வி தரும்",
     audioFile: "audio/verse-69.mp3",
     templeImageBase: "images/image-69",
     templeName: "Kamakshi Ambal",
     lines: [
-      "பணிந்தேன் உன் பாதம், பாவனை நீங்கி,",
-      "துணிந்தேன் உன் தொண்டில் தூய மனத்தோடு;",
-      "தணிந்தேன் என் துன்பம், தாயே உனது",
-      "மணி நகைக் காந்தியில் மகிழ்ந்தேனே."
+      "தனம் தரும், கல்வி தரும், ஒருநாளும் தளர்வு அறியா",
+      "மனம் தரும், தெய்வ வடிவும் தரும், நெஞ்சில் வஞ்சம் இல்லா",
+      "இனம் தரும், நல்லன எல்லாம் தரும், அன்பர் என்பவர்க்கே,",
+      "கனம் தரும் பூங் குழலாள் அபிராமி கடைக்கண்களே."
     ],
-    transliteration: "Paṇinthēn un pātham, pāvanai nīngi,\nThuṇinthēn un thoṇḍil thūya manatthōḍu;\nThaṇinthēn en thunbam, thāyē unathu\nMaṇi nagaik kānthiyil magizhnthēnē.",
-    chainStart: "பணிந்தேன்",
-    chainEnd: "மகிழ்ந்தேனே",
-    chainNote: "Links from Verse 68 ('பணிந்தேனே' → 'பணிந்தேன்').",
-    meaning: "Setting aside pretense, I bowed at Your feet and resolved to serve You with a pure heart. My sorrows cooled as I rejoiced in the radiance of Your jewel-like smile, O Mother.",
-    esoteric: "Authentic surrender drops performance and finds joy in the Mother's radiant simplicity.",
+    transliteration:
+      "Thanam tharum, kalvi tharum, orunāḷum thaḷarvu aṟiyā\n" +
+      "Manam tharum, theyva vaḍivum tharum, nenjil vanjam illā\n" +
+      "Inam tharum, nallana ellām tharum, anbar enbavarkkē,\n" +
+      "Kanam tharum pūṅ kuzhalāḷ abirāmi kaḍaikkaṇgaḷē.",
+    chainStart: "தனம் தரும்",
+    chainEnd: "கடைக்கண்களே",
+    chainNote: "Links from Verse 68 ('தனம் இல்லையே' → 'தனம் தரும்'); ends with 'கடைக்கண்களே' → Verse 70 begins with 'கண்களிக்கும்படி'.",
+    meaning: "The sidelong glance of Abirami—whose fragrant flower-decked tresses bring honor—grants wealth, wisdom, a mind that never knows weariness, a divine form, sincere companions free of deceit, and all that is good to those who are Her true devotees.",
+    esoteric: "One of the most beloved verses of Abirami Anthathi: the Goddess's kataksha (merciful glance) harmonizes material, intellectual, emotional, relational, and spiritual well-being.",
     visualType: "radiant-smile",
-    visualCaption: "Maṇi Nagai: Joy in the Radiance of Her Smile",
-    tamilPorul: "போலித்தனமின்றி உன் திருவடிகளைப் பணிந்து, தூய மனத்தோடு உன் தொண்டில் ஈடுபட்டேன்; தாயே, உனது மணி போன்ற புன்னகையின் ஒளியில் என் துன்பம் தணிந்து மகிழ்ந்தேன்.",
+    visualCaption: "Kaḍaikkaṇgaḷē: The Merciful Glance Granting All Good",
+    tamilPorul: "மணமலர் சூடிய கூந்தலுடைய அபிராமி அன்னையின் கடைக்கண் பார்வை, தன் அன்பர்களுக்குச் செல்வம், கல்வி, என்றும் சோர்வடையாத மனம், தெய்வீக அழகு, வஞ்சமற்ற நல்லோர் நட்பு, மற்றும் எல்லா நன்மைகளையும் தரும்.",
     glossary: [
-      { term: "பாவனை நீங்கி", def: "Free from pretense or artificiality" },
-      { term: "தூய மனம்", def: "Clear, pure, undivided heart" },
-      { term: "மணி நகைக் காந்தி", def: "Lustrous brilliance of Her divine smile" }
+      { term: "தளர்வு அறியா மனம்", def: "A steady, resilient mind untouched by despair" },
+      { term: "நெஞ்சில் வஞ்சம் இல்லா இனம்", def: "Sincere, guileless community and companionship" },
+      { term: "கடைக்கண்கள்", def: "Merciful sidelong glance of grace (kataksha)" }
     ]
   },
   {
     id: "verse-70",
     number: "பாடல் 70 · Verse 70",
-    shortTitle: "மகிழ்ந்தேன் உன் மாண்பு",
+    shortTitle: "கண்களிக்கும்படி கண்டுகொண்டேன்",
     audioFile: "audio/verse-70.mp3",
     templeImageBase: "images/image-70",
     templeName: "Kamakshi Ambal",
     lines: [
-      "மகிழ்ந்தேன் உன் மாண்பு மனதில் நிறுத்தி,",
-      "நெகிழ்ந்தேன் என் நெஞ்சம் நின் அன்பினாலே;",
-      "திகழ்ந்தேன் இவ்வுலகில் தேவி உனது",
-      "புகழ் பாடும் புலவன் என்றே."
+      "கண்களிக்கும்படி கண்டுகொண்டேன், கடம்பாடவியில், பண்",
+      "களிக்கும் குரல் வீணையும், கையும், பயோதரமும்,",
+      "மண் களிக்கும் பச்சை வண்ணமும் ஆகி, மதங்கர்க்குலப்",
+      "பெண்களில் தோன்றிய, எம்பெருமாட்டிதன் பேரழகே."
     ],
-    transliteration: "Magizhnthēn un māṇbu manathil niṟutthi,\nNegizhnthēn en nenjam nin anbinālē;\nThigazhnthēn ivvulagil thēvi unathu\nPugazh pāḍum pulavan enrē.",
-    chainStart: "மகிழ்ந்தேன்",
-    chainEnd: "என்றே",
-    chainNote: "Links from Verse 69 ('மகிழ்ந்தேனே' → 'மகிழ்ந்தேன்').",
-    meaning: "I rejoiced holding Your glory within my mind, and my heart softened with Your love. I shine in this world simply as a poet who sings Your praise, O Devi.",
-    esoteric: "Identity shifts from worldly status to being an instrument of sacred song.",
+    transliteration:
+      "Kaṇkaḷikkumpaḍi kaṇḍukoṇḍēn, kaḍambāḍaviyil, paṇ\n" +
+      "Kaḷikkum kural vīṇaiyum, kaiyum, payōtharamum,\n" +
+      "Maṇ kaḷikkum pachchai vaṇṇamum āgi, mathaṅgarkkulap\n" +
+      "Peṇgaḷil thōnṟiya, emberumāṭṭithan pērazhagē.",
+    chainStart: "கண்களிக்கும்படி",
+    chainEnd: "பேரழகே",
+    chainNote: "Links from Verse 69 ('கடைக்கண்களே' → 'கண்களிக்கும்படி').",
+    meaning: "To the delight of my eyes, I have beheld in the Kadamba forest the supreme beauty of our Sovereign Lady—who appeared among the women of Sage Matanga's lineage—holding the melodious veena in Her hands, radiant in the emerald-green hue that delights the earth.",
+    esoteric: "Celebrates Matangi/Shyamala, the emerald-green Goddess of music, poetry, and inner resonance dwelling in the sacred Kadamba grove.",
     visualType: "sacred-poet",
-    visualCaption: "Pugazh Pāḍum Pulavan: Poet of Divine Grace",
-    tamilPorul: "உன் பெருமையை மனத்தில் நிறுத்தி மகிழ்ந்தேன்; உன் அன்பினால் என் நெஞ்சம் நெகிழ்ந்தது. தேவியே, இவ்வுலகில் உன் புகழ் பாடும் புலவனாகவே விளங்குகிறேன்.",
+    visualCaption: "Kaḍambāḍavi: Emerald Beauty of Matangi & the Veena",
+    tamilPorul: "கடம்ப வனத்தில், மதங்கர் குலத்தில் தோன்றிய எம்பெருமாட்டியின் பேரழகைக் கண்கள் மகிழக் கண்டேன்; இசை பொழியும் வீணையும், கரங்களும், மண்ணுலகை மகிழ்விக்கும் பச்சை வண்ணமுமாய்த் திகழும் அன்னையின் திருக்கோலம்!",
     glossary: [
-      { term: "மாண்பு", def: "Sublime dignity and grandeur" },
-      { term: "நெகிழ்ந்தேன்", def: "Softened and moved deeply by love" },
-      { term: "புலவன்", def: "Sacred poet-singer" }
+      { term: "கடம்பாடவி", def: "Sacred Kadamba forest" },
+      { term: "பச்சை வண்ணம்", def: "Lush emerald-green hue of Shyamala/Matangi" },
+      { term: "மதங்கர்க்குலம்", def: "Lineage of Sage Matanga (Matangi Devi)" }
     ]
   },
   {
     id: "verse-71",
     number: "பாடல் 71 · Verse 71",
-    shortTitle: "என்றும் உனது இணைத்தாள்",
+    shortTitle: "அழகுக்கு ஒருவரும் ஒவ்வாத வல்லி",
     audioFile: "audio/verse-71.mp3",
     templeImageBase: "images/image-71",
     templeName: "Kamakshi Ambal",
     lines: [
-      "என்றும் உனது இணைத்தாள் மறவேன்,",
-      "நன்றும் தீதும் நீயே அறிவாய்;",
-      "குன்றும் கடலும் குழையும் அருளால்,",
-      "வென்றும் வாழ்வோம் விமலையே."
+      "அழகுக்கு ஒருவரும் ஒவ்வாத வல்லி, அரு மறைகள்",
+      "பழகிச் சிவந்த பதாம்புயத்தாள், பனி மாமதியின்",
+      "குழவித் திருமுடிக் கோமளயாமளைக் கொம்பு இருக்க,",
+      "இழவுற்று நின்ற நெஞ்சே, இரங்கேல், உனக்கு என் குறையே."
     ],
-    transliteration: "Enrum unathu iṇaitthāḷ maṟavēn,\nNanrum thīthum nīyē aṟivāy;\nKunrum kaḍalum kuzhaiyum aruḷāl,\nVenrum vāzhvōm vimalaiyē.",
-    chainStart: "என்றும்",
-    chainEnd: "விமலையே",
-    chainNote: "Links from Verse 70 ('என்றே' → 'என்றும்').",
-    meaning: "Never will I forget Your twin feet; You alone know what is good and harmful. Through grace that melts mountains and oceans, we live victorious, O pure Vimala.",
-    esoteric: "Surrenders anxious judgment of good/bad to higher discernment.",
+    transliteration:
+      "Azhagukku oruvarum ovvātha valli, aru maṟaigaḷ\n" +
+      "Pazhagich sivantha pathāmbuyatthāḷ, pani māmathiyin\n" +
+      "Kuzhavith thirumuḍik kōmaḷayāmaḷaik kombu irukka,\n" +
+      "Izhavuṟṟu ninṟa nenjē, iraṅgēl, unakku en kuṟaiyē.",
+    chainStart: "அழகுக்கு",
+    chainEnd: "என் குறையே",
+    chainNote: "Links from Verse 70 ('பேரழகே' → 'அழகுக்கு'); ends with 'என் குறையே' → Verse 72 begins with 'எங்குறை'.",
+    meaning: "O grieving heart, do not lament—what lack can you possibly have when the peerless Goddess of beauty, whose lotus feet have grown rosy from the constant tread of the rare Vedas, and who wears the tender crescent moon upon Her crown as Komala Shyamala, is right here for you?",
+    esoteric: "Reminds the mind that perceived lack dissolves once it remembers the abiding presence of the Goddess who is praised by the Vedas themselves.",
     visualType: "melting-mountains",
-    visualCaption: "Iṇaitthāḷ: Grace That Melts Mountains & Oceans",
-    tamilPorul: "என்றென்றும் உன் இரு திருவடிகளை மறக்க மாட்டேன்; நன்மையையும் தீமையையும் நீயே அறிவாய். மலையும் கடலும் இளகும் உன் அருளால், தூயவளே, வென்று வாழ்வோம்.",
+    visualCaption: "Azhagukku Oruvarum Ovvātha Valli: Peerless Beauty & Abundance",
+    tamilPorul: "அழகில் எவரும் ஒப்பாகாத வல்லியும், அரிய வேதங்கள் பழகிச் சிவந்த தாமரைப் பாதங்களை உடையவளும், இளம்பிறை சூடிய கோமள சியாமளையுமான அன்னை இருக்கும்போது, இழப்புற்ற நெஞ்சே, வருந்தாதே; உனக்கு என்ன குறை?",
     glossary: [
-      { term: "இணைத்தாள்", def: "Twin sacred lotus feet" },
-      { term: "நன்றும் தீதும்", def: "Good and ill; dualities of experience" },
-      { term: "வென்றும் வாழ்வோம்", def: "Abiding in victorious spiritual poise" }
+      { term: "பதாம்புயம்", def: "Sacred lotus feet" },
+      { term: "குழவித் திருமுடி", def: "Crown adorned with the tender young crescent moon" },
+      { term: "இழவுற்று நின்ற நெஞ்சு", def: "A heart weighed down by grief or sense of loss" }
     ]
   },
   {
     id: "verse-72",
     number: "பாடல் 72 · Verse 72",
-    shortTitle: "விமலையே, வீடு தருபவளே",
+    shortTitle: "எங்குறை தீரநின்று ஏற்றுகின்றேன்",
     audioFile: "audio/verse-72.mp3",
     templeImageBase: "images/image-72",
     templeName: "Kamakshi Ambal",
     lines: [
-      "விமலையே, வீடு தருபவளே, என்",
-      "அமல அன்பை ஏற்றருள்வாய்;",
-      "கமலக் கண்ணன் களிக்கும் தாயே,",
-      "சமல நெஞ்சம் சாந்தமாக்கு."
+      "எங்குறை தீரநின்று ஏற்றுகின்றேன், இனியான் பிறக்கின்",
+      "நின் குறையே அன்றி யார் குறை காண், இரு நீள் விசும்பின்",
+      "மின் குறை காட்டி மெலிகின்ற நேர் இடை மெல்லியலாய்,",
+      "தன் குறை தீர எம்கோன் சடை மேல் வைத்த தாமரையே."
     ],
-    transliteration: "Vimalaiyē, vīḍu tharubavaḷē, en\nAmala anbai ēṟṟaruḷvāy;\nKamalak kaṇṇan kaḷikkum thāyē,\nSamala nenjam sānthamākku.",
-    chainStart: "விமலையே",
-    chainEnd: "சாந்தமாக்கு",
-    chainNote: "Links from Verse 71 ('விமலையே' → 'விமலையே').",
-    meaning: "O spotless Vimala, grantor of liberation, accept my pure love. O Mother in whom lotus-eyed Vishnu rejoices, calm and still my restless heart.",
-    esoteric: "Brings the mind from agitation (rajas) to serene stillness (sattva).",
+    transliteration:
+      "Eṅguṟai thīraninṟu ēṟṟuginṟēn, iniyān piṟakkin\n" +
+      "Nin kuṟaiyē anṟi yār kuṟai kāṇ, iru nīḷ visumpin\n" +
+      "Min kuṟai kāṭṭi meliginṟa nēr iḍai melliyalāy,\n" +
+      "Than kuṟai thīra emgōn saḍai mēl vaittha thāmaraiyē.",
+    chainStart: "எங்குறை",
+    chainEnd: "தாமரையே",
+    chainNote: "Links from Verse 71 ('என் குறையே' → 'எங்குறை'); ends with 'தாமரையே' → Verse 73 begins with 'தாமம்'.",
+    meaning: "I stand and praise You so that all my wants may end. If I am ever born again, whose failing would that be but Yours, O tender-waisted Goddess whose grace outshines lightning in the vast dark sky, O lotus placed atop our Lord's matted locks to end His own lack!",
+    esoteric: "Bold devotional intimacy (urimai): total surrender places the responsibility for liberation squarely on the Mother's unfailing grace.",
     visualType: "serene-heart",
-    visualCaption: "Sāntham: Calming the Restless Heart",
-    tamilPorul: "தூயவளே, முக்தி தருபவளே, என் களங்கமற்ற அன்பை ஏற்றருள்வாய். தாமரைக்கண்ணன் திருமாலும் மகிழும் தாயே, என் கலங்கிய நெஞ்சத்தை அமைதிப்படுத்துவாயாக.",
+    visualCaption: "Eṅguṟai Thīra: Surrendering All Lack to the Lotus Above",
+    tamilPorul: "என் குறைகள் தீர நின்று உன்னைப் போற்றுகிறேன்; இனி நான் மீண்டும் பிறந்தால் அது உனது குறையேயன்றி வேறு யார் குறை? வானில் மின்னலைப் போன்ற நுண்ணிய இடையுடைய மெல்லியலாய், எங்கள் இறைவனின் சடைமேல் விளங்கும் தாமரையே!",
     glossary: [
-      { term: "வீடு", def: "Final liberation (Moksha / Veedu)" },
-      { term: "அமல அன்பு", def: "Pure, stainless, selfless love" },
-      { term: "சாந்தம்", def: "Deep tranquility and composure" }
+      { term: "எங்குறை தீர", def: "So that all my shortcomings and sorrows may end" },
+      { term: "விசும்பின் மின்", def: "Lightning flashing across the vast dark sky" },
+      { term: "சடை மேல் வைத்த தாமரை", def: "The lotus placed upon Shiva's matted locks" }
     ]
   },
   {
     id: "verse-73",
     number: "பாடல் 73 · Verse 73",
-    shortTitle: "சாந்தம் நிறைந்த சற்குணத் தாயே",
+    shortTitle: "தாமம் கடம்பு படை பஞ்ச பாணம்",
     audioFile: "audio/verse-73.mp3",
     templeImageBase: "images/image-73",
     templeName: "Kamakshi Ambal",
     lines: [
-      "சாந்தம் நிறைந்த சற்குணத் தாயே,",
-      "வேந்தர் போற்றும் வேத நாயகியே;",
-      "பாந்தம் அற்ற பாவியேன் எனினும்,",
-      "ஏந்தி அருளும் இறைவி நீயே."
+      "தாமம் கடம்பு, படை பஞ்ச பாணம், தனுக் கரும்பு,",
+      "யாமம் வயிரவர் ஏத்தும் பொழுது, எமக்கு என்று வைத்த",
+      "சேமம் திருவடி, செங்கைகள் நான்கு, ஒளி செம்மை, அம்மை",
+      "நாமம் திரிபுரை, ஒன்றோடு இரண்டு நயனங்களே."
     ],
-    transliteration: "Sāntham niṟaintha saṟguṇath thāyē,\nVēnthar pōṟṟum vētha nāyagiyē;\nPāntham aṟṟa pāviyēn eninum,\nĒnthi aruḷum iṟaivi nīyē.",
-    chainStart: "சாந்தம்",
-    chainEnd: "நீயே",
-    chainNote: "Links from Verse 72 ('சாந்தமாக்கு' → 'சாந்தம்').",
-    meaning: "O Mother full of peace and noble virtue, O Vedic Queen praised by kings—though I am a flawed soul with little merit, You are the Sovereign who lifts and graces me.",
-    esoteric: "Grace is unconditional: it lifts the seeker regardless of perceived inadequacy.",
+    transliteration:
+      "Thāmam kaḍambu, paḍai panja pāṇam, thanuk karumbu,\n" +
+      "Yāmam vayiravar ētthum pozhuthu, emakku enṟu vaittha\n" +
+      "Sēmam thiruvaḍi, seṅgaigaḷ nāṅgu, oḷi semmai, ammai\n" +
+      "Nāmam thiripurai, onṟōḍu iraṇḍu nayanaṅgaḷē.",
+    chainStart: "தாமம்",
+    chainEnd: "நயனங்களே",
+    chainNote: "Links from Verse 72 ('தாமரையே' → 'தாமம்'); ends with 'நயனங்களே' → Verse 74 begins with 'நயனங்கள்'.",
+    meaning: "Her garland is kadamba blossoms, Her weapons are the five flower-arrows, Her bow is sugarcane, Her sacred hour is midnight praised by Bhairava, the treasure kept for us is Her holy feet; She has four rosy hands, crimson radiance, the name Tripurasundari, and three luminous eyes.",
+    esoteric: "A compact meditative dhyana-sloka encoding the Mother's complete iconography—garland, weapons, hour, refuge, hands, hue, name, and three eyes.",
     visualType: "vedic-queen",
-    visualCaption: "Vētha Nāyagi: Unconditional Grace That Lifts Us",
-    tamilPorul: "அமைதி நிறைந்த நற்குணத் தாயே, வேந்தர்கள் போற்றும் வேத நாயகியே! நல்வழியற்ற எளியவன் ஆனாலும் என்னை ஏந்தி அருளும் இறைவி நீயே.",
+    visualCaption: "Thiripurai: Complete Iconography of the Three-Eyed Mother",
+    tamilPorul: "அன்னையின் மாலை கடம்பம்; படை ஐந்து மலரம்புகள்; வில் கரும்பு; வழிபடும் காலம் பைரவர் போற்றும் நள்ளிரவு; எமக்குரிய சேமநிதி திருவடிகள்; நான்கு சிவந்த கைகள்; செம்மை ஒளி; நாமம் திரிபுரை; கண்கள் மூன்று (ஒன்றோடு இரண்டு).",
     glossary: [
-      { term: "சற்குணத் தாய்", def: "Mother of all noble, serene qualities" },
-      { term: "வேத நாயகி", def: "Sovereign mistress of the Vedas" },
-      { term: "ஏந்தி அருளும்", def: "Uplifting and supporting with grace" }
+      { term: "தாமம் கடம்பு", def: "Garland of fragrant kadamba flowers" },
+      { term: "சேமம் திருவடி", def: "Sacred feet stored as our ultimate spiritual treasure" },
+      { term: "ஒன்றோடு இரண்டு நயனங்கள்", def: "Three eyes (Sun, Moon, and Fire)" }
     ]
   },
   {
     id: "verse-74",
     number: "பாடல் 74 · Verse 74",
-    shortTitle: "நீயே நித்தம் நினைவில்",
+    shortTitle: "நயனங்கள் மூன்றுடை நாதனும்",
     audioFile: "audio/verse-74.mp3",
     templeImageBase: "images/image-74",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நீயே நித்தம் நினைவில் நிற்க,",
-      "ஆயே பிறவி அச்சம் அகலும்;",
-      "தூயே துணையில்லாத எனக்கு,",
-      "நேயம் காட்டும் நிர்மலையே."
+      "நயனங்கள் மூன்றுடை நாதனும், வேதமும், நாரணனும்,",
+      "அயனும் பரவும், அபிராம வல்லி அடி இணையைப்",
+      "பயன் என்று கொண்டவர், பாவையர் ஆடவும், பாடவும், பொன்",
+      "சயனம் பொருந்து, தமனியக் காவினில் தங்குவரே."
     ],
-    transliteration: "Nīyē nittham ninaivil niṟka,\nĀyē piṟavi accam agalum;\nThūyē thuṇaiyillātha enakku,\nNēyam kāṭṭum nirmalaiyē.",
-    chainStart: "நீயே",
-    chainEnd: "நிர்மலையே",
-    chainNote: "Links from Verse 73 ('நீயே' → 'நீயே').",
-    meaning: "When You stand constantly in my memory, O Mother, the fear of rebirth departs. O pure Nirmala who shows tender affection to me when I have no other companion.",
-    esoteric: "Constant remembrance dissolves existential fear into intimate trust.",
+    transliteration:
+      "Nayanaṅgaḷ mūnṟuḍai nāthanum, vēthamum, nāraṇanum,\n" +
+      "Ayanum paravum, abirāma valli aḍi iṇaiyaip\n" +
+      "Payan enṟu koṇḍavar, pāvaiyar āḍavum, pāḍavum, pon\n" +
+      "Sayanam porunthu, thamaniyak kāvinil thaṅguvarē.",
+    chainStart: "நயனங்கள்",
+    chainEnd: "தங்குவரே",
+    chainNote: "Links from Verse 73 ('நயனங்களே' → 'நயனங்கள்'); ends with 'தங்குவரே' → Verse 75 begins with 'தங்குவர்'.",
+    meaning: "Those who hold as their sole fruit the twin feet of Abirami Valli—who is praised by the three-eyed Lord Shiva, the Vedas, Narayana, and Brahma—shall dwell in golden groves resting on golden couches amidst celestial music and dance.",
+    esoteric: "Shows that inner alignment with the Goddess worshipped by the Trimurti naturally unfolds into harmony, beauty, and abundance.",
     visualType: "fearless-remembrance",
-    visualCaption: "Nirmalai: Fearlessness Through Constant Remembrance",
-    tamilPorul: "தாயே, நீயே நாள்தோறும் என் நினைவில் நிற்கப் பிறவி அச்சம் நீங்கும்; துணையில்லாத எனக்கு அன்பு காட்டும் தூய நிர்மலையே!",
+    visualCaption: "Thamaniyak Kāvu: Dwelling in the Golden Grove of Grace",
+    tamilPorul: "முக்கண்ணன் சிவனும், வேதங்களும், திருமாலும், பிரமனும் போற்றும் அபிராமி வல்லியின் திருவடிகளையே பெரும் பயனாகக் கொண்டவர்கள், ஆடலும் பாடலும் நிறைந்த பொன்சோலையில் பொற்படுக்கையில் இன்பமாகத் தங்குவார்கள்.",
     glossary: [
-      { term: "நித்தம்", def: "Always, unceasingly, daily" },
-      { term: "பிறவி அச்சம்", def: "Fear of repeated birth and death" },
-      { term: "நிர்மலை", def: "Utterly spotless, serene Goddess" }
+      { term: "நயனங்கள் மூன்றுடை நாதன்", def: "The three-eyed Lord, Shiva" },
+      { term: "தமனியக் கா", def: "Golden celestial grove (thamaniyam = gold)" },
+      { term: "பொன் சயனம்", def: "Golden couch of divine repose" }
     ]
   },
   {
     id: "verse-75",
     number: "பாடல் 75 · Verse 75",
-    shortTitle: "நிர்மலையே நின் நாமம்",
+    shortTitle: "தங்குவர் கற்பக தாருவின் நீழலில்",
     audioFile: "audio/verse-75.mp3",
     templeImageBase: "images/image-75",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நிர்மலையே, நின் நாமம் உரைக்க,",
-      "கர்மம் யாவும் கரைந்து போகும்;",
-      "தர்மம் வளர்க்கும் தாயே, உனது",
-      "மர்மம் அறியா மதியிலியேன்."
+      "தங்குவர் கற்பக தாருவின் நீழலில், தாயர் இன்றி",
+      "மங்குவர், மண்ணில் வழுவாப் பிறவியைமால் வரையும்",
+      "பொங்கு உவர், ஆழியும்ஈரேழ் புவனமும்பூத்த உந்திக்",
+      "கொங்கு இவர் பூங்குழலாள், திருமேனி குறித்தவரே."
     ],
-    transliteration: "Nirmalaiyē, nin nāmam uraikka,\nKarmam yāvum karainthu pōgum;\nTharmam vaḷarkkum thāyē, unathu\nMarmam aṟiyā mathiyiliyēn.",
-    chainStart: "நிர்மலையே",
-    chainEnd: "மதியிலியேன்",
-    chainNote: "Links from Verse 74 ('நிர்மலையே' → 'நிர்மலையே').",
-    meaning: "O pure Nirmala, when Your name is spoken, all accumulated karma melts away. O Mother who nurtures dharma, I am simple-minded and cannot fathom Your mystery.",
-    esoteric: "Honest recognition of finite intellect opens space for infinite grace.",
+    transliteration:
+      "Thaṅguvar kaṟpaga thāruvin nīzhalil, thāyar inṟi\n" +
+      "Maṅguvar, maṇṇil vazhuvāp piṟaviyai māl varaiyum\n" +
+      "Poṅgu uvar, āzhiyum īrēzh bhuvanamum pūttha unthik\n" +
+      "Koṅgu ivar pūṅkuzhalāḷ, thirumēni kuṟitthavarē.",
+    chainStart: "தங்குவர்",
+    chainEnd: "குறித்தவரே",
+    chainNote: "Links from Verse 74 ('தங்குவரே' → 'தங்குவர்'); ends with 'குறித்தவரே' → Verse 76 begins with 'குறித்தேன்'.",
+    meaning: "Those who meditate on the sacred form of the fragrant flower-tressed Mother—from whose navel blossomed great mountains, surging salty oceans, and all fourteen worlds—rest under the shade of the wish-granting Karpaga tree, free from entering another mother's womb on earth.",
+    esoteric: "Contemplating the cosmic womb (unthi) from which the fourteen worlds emerge dissolves the need for further physical rebirth.",
     visualType: "melting-karma",
-    visualCaption: "Karmam Karaiyum: Grace That Dissolves Karma",
-    tamilPorul: "தூய நிர்மலையே! உன் திருநாமத்தை உரைக்க எல்லா வினைகளும் கரைந்து போகும்; அறத்தை வளர்க்கும் தாயே, உன் பெருமையின் மர்மத்தை அறியாத சிற்றறிவினன் நான்.",
+    visualCaption: "Kaṟpaga Thāru: Shelter Beyond the Cycle of Rebirth",
+    tamilPorul: "மலைகளும், பொங்கும் உப்புக்கடலும், பதினான்கு உலகங்களும் தோன்றிய திருவுந்தியும் மணம் கமழும் பூங்குழலும் உடைய அன்னையின் திருமேனியைத் தியானிப்பவர்கள், கற்பக மரத்தின் நிழலில் தங்கி, இனி மண்ணில் பிறக்கும் பிறவித் தொடரின்றி வாழ்வர்.",
     glossary: [
-      { term: "கர்மம் கரைந்து", def: "Accumulated karma dissolving softly" },
-      { term: "தர்மம் வளர்க்கும்", def: "Sustaining cosmic and ethical order" },
-      { term: "மர்மம்", def: "Profound sacred mystery" }
+      { term: "கற்பக தாரு", def: "Wish-granting celestial tree (Kalpavriksha)" },
+      { term: "ஈரேழ் புவனம்", def: "The fourteen cosmic worlds (2 × 7)" },
+      { term: "திருமேனி குறித்தவர்", def: "Those who steadily contemplate Her sacred form" }
     ]
   },
   {
     id: "verse-76",
     number: "பாடல் 76 · Verse 76",
-    shortTitle: "மதியும் மதிக்கு ஒளியும்",
+    shortTitle: "குறித்தேன் மனத்தில் நின் கோலம் எல்லாம்",
     audioFile: "audio/verse-76.mp3",
     templeImageBase: "images/image-76",
     templeName: "Kamakshi Ambal",
     lines: [
-      "மதியும் மதிக்கு ஒளியும் நீயே,",
-      "விதியும் விதியை வெல்லும் அருளும்;",
-      "பதியும் பரம்பொருள் பாகத்தமரும்",
-      "நிதியே, என்னை நினைத்தருள்வாய்."
+      "குறித்தேன் மனத்தில், நின் கோலம் எல்லாம், நின் குறிப்பு அறிந்து",
+      "மறித்தேன் மறலி வருகின்ற நேர்வழி, வண்டு கிண்டி",
+      "வெறித்தேன் அவிழ் கொன்றை வேணிப் பிரான், ஒரு கூற்றை மெய்யில்",
+      "பறித்தே குடிபுகுதும் பஞ்ச பாண பயிரவியே."
     ],
-    transliteration: "Mathiyum mathikku oḷiyum nīyē,\nVithiyum vithiyai vellum aruḷum;\nPathiyum paramporuḷ pāgatthamarum\nNithiyē, ennai ninaittharuḷvāy.",
-    chainStart: "மதியும்",
-    chainEnd: "நினைத்தருள்வாய்",
-    chainNote: "Links from Verse 75 ('மதியிலியேன்' → 'மதியும்').",
-    meaning: "You are the moon and the light of the moon, destiny and the grace that overcomes destiny—O treasure seated at the side of the Supreme Lord, remember and bless me.",
-    esoteric: "Prepares the lunar motif leading toward the traditional taadanga revelation at Verse 79.",
+    transliteration:
+      "Kuṟitthēn manatthil, nin kōlam ellām, nin kuṟippu aṟinthu\n" +
+      "Maṟitthēn maṟali varuginṟa nērvazhi, vaṇḍu kiṇḍi\n" +
+      "Veṟitthēn avizh konṟai vēṇip pirān, oru kūṟṟai meyyil\n" +
+      "Paṟitthē kuḍipuguthum panja pāṇa bayiraviyē.",
+    chainStart: "குறித்தேன்",
+    chainEnd: "பயிரவியே",
+    chainNote: "Links from Verse 75 ('குறித்தவரே' → 'குறித்தேன்'); ends with 'பயிரவியே' → Verse 77 begins with 'பயிரவி'.",
+    meaning: "O Bhairavi bearing the five flower-arrows, who claimed half the body of the Lord whose matted locks hold bee-stirred, honey-dripping konrai blossoms! I have etched Your entire form into my mind, and knowing Your grace, I have blocked the straight road by which Yama approaches.",
+    esoteric: "Single-pointed inner visualization (dhyana) redirects the mind off the path of mortality and fear.",
     visualType: "moon-and-grace",
-    visualCaption: "Mathiyum Oḷiyum: Grace Overcoming Destiny",
-    tamilPorul: "மதியும் (நிலவும்) அதன் ஒளியும் நீயே; விதியும் அவ்விதியை வெல்லும் அருளும் நீயே. பரம்பொருளின் இடப்பாகம் அமரும் செல்வமே, என்னை நினைத்தருள்வாயாக.",
+    visualCaption: "Panja Pāṇa Bayiravi: Blocking the Path of Fear",
+    tamilPorul: "வண்டுகள் மொய்க்கும் கொன்றை மலர் சூடிய சிவபெருமானின் உடலில் ஒரு பாதியைக் கவர்ந்து கொண்ட பஞ்சபாண பைரவியே! உன் திருக்கோலம் முழுவதையும் மனத்தில் குறித்து, உன் அருளால் யமன் வரும் வழியைத் தடுத்து நிறுத்தினேன்.",
     glossary: [
-      { term: "மதி (Mathi)", def: "Both the radiant moon and discerning intellect" },
-      { term: "விதி வெல்லும் அருள்", def: "Grace that transcends fixed destiny" },
-      { term: "நிதி (Nithi)", def: "Inexhaustible spiritual treasure" }
+      { term: "மறலி", def: "Yama, the lord of death" },
+      { term: "கொன்றை வேணிப் பிரான்", def: "Shiva, wearing golden konrai blossoms in His matted locks" },
+      { term: "பயிரவி", def: "Bhairavi, fierce yet compassionate form of Shakti" }
     ]
   },
   {
     id: "verse-77",
     number: "பாடல் 77 · Verse 77",
-    shortTitle: "நினைத்தேன் உனை நெஞ்சில்",
+    shortTitle: "பயிரவி பஞ்சமி பாசாங்குசை",
     audioFile: "audio/verse-77.mp3",
     templeImageBase: "images/image-77",
     templeName: "Kamakshi Ambal",
     lines: [
-      "நினைத்தேன் உனை நெஞ்சில் நிறைத்து,",
-      "தனைத்தானே மறந்த தவத்தோன் போல்;",
-      "எனைத்தான் காக்கும் இறைவியே, உன்",
-      "முனைத்தாள் வணங்கும் முறைமை அருள்வாய்."
+      "பயிரவி, பஞ்சமி, பாசாங்குசை, பஞ்ச பாணி, வஞ்சர்",
+      "உயிர் அவி, உண்ணும் உயர் சண்டி, காளி, ஒளிரும் கலா",
+      "வயிரவி, மண்டலி, மாலினி, சூலி, வராகி, என்றே",
+      "செயிர் அவி நான்மறை சேர் திருநாமங்கள் செப்புவரே."
     ],
-    transliteration: "Ninaitthēn unai nenjil niṟaitthu,\nThanaithānē maṟantha thavatthōn pōl;\nEnaithān kākkum iṟaiviyē, un\nMunaitthāḷ vaṇangum muṟaimai aruḷvāy.",
-    chainStart: "நினைத்தேன்",
-    chainEnd: "அருள்வாய்",
-    chainNote: "Links from Verse 76 ('நினைத்தருள்வாய்' → 'நினைத்தேன்').",
-    meaning: "I filled my heart with thoughts of You like an ascetic who has forgotten himself. O Sovereign Mother who guards me, grant me the right way to bow before Your radiant feet.",
-    esoteric: "Self-forgetfulness in absorption opens the door to direct grace.",
+    transliteration:
+      "Bayiravi, panjami, pāsāṅgusai, panja pāṇi, vanjar\n" +
+      "Uyir avi, uṇṇum uyar saṇḍi, kāḷi, oḷirum kalā\n" +
+      "Vayiravi, maṇḍali, mālini, sūli, varāgi, enṟē\n" +
+      "Seyir avi nānmaṟai sēr thirunāmaṅgaḷ seppuvarē.",
+    chainStart: "பயிரவி",
+    chainEnd: "செப்புவரே",
+    chainNote: "Links from Verse 76 ('பயிரவியே' → 'பயிரவி'); ends with 'செப்புவரே' → Verse 78 begins with 'செப்பும்'.",
+    meaning: "The faultless four Vedas proclaim Her sacred names as Bhairavi, Panchami, Pashankusha, Panchabani, Chandi who consumes the lives of the deceitful, Kali, radiant Kalabhairavi, Mandali, Malini, Shulini, and Varahi.",
+    esoteric: "A resonant nama-mandala invoking the fierce, protective, and luminous aspects of Devi celebrated across the Vedas.",
     visualType: "deep-absorption",
-    visualCaption: "Thavatthōn: Self-Forgetful Absorption in Grace",
-    tamilPorul: "தன்னைத்தானே மறந்த தவசியைப் போல் என் நெஞ்சில் உன்னை நிறைத்து நினைத்தேன்; என்னைக் காக்கும் இறைவியே, உன் திருவடிகளை வணங்கும் நல்வழியை அருள்வாயாக.",
+    visualCaption: "Nānmaṟai Sēr Thirunāmaṅgaḷ: Sacred Names of the Vedas",
+    tamilPorul: "பயிரவி, பஞ்சமி, பாசாங்குசை, பஞ்சபாணி, சண்டி, காளி, ஒளிரும் கலாபைரவி, மண்டலி, மாலினி, சூலி, வாராகி என்று குற்றமற்ற நான்கு வேதங்களும் போற்றும் திருநாமங்களைச் சொல்வார்கள்.",
     glossary: [
-      { term: "தவத்தோன்", def: "Steadfast ascetic lost in contemplation" },
-      { term: "முறைமை", def: "Harmonious, proper way of worship" }
+      { term: "பாசாங்குசை", def: "She who holds the noose (pāśa) and goad (aṅkuśa)" },
+      { term: "செயிர் அவி நான்மறை", def: "The spotless, faultless four Vedas" },
+      { term: "திருநாமங்கள்", def: "Sacred divine names" }
     ]
   },
   {
     id: "verse-78",
     number: "பாடல் 78 · Verse 78",
-    shortTitle: "அருள்வாய் அபிராமி அம்மே",
+    shortTitle: "செப்பும் கனக கலசமும் போலும்",
     audioFile: "audio/verse-78.mp3",
     templeImageBase: "images/image-78",
     templeName: "Kamakshi Ambal",
     lines: [
-      "அருள்வாய் அபிராமி, அடியேனுக்கு,",
-      "இருள் சேர் இரவில் முழுமதி காட்டி;",
-      "பொருள் சேர் உன் புகழ் பாட வைத்த",
-      "திருவாள், என்னைத் தேற்றிடுவாய்."
+      "செப்பும் கனக கலசமும் போலும் திருமுலைமேல்",
+      "அப்பும் களப அபிராம வல்லி, அணி தரளக்",
+      "கொப்பும், வயிரக் குழையும், விழியின் கொழுங்கடையும்,",
+      "துப்பும் நிலவும் எழுதிவைத்தேன், ௭ன் துணை விழிக்கே."
     ],
-    transliteration: "Aruḷvāy abirāmi, aḍiyēnukku,\nIruḷ sēr iravil muzhumathi kāṭṭi;\nPoruḷ sēr un pugazh pāḍa vaittha\nThiruvāḷ, ennaith thēṟṟiḍuvāy.",
-    chainStart: "அருள்வாய்",
-    chainEnd: "தேற்றிடுவாய்",
-    chainNote: "Links from Verse 77 ('அருள்வாய்' → 'அருள்வாய்'); anticipates Verse 79.",
-    meaning: "Grant me grace, O Abirami, showing the full moon in this dark night! O auspicious Mother who moved me to sing Your meaningful praise, comfort and uplift me.",
-    esoteric: "Foreshadows the luminous full moon appearing in the dark sky of new moon (Amavasya).",
+    transliteration:
+      "Seppum kanaga kalasamum pōlum thirumulaimēl\n" +
+      "Appum kaḷaba abirāma valli, aṇi tharaḷak\n" +
+      "Koppum, vayirak kuzhaiyum, vizhiyin kozhuṅgaḍaiyum,\n" +
+      "Thuppum nilavum ezhuthivaitthēn, en thuṇai vizhikkē.",
+    chainStart: "செப்பும்",
+    chainEnd: "துணை விழிக்கே",
+    chainNote: "Links from Verse 77 ('செப்புவரே' → 'செப்பும்'); ends with 'துணை விழிக்கே' → Verse 79 begins with 'விழிக்கே'.",
+    meaning: "I have painted upon my own two eyes the radiant vision of Abirami Valli—anointed with fragrant sandal paste upon Her golden-pitcher form, adorned with pearl earrings and diamond ear-studs, Her merciful sidelong glance, coral-red lips, and cool moonlit radiance.",
+    esoteric: "Prepares directly for the full-moon/taadanga miracle of Verse 79 by inscribing the Mother's diamond ear-ornament and moonlit glow onto the inner eye.",
     visualType: "full-moon-dawn",
-    visualCaption: "Muzhumathi: Longing for the Full Moon in the Dark Night",
-    tamilPorul: "அபிராமி அன்னையே! இருள் நிறைந்த இரவில் முழுநிலவைக் காட்டி அடியேனுக்கு அருள்வாயாக; பொருள் நிறைந்த உன் புகழைப் பாட வைத்த திருவே, என்னைத் தேற்றிடுவாயாக.",
+    visualCaption: "Vayirak Kuzhaiyum Nilavum: Diamond Ear-Stud & Moonlit Grace",
+    tamilPorul: "பொற்கலசம் போன்ற திருமேனியில் சந்தனக் களபம் அணிந்த அபிராமி வல்லியின் முத்துக்கொப்பும், வைரக் குழையும், அருள் கடைக்கண் பார்வையும், பவளச் செவ்வாயும், நிலவொளியும் என் இரு கண்களிலும் எழுதி வைத்தேன்.",
     glossary: [
-      { term: "முழுமதி", def: "Radiant full moon" },
-      { term: "இருள் சேர் இரவு", def: "Dark new-moon night (Amavasya)" },
-      { term: "தேற்றிடுவாய்", def: "Console, reassure, and uplift" }
+      { term: "வயிரக் குழை", def: "Radiant diamond ear-ornament (taadanga)" },
+      { term: "தரளக் கொப்பு", def: "Pearl ear-ornament" },
+      { term: "துப்பும் நிலவும்", def: "Coral-red brilliance and cool moonlight" }
     ]
   },
   {
     id: "verse-79",
     number: "பாடல் 79 · Verse 79",
-    shortTitle: "விழிக்கே அருளுண்டு",
+    shortTitle: "விழிக்கே அருள் உண்டு",
     audioFile: "audio/verse-79.mp3",
     templeImageBase: "images/image-79",
     templeName: "Kamakshi Ambal",
     lines: [
-      "விழிக்கே அருளுண்டு, அபிராமி வல்லிக்கு;",
-      "வேதம் சொன்ன வழிக்கே வழிபட நெஞ்சுண்டு;",
-      "எமக்கு அவ்வழி கிடக்கப் பழிக்கே சுழன்று,",
-      "வெம்பாவங்களே செய்து, பாழ்நரகக் குழிக்கே அழுந்தும் கயவர்தம்மோடு என்ன கூட்டினியே."
+      "விழிக்கே அருள் உண்டு, அபிராமி வல்லிக்கு வேதம் சொன்ன",
+      "வழிக்கே வழிபட நெஞ்சு உண்டு, எமக்குஅவ்வழி கிடக்கப்",
+      "பழிக்கே சுழன்று, வெம்பாவங்களே செய்து, பாழ் நரகக்",
+      "குழிக்கே அழுந்தும் கயவர் தம்மோடுஎன்ன கூட்டு இனியே."
     ],
-    transliteration: "Vizhikkē aruḷuṇḍu, abirāmi vallikku;\nVētham sonna vazhikkē vazhibaḍa nenjuṇḍu;\nEmakku avvazhi kiḍakkap pazhikkē suzhanru,\nVempāvangaḷē seythu, pāzhnaragak kuzhikkē azhunthum kayavarthammōḍu enna kūṭṭiniyē.",
+    transliteration:
+      "Vizhikkē aruḷ uṇḍu, abirāmi vallikku vētham sonna\n" +
+      "Vazhikkē vazhibaḍa nenju uṇḍu, emakku avvazhi kiḍakkap\n" +
+      "Pazhikkē suzhanṟu, vempāvaṅgaḷē seythu, pāzh naragak\n" +
+      "Kuzhikkē azhunthum kayavar thammōḍu enna kūṭṭu iniyē.",
     chainStart: "விழிக்கே",
-    chainEnd: "கூட்டினியே",
-    chainNote: "Traditional turning point of the taadanga/full-moon miracle in Thirukkadaiyur.",
-    meaning: "Abirami Valli's eyes hold boundless grace; our hearts know the path taught by the Vedas. With that luminous path before us, what fellowship can we have with those who spin in blame and sink into ruin?",
+    chainEnd: "கூட்டு இனியே",
+    chainNote: "Links from Verse 78 ('துணை விழிக்கே' → 'விழிக்கே'); traditional turning point of the taadanga/full-moon miracle in Thirukkadaiyur.",
+    meaning: "Abirami Valli's eyes hold boundless grace; our hearts know the path taught by the Vedas. With that luminous path before us, what fellowship can we have with those who spin in blame, commit cruel wrongs, and sink into the pit of ruin?",
     esoteric: "Celebrated in tradition as the threshold verse where effortful penance meets spontaneous grace (anugraha)—Abirami's luminous ear-ornament shining like the full moon.",
     visualType: "taadanga-moon",
-    visualCaption: "Vizhikkē Aruḷuṇḍu: The Luminous Taadanga & Full-Moon Grace",
+    visualCaption: "Vizhikkē Aruḷ Uṇḍu: The Luminous Taadanga & Full-Moon Grace",
     tamilPorul: "அபிராமி அன்னையின் திருவிழிகளிலே அருள் நிறைந்துள்ளது; வேதம் கூறிய நல்வழியிலே வழிபட எங்களுக்கு நெஞ்சம் உள்ளது. அந்த உயர்ந்த வழி இருக்க, பழியும் பாவமும் செய்து கெடும் தீயவர்களோடு எங்களுக்கு என்ன தொடர்பு!",
     glossary: [
-      { term: "விழிக்கே அருளுண்டு", def: "Grace dwells abundantly in Her merciful eyes" },
+      { term: "விழிக்கே அருள் உண்டு", def: "Grace dwells abundantly in Her merciful eyes" },
       { term: "வேதம் சொன்ன வழி", def: "The luminous Vedic path of devotion" },
       { term: "கயவர்", def: "Those who turn away from righteousness" }
     ]
@@ -2322,11 +2399,11 @@ const ABIRAMI_DATA = [
     transliteration:
       "Kūṭṭiyavā ennaith, than aḍiyāril, koḍiya vinai\n" +
       "Ōṭṭiyavā, enkaṇ ōḍiyavā, thannai uḷḷavaṇṇam\n" +
-      "Kāṭṭiyavā, kaṇḍa kaṇṇum manamum kaḷikkinravā,\n" +
+      "Kāṭṭiyavā, kaṇḍa kaṇṇum manamum kaḷikkinṟavā,\n" +
       "Āṭṭiyavā, naḍam āḍagath thāmarai āraṇaṅgē.",
     chainStart: "கூட்டியவா",
     chainEnd: "ஆரணங்கே",
-    chainNote: "Links from Verse 79 ('கூட்டினியே' → 'கூட்டியவா') and leads into Verse 81 ('ஆரணங்கே' → 'அணங்கே').",
+    chainNote: "Links from Verse 79 ('கூட்டு இனியே' → 'கூட்டியவா') and leads into Verse 81 ('ஆரணங்கே' → 'அணங்கே').",
     meaning: "How wondrously She gathered me into the fold of Her devotees, drove away my cruel karmas, moved swiftly before my eyes, revealed Herself just as She truly is, filled both eye and mind with delight at the vision, and made me dance—O divine Goddess of the golden lotus!",
     esoteric: "A hymn of sheer wonder ('-āvā' exclamations): grace first unites the seeker with the community of devotees, removes karma, grants direct vision (darśana), and culminates in ecstatic stillness-in-motion.",
     visualType: "heart-garden",
@@ -2360,13 +2437,11 @@ const ABIRAMI_DATA = [
     chainStart: "அணங்கே",
     chainEnd: "பேரளியே",
     chainNote: "Links from Verse 80 ('ஆரணங்கே' → 'அணங்கே'); ends with 'பேரளியே' → Verse 82 begins with 'அளி'.",
-    meaning:
-      "Since celestial spirits are Your retinue, I bow to no one else, praise none in my heart, keep no company with deceivers, and quarrel with none of those who cling to 'mine and yours'—lacking wisdom myself, I am only the great grace You placed in my eyes.",
-    esoteric:
-      "Marks a decisive shift from external comparison to inner detachment and sole reliance on the Goddess's gaze.",
+    meaning: "O Divine Mother! Since all celestial spirits and deities are Your retinue, I will not worship anyone else or praise another in my heart. I will not associate with the deceitful, nor quarrel with those attached to 'mine' and 'yours'—having no wisdom of my own, all this is solely the immense grace You bestowed upon my eyes.",
+    esoteric: "Marks a decisive shift from external comparison to inner detachment and sole reliance on the Goddess's gaze.",
     visualType: "inner-detachment",
     visualCaption: "Pēraḷiyē: Inner Detachment & Gaze of Grace",
-    tamilPorul: "தேவதைகளும் உன் பரிவாரங்களே என்பதால் வேறு எவரையும் வணங்கேன்; வஞ்சகரோடு சேரேன்; 'எனது, உனது' என்று பிணங்குவோரோடு மாறுபடேன்; அறிவற்ற எனக்கு நீ வைத்த பேரருளே எல்லாம்.",
+    tamilPorul: "தாயே! எல்லாத் தெய்வங்களும் உனது பரிவாரங்களாக (ஏவலர்களாக) இருப்பதால், நான் வேறு ஒருவரையும் வணங்க மாட்டேன்; மனதில் வேறு எவரையும் வாழ்த்த மாட்டேன். வஞ்சகர்களோடு சேர மாட்டேன்; 'எனது', 'உனது' என்று பேதம் பார்ப்பவர்களோடு சண்டையிட மாட்டேன். வேறு எந்த அறிவும் இல்லாத என்மீது நீ வைத்த பேரருளே இதற்குக் காரணம்.",
     glossary: [
       { term: "அணங்கே", def: "Divine/celestial beings or spirits" },
       { term: "பரிவாரங்கள்", def: "Attending retinue" },
@@ -2394,13 +2469,11 @@ const ABIRAMI_DATA = [
     chainStart: "அளி ஆர்",
     chainEnd: "விரகினையே",
     chainNote: "Links from Verse 81 ('பேரளியே' → 'அளி'); ends with 'விரகினையே' → Verse 83 begins with 'விரவும்'.",
-    meaning:
-      "O sacred Goddess of the bee-filled lotus, whenever I contemplate Your radiant form in which the entire cosmos stands as Your light, joy swells and overflows my inner faculties into boundlessness—how could I ever forget Your longing/grace?",
-    esoteric:
-      "Unites cosmic radiance with ecstatic devotion that overflows inner boundaries.",
+    meaning: "O Goddess seated upon the honey-filled lotus! Whenever I contemplate Your radiant form—whose light pervades the entire universe—my inner faculties (mind, intellect, memory, and ego) swell with joy and overflow beyond bounds. In such a state of bliss, how could I ever forget Your divine grace?",
+    esoteric: "Unites cosmic radiance with ecstatic devotion that overflows inner boundaries.",
     visualType: "cosmic-radiance",
     visualCaption: "Viraginaiyē: Joy Overflowing the Inner Faculties",
-    tamilPorul: "வண்டுகள் மொய்க்கும் தாமரையில் உறையும் ஆரணங்கே! அகிலமும் உன் ஒளியாக நிற்கும் திருமேனியை நினைக்கும்தோறும் ஆனந்தம் பொங்கி, என் அகக்கரணங்கள் கரைபுரண்டு நிற்கும்போது உன் அருளை எவ்வாறு மறப்பேன்?",
+    tamilPorul: "வண்டுகள் மொய்க்கும் தாமரை மலரில் வீற்றிருக்கும் தேவியே! அகிலாண்டம் முழுவதும் உனது ஒளியாகவே திகழும் உனது திருமேனியை நான் நினைக்கும்போதெல்லாம், எனக்குள் அளவற்ற மகிழ்ச்சி பொங்கி, எனது மனம், புத்தி, சித்தம், அகங்காரம் ஆகிய நான்கும் நிறைந்து கரைபுரண்டு ஓடுகின்றன. அப்படிப்பட்ட நிலையில், உனது அருள் திறத்தையும் கருணையையும் என்னால் எப்படி மறக்க முடியும்?",
     glossary: [
       { term: "அளி ஆர் கமலம்", def: "Lotus filled with humming bees" },
       { term: "அந்தக்கரணங்கள்", def: "The inner instruments of mind, intellect, ego, and memory" },
@@ -2428,13 +2501,11 @@ const ABIRAMI_DATA = [
     chainStart: "விரவும்",
     chainEnd: "உடையவரே",
     chainNote: "Links from Verse 82 ('விரகினையே' → 'விரவும்'); ends with 'உடையவரே' → Verse 84 begins with 'உடையாளை'.",
-    meaning:
-      "Those who can worship Your fragrant lotus feet day and night with fresh blossoms attain the state praised by all immortals, along with Airavata, Bhagirathi, the mighty thunderbolt, and the wish-granting Karpaga grove.",
-    esoteric:
-      "Frames unceasing devotion as conferring both sovereign cosmic status and sacred emblems.",
+    meaning: "Those who are able to worship Your fragrant lotus feet day and night by offering fresh blossoms will attain the supreme status revered by all celestials—along with the white elephant Airavata, the celestial Ganges (Bhagirathi), the mighty thunderbolt (Vajra), and the wish-fulfilling Kalpaka garden.",
+    esoteric: "Frames unceasing devotion as conferring both sovereign cosmic status and sacred emblems.",
     visualType: "karpaga-grove",
     visualCaption: "Viraikkamalam: Devotion Crowned With Sacred Emblems",
-    tamilPorul: "புதிய மலர்களைத் தூவி உன் மணங்கமழும் திருவடிகளை இரவும் பகலும் வழிபடுவோர், தேவர்கள் போற்றும் பதவியையும், ஐராவதம், கங்கை, வஜ்ராயுதம், கற்பகச் சோலை ஆகியவற்றையும் பெறுவர்.",
+    tamilPorul: "தாயே! நறுமணம் வீசும் உனது தாமரைப் பாதங்களில் புதிய மலர்களைத் தூவி, இரவும் பகலும் உன்னை வணங்க வல்லவர்கள், தேவர்களாலும் போற்றப்படும் இந்திரப் பதவியையும், ஐராவதம் என்ற வெள்ளை யானையையும், தேவகங்கையான பகீரதியையும், வலிமையான வஜ்ராயுதத்தையும், கேட்டதைத் தரும் கற்பகச் சோலையையும் அடைவார்கள்.",
     glossary: [
       { term: "விரைக்கமலம்", def: "Fragrant lotus feet" },
       { term: "அயிராவதம்", def: "Indra's celestial white elephant" },
@@ -2462,13 +2533,11 @@ const ABIRAMI_DATA = [
     chainStart: "உடையாளை",
     chainEnd: "பார்த்திருமே",
     chainNote: "Links from Verse 83 ('உடையவரே' → 'உடையாளை'); ends with 'பார்த்திருமே' → Verse 85 begins with 'பார்க்கும்'.",
-    meaning:
-      "She who is Sovereign, draped in swaying crimson silk, with bright moonlit red-brown locks, inaccessible to the deceitful, slender-waisted as a fine thread, consort of our Lord—watch how She no longer casts me into rebirth here, and keeps you from it too.",
-    esoteric:
-      "Addresses fellow seekers directly, turning personal liberation into shared refuge.",
+    meaning: "She who possesses the universe, wears shimmering crimson silk, bears the radiant crescent moon in Her matted locks, refuses to dwell in deceitful hearts, has a slender waist, and resides as the left half of our Lord Shiva—She has ensured that I will not be born again. Look to Her, and She will ensure you too are freed from rebirth.",
+    esoteric: "Addresses fellow seekers directly, turning personal liberation into shared refuge.",
     visualType: "crimson-silk",
     visualCaption: "Paḍaiyāḷai: Refuge From Repeated Rebirth",
-    tamilPorul: "செம்பட்டு உடுத்தியவளும், பிறைமதி சூடிய சடையினளும், வஞ்சகர் நெஞ்சில் புகாதவளும், நுண்ணிய இடையினளும் ஆகிய நம் தலைவி, இனி என்னைப் பிறவிக்கு ஆளாக்காதது போல உங்களையும் காப்பதைக் காணுங்கள்.",
+    tamilPorul: "உலகையெல்லாம் ஆள்பவளும், அழகிய செம்பட்டு உடுத்தியவளும், ஒளிவீசும் பிறைநிலாவைச் சூடிய சடையை உடையவளும், வஞ்சகர்களின் நெஞ்சில் தங்காதவளும், மெல்லிய நூல் போன்ற இடையை உடையவளும், எங்கள் பெருமான் சிவபெருமானின் இடப்பாகத்தில் இருப்பவளுமான அபிராமித் தாய், இனி என்னைப் பிறக்க விடாமல் காத்தருளினாள்; உங்களையும் இனிப் பிறவி எடுக்காதவாறு காத்து அருள்வாள்.",
     glossary: [
       { term: "செம்பட்டு", def: "Luminous crimson silk garment" },
       { term: "நுண்ணூல் இடை", def: "Slender waist delicate as a fine thread" },
@@ -2496,13 +2565,11 @@ const ABIRAMI_DATA = [
     chainStart: "பார்க்கும்",
     chainEnd: "மாலையுமே",
     chainNote: "Links from Verse 84 ('பார்த்திருமே' → 'பார்க்கும்'); ends with 'மாலையுமே' → Verse 86 begins with 'மால்'.",
-    meaning:
-      "In every direction I look are the noose and goad, the five fresh blossoms humming with cool-winged bees, sugarcane, the radiant form and slender waist of Tripurasundari who removes all my distress, her saffron-adorned chest, and the pearl garland upon it.",
-    esoteric:
-      "Synthesizes Pancha-ayudha iconography with sensory immersion across all directions.",
+    meaning: "In every direction I look, I see the sacred form of Tripurasundari, who dispels all my sorrows—holding the noose, the goad, the five fresh flower arrows buzzing with bees, and the sugarcane bow; along with Her slender waist, Her kumkum-adorned bosom, and the pearl garland resting upon it.",
+    esoteric: "Synthesizes Pancha-ayudha iconography with sensory immersion across all directions.",
     visualType: "tripurasundari-vision",
     visualCaption: "Thisaithoṟum: Omnidirectional Vision of Tripurasundari",
-    tamilPorul: "நான் பார்க்கும் திசையெங்கும் பாசாங்குசமும், ஐந்து மலர்களும், கரும்பு வில்லும், என் துன்பம் தீர்க்கும் திரிபுரையாள் திருமேனியும் முத்துமாலையும் விளங்குகின்றன.",
+    tamilPorul: "நான் பார்க்கும் திசைகளிலெல்லாம், பாசம், அங்குசம், குளிர்ந்த சிறகுகளை உடைய வண்டுகள் மொய்க்கும் ஐந்து மலர்க்கணைகள், கரும்பு வில் ஆகியவற்றை ஏந்தியவளும், எனது துயரங்களையெல்லாம் தீர்ப்பவளுமான திரிபுரசுந்தரியின் திருமேனியும், சிறிய இடையும், கச்சணிந்த குங்குமம் பூசிய திருமார்பும், அதன்மீது தவழும் முத்துமாலையுமே காட்சியளிக்கின்றன.",
     glossary: [
       { term: "புதுமலர் ஐந்து", def: "Five sacred flower arrows" },
       { term: "கரும்பு", def: "Sugarcane bow" },
@@ -2530,13 +2597,11 @@ const ABIRAMI_DATA = [
     chainStart: "மால் அயன்",
     chainEnd: "பணிமொழியே",
     chainNote: "Links from Verse 85 ('மாலையுமே' → 'மால்'); ends with 'பணிமொழியே' → Verse 87 begins with 'மொழிக்கும்'.",
-    meaning:
-      "O gentle-voiced one like milk, honey, and syrup—You whose feet and bangle-adorned hands are sought by Vishnu, Brahma, the Vedas, and celestials—appear visibly before me when fierce Yama hurls his blazing spear at me.",
-    esoteric:
-      "Repeats the motif of veli nil (manifesting openly at the hour of death) with tender intimacy.",
+    meaning: "O Mother whose speech is as sweet as milk, honey, and nectar! When fierce Yama, wielding his forked trident, comes to claim my life, please appear directly before me with Your sacred feet (sought by Vishnu, Brahma, the Vedas, and the gods) and Your bangle-adorned hands.",
+    esoteric: "Repeats the motif of veli nil (manifesting openly at the hour of death) with tender intimacy.",
     visualType: "veli-nil",
     visualCaption: "Veḷi Nil: Appearing Openly Beyond Fear",
-    tamilPorul: "மாலும், அயனும், வேதமும், தேவர்களும் தேடும் திருவடியும் வளையணிந்த கையும் கொண்டவளே! யமன் என்மேல் பாசம் வீசும்போது என் முன் வெளிப்பட்டு நிற்பாயாக.",
+    tamilPorul: "பாலும், தேனும், பாகும் கலந்தது போன்ற இனிய மொழியைப் பேசும் தாயே! திருமாலும் பிரம்மனும் வேதங்களும் தேவர்களும் தேடியும் காண முடியாத உனது திருவடிகளோடும், வளையல்கள் அணிந்த திருக்கரங்களோடும், கொடிய சூலத்தை ஏந்திய யமன் என் உயிரைக் கவர வரும்போது, நீ என் முன்னே நேரில் தோன்றி நின்று அருள வேண்டும்.",
     glossary: [
       { term: "வெளி நில்", def: "Stand revealed openly in grace" },
       { term: "பணிமொழி", def: "Sweet, gentle speech like milk and honey" },
@@ -2564,13 +2629,11 @@ const ABIRAMI_DATA = [
     chainStart: "மொழிக்கும்",
     chainEnd: "பராபரையே",
     chainNote: "Links from Verse 86 ('பணிமொழியே' → 'மொழிக்கும்'); ends with 'பராபரையே' → Verse 88 begins with 'பரம்'.",
-    meaning:
-      "Your sacred form, beyond speech and thought, stood revealed to my eyes and karma; O Supreme One, You claim half the form of the Lord whose eye burned Kamadeva, even as all worlds question his vow of austerity.",
-    esoteric:
-      "Highlights the paradox of asceticism and union in the Ardhanarishvara/Shakta frame.",
+    meaning: "O Supreme Goddess! You rule over half the body of Lord Shiva—the Lord who burnt Manmatha with His eye—as if playfully overcoming His eternal vow of austerity to the amazement of the universe. Though Your divine form is beyond speech and thought, You have revealed Yourself clearly to my eyes and my devotion.",
+    esoteric: "Highlights the paradox of asceticism and union in the Ardhanarishvara/Shakta frame.",
     visualType: "paraparai",
     visualCaption: "Parāparai: Beyond Speech, Yet Revealed to Grace",
-    tamilPorul: "சொல்லுக்கும் நினைவுக்கும் எட்டாத உன் திருவுருவம் என் கண்ணுக்கும் வினைக்கும் வெளிப்பட்டது; மன்மதனை எரித்த ஈசனின் ஒரு பாகத்தில் வீற்றிருக்கும் பராபரையே!",
+    tamilPorul: "தனது நெற்றிக்கண்ணால் மன்மதனை எரித்த சிவபெருமானின் அழியாத தவவிரதத்தை, இந்த அண்டம் முழுவதும் வியந்து பேசும்படி அவரது உடலில் ஒரு பாதியைக் கொண்டு ஆளும் பராபரையே! சொல்லுக்கும் நினைவுக்கும் எட்டாத உனது திருவுருவம், எனது கண்களுக்கும் எனது வழிபாட்டிற்கும் நேரில் வெளிப்பட்டு நிற்கின்றதே!",
     glossary: [
       { term: "திருமூர்த்தி", def: "Sacred divine form" },
       { term: "மதனை அழிக்கும் தலைவர்", def: "Shiva, who subdued Kamadeva" },
@@ -2598,13 +2661,11 @@ const ABIRAMI_DATA = [
     chainStart: "பரம்",
     chainEnd: "சிறந்தவளே",
     chainNote: "Links from Verse 87 ('பராபரையே' → 'பரம்'); ends with 'சிறந்தவளே' → Verse 89 begins with 'சிறக்கும்'.",
-    meaning:
-      "I have sought You as the Supreme; do not cast me aside as unworthy among Your devotees—You who excel on the left side of Him who wielded the mountain bow to burn the three cities and severed one head of Brahma.",
-    esoteric:
-      "Pleads for inclusion by grace rather than merit.",
+    meaning: "O Goddess gracing the left side of Lord Shiva—who bent Mount Meru as a bow to burn the three cities and plucked off one of Brahma's heads—I, a helpless soul, have surrendered to You as my supreme refuge. Please do not cast me aside saying, 'He is unworthy to be among My devotees.'",
+    esoteric: "Pleads for inclusion by grace rather than merit.",
     visualType: "left-side-grace",
     visualCaption: "Iḍap Pāgam: Inclusion by Grace Over Merit",
-    tamilPorul: "உன்னையே மேலானதாக அடைந்தேன்; எளியவனே ஆயினும் உன் அடியார்க்குள் தகுதியற்றவன் என்று தள்ளாதே; திரிபுரத்தை எரித்த ஈசனின் இடப்பாகத்தில் சிறந்தவளே!",
+    tamilPorul: "முப்புரங்களை எரிக்க மேருமலையை வில்லாக வளைத்த சிவபெருமானின் இடப்பாகத்தில் வீற்றிருப்பவளே! நீயே மேலான புகலிடம் என்று தனித்தவனான நானும் உன்னைச் சரணடைந்தேன். 'இவன் எனது பக்தர்களில் தகுதியற்றவன்' என்று என்னைத் தள்ளிவிடாதே.",
     glossary: [
       { term: "பரம்", def: "Supreme ultimate reality" },
       { term: "பொருப்புவில்", def: "Mount Meru taken as a bow" },
@@ -2632,13 +2693,11 @@ const ABIRAMI_DATA = [
     chainStart: "சிறக்கும்",
     chainEnd: "வருந்தியுமே",
     chainNote: "Links from Verse 88 ('சிறந்தவளே' → 'சிறக்கும்'); ends with 'வருந்தியுமே' → Verse 90 begins with 'வருந்தாவகை'.",
-    meaning:
-      "Radiant lotus-born Sri, when body and breath sever, consciousness fades, and slumber beyond turiya arrives, You and Your Lord who grants heaven must come before me—even with tender care—to place Your red feet on my head.",
-    esoteric:
-      "Focuses on the threshold of dying as a moment of guided, compassionate transition.",
+    meaning: "O auspicious Goddess of the radiant lotus! At the moment of death—when the bond between my body and soul breaks, consciousness fades, and deep dreamless sleep overtakes me—I beg You and Your Lord to graciously come before me and place Your sacred feet upon my head to grant me liberation.",
+    esoteric: "Focuses on the threshold of dying as a moment of guided, compassionate transition.",
     visualType: "threshold-grace",
     visualCaption: "Senni Vaikka: Guided Transition Beyond Turiya",
-    tamilPorul: "தாமரைத் திருவே! உடலும் உயிரும் பிரியும் வேளையில் அறிவு மயங்கும்போது, நீயும் உன் கணவரும் என் முன் வந்து உன் திருவடிகளை என் தலையில் வைக்க வேண்டும்.",
+    tamilPorul: "சிறந்த தாமரையில் வீற்றிருக்கும் திருமகளே! உனது சிவந்த திருவடிகளை எனது தலையின் மீது சூட்டி, முக்தி உலகத்தைத் தரும் பொருட்டு, உடம்பிற்கும் உயிருக்கும் உள்ள உறவு அற்றுப் போய் எனது அறிவு மயங்கும் மரண நேரத்தில், உனது கணவனான சிவபெருமானோடு நீயும் வலிந்து வந்து என் முன்னே தோன்ற வேண்டும்.",
     glossary: [
       { term: "துரியம் அற்ற உறக்கம்", def: "Deep transcendence beyond ordinary states" },
       { term: "சென்னி வைக்க", def: "Placing the sacred feet upon the crown" },
@@ -2666,13 +2725,11 @@ const ABIRAMI_DATA = [
     chainStart: "வருந்தாவகை",
     chainEnd: "மெல்லியலே",
     chainNote: "Links from Verse 89 ('வருந்தியுமே' → 'வருந்தாவகை'); ends with 'மெல்லியலே' → Verse 91 begins with 'மெல்லிய'.",
-    meaning:
-      "So that I need not grieve, She entered my heart-lotus and dwelt there as Her ancient abode; now nothing is unsuited to me—O tender one who grants the ambrosia that became nectar for celestials at the churning of the ocean.",
-    esoteric:
-      "Connects interiorized devotion back to the Amrita myth.",
+    meaning: "O gentle Goddess who bestowed the nectar from the ocean as a feast for the celestials! So that I may never grieve, You have entered and settled in the lotus of my heart as if it were Your ancient abode. From now on, there is nothing in this world that is unattainable or unsuited for me.",
+    esoteric: "Connects interiorized devotion back to the Amrita myth.",
     visualType: "heart-abode",
     visualCaption: "Manatthāmarai: Dwelling in the Heart-Lotus",
-    tamilPorul: "நான் வருந்தாதபடி என் மனத்தாமரையில் வந்து புகுந்து தன் பழைய இருப்பிடமாக நிலைத்தாள்; கடல் கடைந்த அமுதை நல்கும் மெல்லியலே!",
+    tamilPorul: "தேவர்களுக்கு விருந்தாகப் பாற்கடலில் தோன்றிய அமுதத்தை அருளிய மென்மையான தேவியே! நான் வருந்தாதவாறு, எனது மனமாகிய தாமரையில் தனது பழைய இருப்பிடத்தைப் போல நீ வந்து புகுந்து அமர்ந்துவிட்டாய். இனி எனக்குப் பொருந்தாதது அல்லது கிடைக்காதது என்று இந்த உலகில் ஒரு பொருளும் இல்லை.",
     glossary: [
       { term: "மனத்தாமரை", def: "Lotus of the heart" },
       { term: "பழைய இருப்பிடம்", def: "Primordial, ancient dwelling" },
@@ -2700,13 +2757,11 @@ const ABIRAMI_DATA = [
     chainStart: "மெல்லிய",
     chainEnd: "தருமே",
     chainNote: "Links from Verse 90 ('மெல்லியலே' → 'மெல்லிய'); ends with 'தருமே' → Verse 92 begins with 'பதத்தே'.",
-    meaning:
-      "To those who revere the devotees who praise and worship—as the Vedas prescribe—Her whose slender waist is like lightning and whose soft form is embraced by the wide-locked Lord, She grants a state where instruments resound and auspicious abundance arrives.",
-    esoteric:
-      "Elevates satsanga (honoring devotees) as a direct path to spiritual attainment.",
+    meaning: "Even to those who simply revere the devotees who worship Abirami—she of the lightning-slender waist and golden form embraced by Shiva—She will grant the supreme celestial throne, accompanied by grand music and the honor of riding the white elephant Airavata.",
+    esoteric: "Elevates satsanga (honoring devotees) as a direct path to spiritual attainment.",
     visualType: "satsanga-blessing",
     visualCaption: "Patham Tharumē: Revering Devotees Brings Auspiciousness",
-    tamilPorul: "மின்னல் போன்ற இடையினளும், சிவபெருமான் தழுவும் பொன்னனையாளும் ஆகியவளை வேதப்படி தொழும் அடியாரைத் தொழுவோர்க்குப் பெரும் சிறப்பும் பதவியும் கிடைக்கும்.",
+    tamilPorul: "மின்னலைப் போன்ற மெல்லிய இடையை உடையவளும், விரிந்த சடையை உடைய சிவபெருமானைத் தழுவிய பொன்னன்னவளுமான அபிராமித் தாயை, வேதங்கள் சொல்லியபடி வணங்கும் அடியார்களை வணங்குபவர்களுக்கும் கூட, பலவித வாத்தியங்கள் முழங்க வெள்ளை யானை (ஐராவதம்) மீது ஏறிச் செல்லும் இந்திரப் பதவி கிடைக்கும்.",
     glossary: [
       { term: "மின் அனையாள்", def: "Luminous as lightning" },
       { term: "பல்லியம்", def: "Auspicious ensemble of instruments" },
@@ -2722,7 +2777,7 @@ const ABIRAMI_DATA = [
     templeName: "Kamakshi Ambal",
     lines: [
       "பதத்தே உருகி, நின் பாதத்திலே மனம் பற்றி, உன்தன்",
-      "இதத்தே ஒழுக அடிமை கொண்டாய், இனியான் ஒருவர்",
+      "இதத்தே ஒழுகஅடிமை கொண்டாய், இனியான் ஒருவர்",
       "மதத்தே மதி மயங்கேன், அவர் போன வழியும் செல்லேன்,",
       "முதல் தேவர் மூவரும் யாவரும் போற்றும், முகிழ் நகையே."
     ],
@@ -2734,13 +2789,11 @@ const ABIRAMI_DATA = [
     chainStart: "பதத்தே",
     chainEnd: "முகிழ் நகையே",
     chainNote: "Links from Verse 91 ('தருமே' → 'பதத்தே'); ends with 'முகிழ் நகையே' → Verse 93 begins with 'நகையே'.",
-    meaning:
-      "Melting in the state of grace, fixing my mind on Your feet, and claiming me in servitude to walk in Your good, You have made me so that I will no longer be deluded by another's sect or walk their path, O budding-smile praised by the primal trinity and all beings.",
-    esoteric:
-      "Expresses exclusive fidelity to the chosen path of devotion.",
+    meaning: "O Goddess with the gentle smile revered by the Trinity and all beings! You have made me Your servant—melting at Your praise, fixing my mind solely upon Your feet, and living according to Your will. Hereafter, I shall never be deluded by any other doctrine, nor follow the path of those who worship others.",
+    esoteric: "Expresses exclusive fidelity to the chosen path of devotion.",
     visualType: "mugizh-nagai",
     visualCaption: "Mugizh Nagai: Exclusive Fidelity in Grace",
-    tamilPorul: "உன் பதத்தில் உருகி, பாதத்தில் மனம் பற்றி, உன் நல்வழியில் நடக்க என்னை அடிமை கொண்டாய்; இனி வேறு சமய மயக்கத்தில் செல்லேன்.",
+    tamilPorul: "மும்மூர்த்திகளும் யாவரும் போற்றும் புன்னகை உடைய தாயே! உனது புகழைப் பாடி மனம் உருகி, உனது திருவடிகளிலேயே மனதை நிலைநிறுத்தி, உனது விருப்பப்படியே நடக்குமாறு என்னை அடிமையாக ஏற்றுக்கொண்டாய். இனி நான் வேறு எவரது மதக்கொள்கையிலும் மனம் மயங்க மாட்டேன்; அவர்கள் சென்ற வழியிலும் செல்ல மாட்டேன்.",
     glossary: [
       { term: "முகிழ் நகை", def: "Budding, luminous smile" },
       { term: "இதம்", def: "That which is wholesome and good" },
@@ -2768,13 +2821,11 @@ const ABIRAMI_DATA = [
     chainStart: "நகையே",
     chainEnd: "விரும்புவதே",
     chainNote: "Links from Verse 92 ('முகிழ் நகையே' → 'நகையே'); ends with 'விரும்புவதே' → Verse 94 begins with 'விரும்பித்'.",
-    meaning:
-      "This is a jest for the Sovereign who bore all worlds—O bud, fawn-breasted one; at the final closing of aged eyes, even rebirth is fleeting, and calling Her merely 'daughter of the mountain' falls short of seeking Her true nature.",
-    esoteric:
-      "Uses playful irony to push past literal mythology toward transcendent essence.",
+    meaning: "O Mother who gave birth to this entire universe! When one realizes the truth of liberation at the end of ancient karmic cycles, ordinary rebirth feels utterly hollow. Therefore, seeking and loving the glory of this Daughter of the Mountain is completely natural and never excessive.",
+    esoteric: "Uses playful irony to push past literal mythology toward transcendent essence.",
     visualType: "transcendent-jest",
     visualCaption: "Nāyagi: Beyond Mythic Labels to Essence",
-    tamilPorul: "உலகம் பெற்ற நாயகிக்கு இது ஒரு விளையாட்டே; 'மலைமகள்' என்று சொல்வதும் அவளின் எல்லையற்ற தன்மையைக் குறிக்கப் போதாது.",
+    tamilPorul: "இந்த உலகம் முழுவதையும் பெற்ற நாயகியே! பழைய வினைகளின் முடிவில் கிடைக்கும் அந்த முக்திப் பேற்றை உணர்ந்த பிறகு, இந்தப் பிறவியும் ஒரு வீணான செயலே என்று தோன்றுகிறது. அப்படியிருக்க, மலைமகளான இவளது பெருமையைத் தேடி விரும்பிப் போற்றுவது நமக்கு மிகவும் பொருத்தமானதே, அது ஒருபோதும் மிகையாகாது.",
     glossary: [
       { term: "ஞாலம்", def: "The vast world/cosmos" },
       { term: "மலைமகள்", def: "Daughter of the mountain (symbolic epithet)" },
@@ -2802,13 +2853,11 @@ const ABIRAMI_DATA = [
     chainStart: "விரும்பித்",
     chainEnd: "நன்றே",
     chainNote: "Links from Verse 93 ('விரும்புவதே' → 'விரும்பித்'); ends with 'நன்றே' → Verse 95 begins with 'நன்றே'.",
-    meaning:
-      "If devotees who worship with love—tears brimming, horripilation rising, overflowing with bliss, losing ordinary intellect, intoxicated like bees, speech faltering—become the 'mad ones' who bestow all that was promised, then the path of Abirami is truly supreme.",
-    esoteric:
-      "Celebrates bhakti-unmada (ecstatic God-intoxication) over conventional composure.",
+    meaning: "If those who worship Her with love shed tears of joy, feel goosebumps of ecstasy, lose worldly awareness in overflowing bliss, rejoice like bees intoxicated with nectar, and stammer in devotion—becoming 'mad' in a way that grants all the blessings mentioned before—then the path of Abirami is indeed the finest religion!",
+    esoteric: "Celebrates bhakti-unmada (ecstatic God-intoxication) over conventional composure.",
     visualType: "bhakti-ecstasy",
     visualCaption: "Abirāmi Samayam: Ecstasy of Devotion",
-    tamilPorul: "அன்போடு தொழும் அடியார் கண்ணீர் பெருகி, மெய் சிலிர்த்து, ஆனந்தப் பித்தர்களாகி வரம் தருவார் என்றால், அபிராமி நெறியே சிறந்தது.",
+    tamilPorul: "விரும்பித் தொழும் அடியவர்கள் கண்களில் ஆனந்தக் கண்ணீர் மல்கி, உடல் மெய்சிலிர்த்து, ததும்பும் பேரானந்தத்தில் அறிவு இழந்து, தேனுண்ட வண்டு போலக் களித்து, மொழி தடுமாறி, முன்பு சொன்ன எல்லா நலன்களையும் தரும் பித்தர்களாக மாறுவார்கள் என்றால், அபிராமியின் வழிபாடே மிகச்சிறந்த சமயமாகும்!",
     glossary: [
       { term: "புளகம்", def: "Horripilation / thrill of devotion" },
       { term: "பித்தர்", def: "Ecstatic lovers intoxicated by the divine" },
@@ -2836,13 +2885,11 @@ const ABIRAMI_DATA = [
     chainStart: "நன்றே",
     chainEnd: "கோமளமே",
     chainNote: "Links from Verse 94 ('நன்றே' → 'நன்றே'); ends with 'கோமளமே' → Verse 96 begins with 'கோமளவல்லியை'.",
-    meaning:
-      "Whether good comes or ill befalls, I know nothing apart from You as Supreme; all that is mine I surrendered to You long ago, O imperishable mountain of virtues, ocean of grace, gentle one born to Himavan.",
-    esoteric:
-      "A concise statement of total sharanagati (surrender of agency and outcomes).",
+    meaning: "O Mountain of imperishable virtues, Ocean of grace, and tender creeper born to Himavan! Whether good comes to me or ill befalls me, I know nothing of it and worry no more; the burden is entirely Yours. I have already surrendered all that is mine to You.",
+    esoteric: "A concise statement of total sharanagati (surrender of agency and outcomes).",
     visualType: "total-surrender",
     visualCaption: "Kōmaḷamē: Total Surrender of Outcomes",
-    tamilPorul: "நன்மை வந்தாலும் தீமை வந்தாலும் உன்னைத் தவிர வேறொன்றும் அறியேன்; எனக்குரிய அனைத்தையும் அன்றே உனக்கு அளித்துவிட்டேன்.",
+    tamilPorul: "அழியாத நற்குணங்களின் மலையே! அருட்கடலே! இமவான் பெற்ற மென்மையான கொடியே! இனி எனக்கு நல்லதே நடந்தாலும் சரி, தீயதே விளைந்தாலும் சரி, அதைப்பற்றி எனக்கு எந்தக் கவலையும் இல்லை; எனக்குரியவை அனைத்தையும் அன்றே உன்னுடையது என்று உனக்கு அர்ப்பணித்துவிட்டேன். எல்லாப் பொறுப்பும் உனக்கே!",
     glossary: [
       { term: "குணக்குன்று", def: "Imperishable mountain of virtues" },
       { term: "அருட்கடல்", def: "Ocean of grace" },
@@ -2870,13 +2917,11 @@ const ABIRAMI_DATA = [
     chainStart: "கோமளவல்லியை",
     chainEnd: "ஆதிபரே",
     chainNote: "Links from Verse 95 ('கோமளமே' → 'கோமளவல்லியை'); ends with 'ஆதிபரே' → Verse 97 begins with 'ஆதித்தன்'.",
-    meaning:
-      "Those who worship—to the fullest extent they are able—Komalavalli, Shyamala-valli dwelling in the lotus shrine, faultless Shyamala, the peacock of all arts beyond depiction, become sovereign lords over the seven worlds.",
-    esoteric:
-      "Links Shyamala aesthetics with mastery over arts and spiritual authority.",
+    meaning: "Those who worship—to the best of their ability—this tender, faultless Goddess Shyamala, the peacock of all arts and learning who resides in the lotus temple, will become sovereigns over all seven worlds.",
+    esoteric: "Links Shyamala aesthetics with mastery over arts and spiritual authority.",
     visualType: "sakala-kala-mayil",
     visualCaption: "Siyāmaḷai: Sovereign of Arts & Wisdom",
-    tamilPorul: "கோமளவல்லியும், தாமரைக் கோயில் சியாமளவல்லியும், சகலகலா மயிலுமான அன்னையைத் தங்களால் இயன்றவரை தொழுவோர் ஏழுலகிற்கும் தலைவராவர்.",
+    tamilPorul: "மென்மையான கொடி போன்றவளும், தாமரைக் கோயிலில் வீற்றிருக்கும் சியாமளா தேவியும், குற்றமற்றவளும், எழுத முடியாத அழகிய திருமேனியை உடைய சகலகலா வல்லியுமான அபிராமித் தாயைத் தம்மால் இயன்ற அளவு வணங்குபவர்கள், ஏழு உலகங்களுக்கும் தலைவர்களாக (அதிபதிகளாக) விளங்குவார்கள்.",
     glossary: [
       { term: "சியாமளை", def: "Emerald-hued Goddess of music and wisdom" },
       { term: "சகலகலா மயில்", def: "Peacock embodying all arts" },
@@ -2904,13 +2949,11 @@ const ABIRAMI_DATA = [
     chainStart: "ஆதித்தன்",
     chainEnd: "தையலையே",
     chainNote: "Links from Verse 96 ('ஆதிபரே' → 'ஆதித்தன்'); ends with 'தையலையே' → Verse 98 begins with 'தைவந்து'.",
-    meaning:
-      "Aditya, Chandra, Agni, Kubera, Indra, Brahma on the lotus, Shiva, Vishnu, Agastya, Murugan of conquering host, Ganesha, Kamadeva, and countless meritorious beings praise this Goddess.",
-    esoteric:
-      "Catalogues cosmic and mythic authorities converging in praise of Devi.",
+    meaning: "Surya, Chandra, Agni, Kubera, Indra (king of the gods), Brahma on the lotus, Shiva (Purari), Vishnu (Murari), sage Agastya, Skanda with His weapons, Ganapati, Manmatha, and countless other accomplished, virtuous souls all praise and glorify You, O Lady!",
+    esoteric: "Catalogues cosmic and mythic authorities converging in praise of Devi.",
     visualType: "cosmic-chorus",
     visualCaption: "Thaiyalaiyē: Cosmic Chorus of Praise",
-    tamilPorul: "சூரியன், சந்திரன், அக்னி, குபேரன், இந்திரன், பிரமன், சிவன், திருமால், அகத்தியர், கந்தன், கணபதி, காமன் முதலான எண்ணற்றோர் இத்தேவியைப் போற்றுவர்.",
+    tamilPorul: "சூரியன், சந்திரன், அக்னி, குபேரன், தேவர் தலைவன் இந்திரன், தாமரையில் வீற்றிருக்கும் பிரம்மன், திரிபுரங்களை எரித்த சிவபெருமான், முரனை அழித்த திருமால், அகத்திய முனிவர், போர்க்கருவி ஏந்திய முருகப்பெருமான், கணபதி, மன்மதன் ஆகியோர் முதலாக, சாதனைகள் பல செய்த எண்ணற்ற புண்ணியவான்கள் அனைவரும் தாயான உன்னையே போற்றுகின்றனர்.",
     glossary: [
       { term: "ஆதித்தன் / அம்புலி", def: "Sun (Aditya) and Moon (Chandra)" },
       { term: "புராரி / முராரி", def: "Shiva and Vishnu" },
@@ -2938,13 +2981,11 @@ const ABIRAMI_DATA = [
     chainStart: "தைவந்து",
     chainEnd: "பூங்குயிலே",
     chainNote: "Links from Verse 97 ('தையலையே' → 'தைவந்து'); ends with 'பூங்குயிலே' → Verse 99 begins with 'குயிலாய்'.",
-    meaning:
-      "Where did the fire in His hand and the river on His head vanish for Shankara who adorned Himself with Your lotus feet? O tender flower-cuckoo who finds no refuge in the deceitful hearts of pretenders, dwelling only in hearts of truth.",
-    esoteric:
-      "Contrasts authentic inwardness with performative devotion.",
+    meaning: "O tender cuckoo of the blossoming grove, who dwells only in truthful hearts and never enters the false hearts of the deceitful! When Lord Shiva reverently placed Your lotus feet upon His head, where did the fire in His hand and the river Ganges on His matted locks disappear?",
+    esoteric: "Contrasts authentic inwardness with performative devotion.",
     visualType: "truthful-heart",
     visualCaption: "Pūṅkuyilē: Refuge Only in Hearts of Truth",
-    tamilPorul: "உன் திருவடியைச் சூடிய சங்கரனின் கையில் உள்ள தீயும் தலையில் உள்ள கங்கையும் எங்கே மறைந்தன? பொய் நெஞ்சில் புகாத உண்மை நெஞ்சில் உறையும் பூங்குயிலே!",
+    tamilPorul: "உண்மை நிறைந்த நெஞ்சில் அல்லாமல், வஞ்சகர்களின் பொய் நிறைந்த நெஞ்சில் ஒருபோதும் புகாத இளமையான பூங்குயிலே! உனது திருவடித் தாமரைகளைத் தனது தலையில் சூடிக்கொண்ட சிவபெருமானது கையில் இருந்த நெருப்பும், தலையில் இருந்த கங்கை ஆறும் இப்போது எங்கே மறைந்து போயின?",
     glossary: [
       { term: "கைவந்த தீ", def: "Sacred fire held in Shiva's hand" },
       { term: "தலை வந்த ஆறு", def: "Ganga descending upon Shiva's head" },
@@ -2972,13 +3013,11 @@ const ABIRAMI_DATA = [
     chainStart: "குயிலாய்",
     chainEnd: "கனங்குழையே",
     chainNote: "Links from Verse 98 ('பூங்குயிலே' → 'குயிலாய்'); ends with 'கனங்குழையே' → Verse 100 begins with 'குழையத்'.",
-    meaning:
-      "A cuckoo in the Kadamba grove, a graceful peacock on Mount Himalaya, rising radiance in the sky, a swan upon the lotus—O noble-eared one whom Himavan gave to the Lord of Kailasa.",
-    esoteric:
-      "Pairs elemental metaphors with the anthathi lead-in to the final verse.",
+    meaning: "The bejeweled Goddess whom Himavan once gave in marriage to the Lord of Kailasa abides as a cuckoo in the Kadamba forest, as a graceful peacock in the Himalayas, as the rising morning sun in the sky, and as a swan resting upon the lotus flower.",
+    esoteric: "Pairs elemental metaphors with the anthathi lead-in to the final verse.",
     visualType: "elemental-swan",
     visualCaption: "Kanaṅkuzhaiyē: Elemental Harmony & Grace",
-    tamilPorul: "கடம்ப வனத்தில் குயிலாகவும், இமயத்தில் மயிலாகவும், ஆகாயத்தில் ஒளியாகவும், தாமரையில் அன்னமாகவும் விளங்கும் அன்னையே!",
+    tamilPorul: "அன்று இமவான் கயிலாய நாதரான சிவபெருமானுக்குத் திருமணம் செய்து கொடுத்த அபிராமித் தாய், கடம்ப வனத்தில் குயிலாகவும், இமயமலையில் அழகிய மயிலாகவும், வானத்தில் உதித்து வரும் சூரிய ஒளியாகவும், தாமரை மலரின் மீது அமர்ந்திருக்கும் அன்னமாகவும் காட்சியளிக்கிறாள்.",
     glossary: [
       { term: "கடம்பாடவி", def: "Sacred Kadamba grove" },
       { term: "அன்னம்", def: "Sacred swan upon the lotus" },
@@ -3004,15 +3043,13 @@ const ABIRAMI_DATA = [
       "Vizhaiyap poru thiṟal vēriyam bāṇamum, veṇ nagaiyum,\n" +
       "Uzhaiyaip porukaṇṇum, nenjil, eppōthum uthikkinravē.",
     chainStart: "குழையத்",
-    chainEnd: "உதிக்கின்றவே (→ Verse 1)",
-    chainNote: "Closes the 100-verse garland of Abirami Anthathi, looping gently back to Verse 1 ('உதிக்கின்ற').",
-    meaning:
-      "Embracing her with fragrant Konrai garlands, the Goddess of grace, her bamboo-like long arms, sugarcane bow, potent fragrant arrows, bright smile, and fawn-like eyes rise forever within my heart.",
-    esoteric:
-      "Seals the 100-verse cycle with an enduring inner vision, returning seamlessly to the rising dawn of Verse 1.",
+    chainEnd: "உதிக்கின்றவே (→ உதிக்கின்ற செங்கதிர்)",
+    chainNote: "Closes the 100-verse garland of Abirami Anthathi, looping gently back to Verse 1 ('உதிக்கின்ற செங்கதிர்').",
+    meaning: "O Goddess fragrant with the Kondrai flower garland embracing Your form! Your graceful arms that surpass the bamboo, Your sugarcane bow, Your potent floral arrows, Your radiant white smile, and Your doe-like eyes forever arise within my heart.",
+    esoteric: "Seals the 100-verse cycle with an enduring inner vision, returning seamlessly to the rising dawn of Verse 1.",
     visualType: "anthathi-circle",
     visualCaption: "Uthikkinravē: Completing the 100-Verse Garland",
-    tamilPorul: "கொன்றை மாலை சூடிய இறைவனைத் தழுவும் அபிராமி வல்லியின் திருத்தோள்களும், கரும்பு வில்லும், மலரம்புகளும், புன்னகையும், மான் விழிகளும் என் நெஞ்சில் எப்போதும் உதிக்கின்றன.",
+    tamilPorul: "கொன்றை மலர் மாலையைத் தழுவிய மணம் கமழும் திருமேனியுடையவளே! மூங்கிலை வென்ற அழகிய நீண்ட தோள்களும், கரும்பு வில்லும், விரும்பி எய்யும் மலர்க்கணைகளும், வெண்மையான புன்னகையும், மானைப் போன்ற கண்களும் எனது நெஞ்சில் எப்போதும் உதித்துக்கொண்டே இருக்கின்றன.",
     glossary: [
       { term: "கொங்கைவல்லி", def: "Goddess of tender, fragrant grace" },
       { term: "கரும்பு வில்", def: "Sugarcane bow" },
