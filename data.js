@@ -38,7 +38,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-1",
     number: "பாடல் 1 · Verse 1",
-    shortTitle: "உதிக்கின்ற செங்கதிர்",
+    shortTitle: "ஞானமும் நல்வித்தையும் கிடைக்கும் (Wisdom & Good Education)",
     audioFile: "audio/verse-01.mp3",
     templeImageBase: "images/image-1",
     templeName: "Kamakshi Ambal",
@@ -72,7 +72,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-2",
     number: "பாடல் 2 · Verse 2",
-    shortTitle: "துணையும் தொழும் தெய்வமும்",
+    shortTitle: "பிரிந்தவர்கள் ஒன்று சேர்வார்கள் (Reunion of Separated Loved Ones)",
     audioFile: "audio/verse-02.mp3",
     templeImageBase: "images/image-2",
     templeName: "Kamakshi Ambal",
@@ -106,7 +106,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-3",
     number: "பாடல் 3 · Verse 3",
-    shortTitle: "அறிந்தேன் எவரும் அறியா மறையை",
+    shortTitle: "குடும்ப பிரச்சனைகள் நீங்கும் (Resolution of Family Troubles)",
     audioFile: "audio/verse-03.mp3",
     templeImageBase: "images/image-3",
     templeName: "Kamakshi Ambal",
@@ -140,7 +140,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-4",
     number: "பாடல் 4 · Verse 4",
-    shortTitle: "மனிதரும் தேவரும் மாயா முனிவரும்",
+    shortTitle: "உயர் பதவிகள் கிடைக்கும் (High Positions & Status)",
     audioFile: "audio/verse-04.mp3",
     templeImageBase: "images/image-4",
     templeName: "Kamakshi Ambal",
@@ -174,7 +174,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-5",
     number: "பாடல் 5 · Verse 5",
-    shortTitle: "பொருந்திய முப்புரை",
+    shortTitle: "மனக்கவலை தீரும் (Relief from Mental Worries)",
     audioFile: "audio/verse-05.mp3",
     templeImageBase: "images/image-5",
     templeName: "Kamakshi Ambal",
@@ -208,7 +208,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-6",
     number: "பாடல் 6 · Verse 6",
-    shortTitle: "சென்னியது உன் பொன் திருவடித்தாமரை",
+    shortTitle: "மந்திர சித்தி உண்டாகும் (Mastery of Sacred Mantras)",
     audioFile: "audio/verse-06.mp3",
     templeImageBase: "images/image-6",
     templeName: "Kamakshi Ambal",
@@ -242,7 +242,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-7",
     number: "பாடல் 7 · Verse 7",
-    shortTitle: "ததியுறு மத்திற் சுழலும் என் ஆவி",
+    shortTitle: "மலை போன்ற துன்பமும் பனி போல் விலகும் (Removal of Mountain-Like Sorrows)",
     audioFile: "audio/verse-07.mp3",
     templeImageBase: "images/image-7",
     templeName: "Kamakshi Ambal",
@@ -276,7 +276,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-8",
     number: "பாடல் 8 · Verse 8",
-    shortTitle: "சுந்தரி எந்தை துணைவி",
+    shortTitle: "உலக பற்றுகள் நீங்கி பக்தி பெருகும் (Detachment & Growing Devotion)",
     audioFile: "audio/verse-08.mp3",
     templeImageBase: "images/image-8",
     templeName: "Kamakshi Ambal",
@@ -310,7 +310,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-9",
     number: "பாடல் 9 · Verse 9",
-    shortTitle: "கருத்தன எந்தைதன் கண்ணன",
+    shortTitle: "அனைத்தும் கிடைக்கும் (Fulfillment of All Wishes)",
     audioFile: "audio/verse-09.mp3",
     templeImageBase: "images/image-9",
     templeName: "Kamakshi Ambal",
@@ -344,7 +344,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-10",
     number: "பாடல் 10 · Verse 10",
-    shortTitle: "நின்றும் இருந்தும் கிடந்தும் நடந்தும்",
+    shortTitle: "மோட்சம் கிடைக்கும் (Attainment of Liberation (Moksha))",
     audioFile: "audio/verse-10.mp3",
     templeImageBase: "images/image-10",
     templeName: "Kamakshi Ambal",
@@ -378,7 +378,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-11",
     number: "பாடல் 11 · Verse 11",
-    shortTitle: "ஆனந்தமாய் என் அறிவாய்",
+    shortTitle: "இல்வாழ்க்கையில் இன்பம் ஏற்படும் (Harmony & Joy in Married Life)",
     audioFile: "audio/verse-11.mp3",
     templeImageBase: "images/image-11",
     templeName: "Kamakshi Ambal",
@@ -406,7 +406,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-12",
     number: "பாடல் 12 · Verse 12",
-    shortTitle: "கண்ணியது உன் புகழ்",
+    shortTitle: "தியானத்தில் உயர்ந்த நிலையை பெறலாம் (Deep States of Meditation)",
     audioFile: "audio/verse-12.mp3",
     templeImageBase: "images/image-12",
     templeName: "Kamakshi Ambal",
@@ -434,7 +434,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-13",
     number: "பாடல் 13 · Verse 13",
-    shortTitle: "பூத்தவளே புவனம் பதினான்கையும்",
+    shortTitle: "வைராக்கிய நிலை உண்டாகும் (Steadfastness & Resolve)",
     audioFile: "audio/verse-13.mp3",
     templeImageBase: "images/image-13",
     templeName: "Kamakshi Ambal",
@@ -462,7 +462,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-14",
     number: "பாடல் 14 · Verse 14",
-    shortTitle: "வந்திப்பவர் உன்னை வானவர்",
+    shortTitle: "தலைமை பொறுப்பு கிடைக்கும் (Leadership & Responsibility)",
     audioFile: "audio/verse-14.mp3",
     templeImageBase: "images/image-14",
     templeName: "Kamakshi Ambal",
@@ -490,7 +490,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-15",
     number: "பாடல் 15 · Verse 15",
-    shortTitle: "தண்ணளிக்கு என்று முன்னே",
+    shortTitle: "பெரும் செல்வமும் பேரின்பமும் கிடைக்கும் (Great Wealth & Supreme Bliss)",
     audioFile: "audio/verse-15.mp3",
     templeImageBase: "images/image-15",
     templeName: "Kamakshi Ambal",
@@ -518,7 +518,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-16",
     number: "பாடல் 16 · Verse 16",
-    shortTitle: "கிளியே கிளைஞர் மனத்தே",
+    shortTitle: "முக்காலத்தையும் உணரும் திறன் கிடைக்கும் (Intuition of Past, Present & Future)",
     audioFile: "audio/verse-16.mp3",
     templeImageBase: "images/image-16",
     templeName: "Kamakshi Ambal",
@@ -546,7 +546,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-17",
     number: "பாடல் 17 · Verse 17",
-    shortTitle: "அதிசயம் ஆன வடிவு உடையாள்",
+    shortTitle: "கன்னி பெண்களுக்கு நல்ல வரன் அமையும் (Good Marriage Alliance for Women)",
     audioFile: "audio/verse-17.mp3",
     templeImageBase: "images/image-17",
     templeName: "Kamakshi Ambal",
@@ -574,7 +574,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-18",
     number: "பாடல் 18 · Verse 18",
-    shortTitle: "வவ்விய பாகத்து இறைவரும்",
+    shortTitle: "மரண பயம் நீங்கும் (Freedom from Fear of Death)",
     audioFile: "audio/verse-18.mp3",
     templeImageBase: "images/image-18",
     templeName: "Kamakshi Ambal",
@@ -602,7 +602,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-19",
     number: "பாடல் 19 · Verse 19",
-    shortTitle: "வெளிநின்ற நின்திருமேனியைப் பார்த்து",
+    shortTitle: "பேரின்ப நிலை ஏற்படும் (State of Supreme Bliss)",
     audioFile: "audio/verse-19.mp3",
     templeImageBase: "images/image-19",
     templeName: "Kamakshi Ambal",
@@ -630,7 +630,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-20",
     number: "பாடல் 20 · Verse 20",
-    shortTitle: "உறைகின்ற நின் திருக்கோயில்",
+    shortTitle: "வீடு, நிலம் உள்ளிட்ட செல்வங்கள் கிடைக்கும் (Wealth of Home & Land)",
     audioFile: "audio/verse-20.mp3",
     templeImageBase: "images/image-20",
     templeName: "Kamakshi Ambal",
@@ -658,7 +658,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-21",
     number: "பாடல் 21 · Verse 21",
-    shortTitle: "மங்கலை செங்கலசம் முலையாள்",
+    shortTitle: "அம்பிகையை வழிபடாத பாவம் நீங்கும் (Removal of Sins of Neglecting Devi)",
     audioFile: "audio/verse-21.mp3",
     templeImageBase: "images/image-21",
     templeName: "Kamakshi Ambal",
@@ -686,7 +686,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-22",
     number: "பாடல் 22 · Verse 22",
-    shortTitle: "கொடியே இளவஞ்சிக் கொம்பே",
+    shortTitle: "மறுபிறவி இல்லாத நிலை கிடைக்கும் (Freedom from Rebirth)",
     audioFile: "audio/verse-22.mp3",
     templeImageBase: "images/image-22",
     templeName: "Kamakshi Ambal",
@@ -714,7 +714,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-23",
     number: "பாடல் 23 · Verse 23",
-    shortTitle: "கொள்ளேன் மனத்தில் நின் கோலம் அல்லாது",
+    shortTitle: "எப்போதும் மகிழ்ச்சி கிடைக்கும் (Everlasting Happiness)",
     audioFile: "audio/verse-23.mp3",
     templeImageBase: "images/image-23",
     templeName: "Kamakshi Ambal",
@@ -742,7 +742,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-24",
     number: "பாடல் 24 · Verse 24",
-    shortTitle: "மணியே மணியின் ஒளியே",
+    shortTitle: "நோய்கள் நீங்கும் (Healing from Diseases)",
     audioFile: "audio/verse-24.mp3",
     templeImageBase: "images/image-24",
     templeName: "Kamakshi Ambal",
@@ -770,7 +770,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-25",
     number: "பாடல் 25 · Verse 25",
-    shortTitle: "பின்னே திரிந்து உன் அடியாரைப் பேணி",
+    shortTitle: "நினைத்த காரியம் கைகூடும் (Success in Desired Endeavors)",
     audioFile: "audio/verse-25.mp3",
     templeImageBase: "images/image-25",
     templeName: "Kamakshi Ambal",
@@ -798,7 +798,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-26",
     number: "பாடல் 26 · Verse 26",
-    shortTitle: "ஏத்தும் அடியவர் ஈரேழ் உலகினையும்",
+    shortTitle: "செல்வாக்கும் சொல்வாக்கும் உயரும் (Rise in Influence & Eloquence)",
     audioFile: "audio/verse-26.mp3",
     templeImageBase: "images/image-26",
     templeName: "Kamakshi Ambal",
@@ -826,7 +826,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-27",
     number: "பாடல் 27 · Verse 27",
-    shortTitle: "உடைத்தனை வஞ்சப் பிறவியை",
+    shortTitle: "மனநோய் நீங்கும் (Relief from Mental Illness)",
     audioFile: "audio/verse-27.mp3",
     templeImageBase: "images/image-27",
     templeName: "Kamakshi Ambal",
@@ -854,7 +854,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-28",
     number: "பாடல் 28 · Verse 28",
-    shortTitle: "சொல்லும் பொருளும் என",
+    shortTitle: "இம்மையிலும் மறுமையிலும் இன்பம் ஏற்படும் (Joy in This World & Beyond)",
     audioFile: "audio/verse-28.mp3",
     templeImageBase: "images/image-28",
     templeName: "Kamakshi Ambal",
@@ -882,7 +882,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-29",
     number: "பாடல் 29 · Verse 29",
-    shortTitle: "சித்தியும் சித்தி தரும் தெய்வமும்",
+    shortTitle: "அனைத்து சித்திகளும் வசப்படும் (Mastery of All Siddhis)",
     audioFile: "audio/verse-29.mp3",
     templeImageBase: "images/image-29",
     templeName: "Kamakshi Ambal",
@@ -910,7 +910,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-30",
     number: "பாடல் 30 · Verse 30",
-    shortTitle: "அன்றே தடுத்து என்னை ஆண்டுகொண்டாய்",
+    shortTitle: "விபத்து ஏற்படாது (Protection from Accidents)",
     audioFile: "audio/verse-30.mp3",
     templeImageBase: "images/image-30",
     templeName: "Kamakshi Ambal",
@@ -938,7 +938,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-31",
     number: "பாடல் 31 · Verse 31",
-    shortTitle: "உமையும் உமையொருபாகனும்",
+    shortTitle: "மறுமையில் இன்பம் ஏற்படும் (Happiness in the Afterlife)",
     audioFile: "audio/verse-31.mp3",
     templeImageBase: "images/image-31",
     templeName: "Kamakshi Ambal",
@@ -966,7 +966,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-32",
     number: "பாடல் 32 · Verse 32",
-    shortTitle: "ஆசைக் கடலில் அகப்பட்டு",
+    shortTitle: "துர்மரணம் ஏற்படாது (Protection from Untimely Death)",
     audioFile: "audio/verse-32.mp3",
     templeImageBase: "images/image-32",
     templeName: "Kamakshi Ambal",
@@ -994,7 +994,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-33",
     number: "பாடல் 33 · Verse 33",
-    shortTitle: "இழைக்கும் வினைவழியே",
+    shortTitle: "இறக்கும் போதும் அம்பிகை நினைவில் இருக்க (Remembrance of Devi at Death)",
     audioFile: "audio/verse-33.mp3",
     templeImageBase: "images/image-33",
     templeName: "Kamakshi Ambal",
@@ -1022,7 +1022,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-34",
     number: "பாடல் 34 · Verse 34",
-    shortTitle: "வந்தே சரணம் புகும் அடியாருக்கு",
+    shortTitle: "சிறந்த நன்செய் நிலங்கள் கிடைக்கும் (Acquisition of Fertile Lands)",
     audioFile: "audio/verse-34.mp3",
     templeImageBase: "images/image-34",
     templeName: "Kamakshi Ambal",
@@ -1050,7 +1050,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-35",
     number: "பாடல் 35 · Verse 35",
-    shortTitle: "திங்கட் பகவின் மணம் நாறும் சீறடி",
+    shortTitle: "திருமணம் கைகூடும் (Fulfillment of Marriage)",
     audioFile: "audio/verse-35.mp3",
     templeImageBase: "images/image-35",
     templeName: "Kamakshi Ambal",
@@ -1078,7 +1078,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-36",
     number: "பாடல் 36 · Verse 36",
-    shortTitle: "பொருளே பொருள் முடிக்கும் போகமே",
+    shortTitle: "முற்பிறவி வினைகள் நீங்கும் (Removal of Past-Life Karmas)",
     audioFile: "audio/verse-36.mp3",
     templeImageBase: "images/image-36",
     templeName: "Kamakshi Ambal",
@@ -1106,7 +1106,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-37",
     number: "பாடல் 37 · Verse 37",
-    shortTitle: "கைக்கே அணிவது கன்னலும் பூவும்",
+    shortTitle: "நவமணிகள் சேரும் (Acquisition of Nine Precious Gems)",
     audioFile: "audio/verse-37.mp3",
     templeImageBase: "images/image-37",
     templeName: "Kamakshi Ambal",
@@ -1134,7 +1134,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-38",
     number: "பாடல் 38 · Verse 38",
-    shortTitle: "பவளக் கொடியில் பழுத்த செவ்வாயும்",
+    shortTitle: "வேண்டியவை கிடைக்கும் (Attainment of Desired Things)",
     audioFile: "audio/verse-38.mp3",
     templeImageBase: "images/image-38",
     templeName: "Kamakshi Ambal",
@@ -1162,7 +1162,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-39",
     number: "பாடல் 39 · Verse 39",
-    shortTitle: "ஆளுகைக்கு உன்தன் அடித்தாமரைகள் உண்டு",
+    shortTitle: "கருவிகளை கையாளும் திறனை பெறலாம் (Skill in Handling Tools & Instruments)",
     audioFile: "audio/verse-39.mp3",
     templeImageBase: "images/image-39",
     templeName: "Kamakshi Ambal",
@@ -1190,7 +1190,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-40",
     number: "பாடல் 40 · Verse 40",
-    shortTitle: "வாணுதல் கண்ணியை விண்ணவர் யாவரும்",
+    shortTitle: "பூர்வ புண்ணிய பலன் கிடைக்க (Fruits of Past-Life Merit)",
     audioFile: "audio/verse-40.mp3",
     templeImageBase: "images/image-40",
     templeName: "Kamakshi Ambal",
@@ -1218,7 +1218,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-41",
     number: "பாடல் 41 · Verse 41",
-    shortTitle: "புண்ணியம் செய்தனமே மனமே",
+    shortTitle: "நல்லவர்களின் நட்பு கிடைக்க (Friendship of the Virtuous)",
     audioFile: "audio/verse-41.mp3",
     templeImageBase: "images/image-41",
     templeName: "Kamakshi Ambal",
@@ -1246,7 +1246,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-42",
     number: "பாடல் 42 · Verse 42",
-    shortTitle: "இடங்கொண்டு விம்மி",
+    shortTitle: "உலகை வசப்படுத்தலாம் (Winning Over the World)",
     audioFile: "audio/verse-42.mp3",
     templeImageBase: "images/image-42",
     templeName: "Kamakshi Ambal",
@@ -1274,7 +1274,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-43",
     number: "பாடல் 43 · Verse 43",
-    shortTitle: "பரிபுரச் சீறடிப் பாசாங்குசை",
+    shortTitle: "தீமைகள் நீங்கும் (Removal of Evils & Harm)",
     audioFile: "audio/verse-43.mp3",
     templeImageBase: "images/image-43",
     templeName: "Kamakshi Ambal",
@@ -1302,7 +1302,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-44",
     number: "பாடல் 44 · Verse 44",
-    shortTitle: "தவளே இவள் எங்கள் சங்கரனார்",
+    shortTitle: "பிரிவுணர்ச்சி நீங்கும் (Healing of Emotional Separation)",
     audioFile: "audio/verse-44.mp3",
     templeImageBase: "images/image-44",
     templeName: "Kamakshi Ambal",
@@ -1330,7 +1330,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-45",
     number: "பாடல் 45 · Verse 45",
-    shortTitle: "தொண்டு செய்யாது நின் பாதம் தொழாது",
+    shortTitle: "வீண் பழிகள் நீங்கும் (Clearing of False Blame)",
     audioFile: "audio/verse-45.mp3",
     templeImageBase: "images/image-45",
     templeName: "Kamakshi Ambal",
@@ -1358,7 +1358,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-46",
     number: "பாடல் 46 · Verse 46",
-    shortTitle: "வெறுக்கும் தகைமைகள் செய்யினும்",
+    shortTitle: "நல்ல நடத்தை உண்டாகும் (Development of Good Conduct)",
     audioFile: "audio/verse-46.mp3",
     templeImageBase: "images/image-46",
     templeName: "Kamakshi Ambal",
@@ -1386,7 +1386,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-47",
     number: "பாடல் 47 · Verse 47",
-    shortTitle: "வாழும்படி ஒன்று கண்டு கொண்டேன்",
+    shortTitle: "யோக நிலை அடையலாம் (Attainment of Yogic State)",
     audioFile: "audio/verse-47.mp3",
     templeImageBase: "images/image-47",
     templeName: "Kamakshi Ambal",
@@ -1414,7 +1414,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-48",
     number: "பாடல் 48 · Verse 48",
-    shortTitle: "சுடரும் கலைமதி துன்றும் சடைமுடி",
+    shortTitle: "உடல் மீதான பற்று நீங்கும் (Detachment from the Physical Body)",
     audioFile: "audio/verse-48.mp3",
     templeImageBase: "images/image-48",
     templeName: "Kamakshi Ambal",
@@ -1442,7 +1442,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-49",
     number: "பாடல் 49 · Verse 49",
-    shortTitle: "குரம்பை அடுத்து குடிபுக்க ஆவி",
+    shortTitle: "துன்பம் இல்லாத மரணம் ஏற்படும் (Painless & Peaceful Passing)",
     audioFile: "audio/verse-49.mp3",
     templeImageBase: "images/image-49",
     templeName: "Kamakshi Ambal",
@@ -1470,7 +1470,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-50",
     number: "பாடல் 50 · Verse 50",
-    shortTitle: "நாயகி நான்முகி நாராயணி",
+    shortTitle: "அம்பிகையை நேரில் காண முடியும் (Direct Vision of Mother Ambika)",
     audioFile: "audio/verse-50.mp3",
     templeImageBase: "images/image-50",
     templeName: "Kamakshi Ambal",
@@ -1498,7 +1498,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-51",
     number: "பாடல் 51 · Verse 51",
-    shortTitle: "அரண் அறியேன் எவ்வுயிர்க்கும்",
+    shortTitle: "மோகம் நீங்கும் (Freedom from Delusion & Infatuation)",
     audioFile: "audio/verse-51.mp3",
     templeImageBase: "images/image-51",
     templeName: "Kamakshi Ambal",
@@ -1526,7 +1526,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-52",
     number: "பாடல் 52 · Verse 52",
-    shortTitle: "தாயே எனை ஆண்ட",
+    shortTitle: "பெரும் செல்வம் ஏற்படும் (Acquisition of Great Wealth)",
     audioFile: "audio/verse-52.mp3",
     templeImageBase: "images/image-52",
     templeName: "Kamakshi Ambal",
@@ -1554,7 +1554,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-53",
     number: "பாடல் 53 · Verse 53",
-    shortTitle: "கைவிடேல் என்றேன்",
+    shortTitle: "பொய் உணர்வு நீங்கும் (Removal of Falsehood & Deceit)",
     audioFile: "audio/verse-53.mp3",
     templeImageBase: "images/image-53",
     templeName: "Kamakshi Ambal",
@@ -1582,7 +1582,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-54",
     number: "பாடல் 54 · Verse 54",
-    shortTitle: "தயாபரியே நின் தாளிணை",
+    shortTitle: "கடன் தீரும் (Relief from Debts)",
     audioFile: "audio/verse-54.mp3",
     templeImageBase: "images/image-54",
     templeName: "Kamakshi Ambal",
@@ -1610,7 +1610,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-55",
     number: "பாடல் 55 · Verse 55",
-    shortTitle: "இலை என் குறைகள்",
+    shortTitle: "மோன நிலை ஏற்படும் (State of Silent Stillness (Mauna))",
     audioFile: "audio/verse-55.mp3",
     templeImageBase: "images/image-55",
     templeName: "Kamakshi Ambal",
@@ -1638,7 +1638,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-56",
     number: "பாடல் 56 · Verse 56",
-    shortTitle: "கண்டேன் உன் அருள்",
+    shortTitle: "அனைவரும் வசப்படுவார்கள் (Harmony & Influence Over All)",
     audioFile: "audio/verse-56.mp3",
     templeImageBase: "images/image-56",
     templeName: "Kamakshi Ambal",
@@ -1666,7 +1666,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-57",
     number: "பாடல் 57 · Verse 57",
-    shortTitle: "திருவே, என் சிந்தை",
+    shortTitle: "வறுமை நீங்கும் (Removal of Poverty)",
     audioFile: "audio/verse-57.mp3",
     templeImageBase: "images/image-57",
     templeName: "Kamakshi Ambal",
@@ -1694,7 +1694,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-58",
     number: "பாடல் 58 · Verse 58",
-    shortTitle: "நானே என்ற எண்ணம்",
+    shortTitle: "மன அமைதி ஏற்படும் (Peace of Mind)",
     audioFile: "audio/verse-58.mp3",
     templeImageBase: "images/image-58",
     templeName: "Kamakshi Ambal",
@@ -1722,7 +1722,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-59",
     number: "பாடல் 59 · Verse 59",
-    shortTitle: "நாளும் உனைத் தொழும்",
+    shortTitle: "பிள்ளைகள் நல்லவர்களாக இருப்பார்கள் (Virtuous & Well-Raised Children)",
     audioFile: "audio/verse-59.mp3",
     templeImageBase: "images/image-59",
     templeName: "Kamakshi Ambal",
@@ -1750,7 +1750,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-60",
     number: "பாடல் 60 · Verse 60",
-    shortTitle: "மெல்லிய சக்தியோடு சிவம்",
+    shortTitle: "மெய்யுணர்வு ஏற்படும் (Realization of Ultimate Truth)",
     audioFile: "audio/verse-60.mp3",
     templeImageBase: "images/image-60",
     templeName: "Kamakshi Ambal",
@@ -1778,7 +1778,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-61",
     number: "பாடல் 61 · Verse 61",
-    shortTitle: "நாயேனையும் இங்கு ஒரு பொருளாக",
+    shortTitle: "மாயைகளில் இருந்து விடுபடலாம் (Freedom from Illusions (Maya))",
     audioFile: "audio/verse-61.mp3",
     templeImageBase: "images/image-61",
     templeName: "Kamakshi Ambal",
@@ -1810,7 +1810,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-62",
     number: "பாடல் 62 · Verse 62",
-    shortTitle: "தங்கச் சிலை கொண்டு",
+    shortTitle: "அனைத்து பயங்களும் நீங்கும் (Removal of All Fears)",
     audioFile: "audio/verse-62.mp3",
     templeImageBase: "images/image-62",
     templeName: "Kamakshi Ambal",
@@ -1842,7 +1842,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-63",
     number: "பாடல் 63 · Verse 63",
-    shortTitle: "தேறும்படி சில ஏதுவும் காட்டி",
+    shortTitle: "அறிவு தெளிவு ஏற்படும் (Clarity of Intellect & Knowledge)",
     audioFile: "audio/verse-63.mp3",
     templeImageBase: "images/image-63",
     templeName: "Kamakshi Ambal",
@@ -1874,7 +1874,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-64",
     number: "பாடல் 64 · Verse 64",
-    shortTitle: "வீணே பலி கவர் தெய்வங்கள்பால்",
+    shortTitle: "பக்தி பெருகும் (Deepening of Devotion)",
     audioFile: "audio/verse-64.mp3",
     templeImageBase: "images/image-64",
     templeName: "Kamakshi Ambal",
@@ -1906,7 +1906,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-65",
     number: "பாடல் 65 · Verse 65",
-    shortTitle: "ககனமும் வானும் புவனமும் காண",
+    shortTitle: "ஆண் குழந்தை பிறக்க (Blessing of a Male Child)",
     audioFile: "audio/verse-65.mp3",
     templeImageBase: "images/image-65",
     templeName: "Kamakshi Ambal",
@@ -1938,7 +1938,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-66",
     number: "பாடல் 66 · Verse 66",
-    shortTitle: "வல்லபம் ஒன்று அறியேன் சிறியேன்",
+    shortTitle: "கவிஞர் ஆகலாம் (Gift of Poetic Eloquence)",
     audioFile: "audio/verse-66.mp3",
     templeImageBase: "images/image-66",
     templeName: "Kamakshi Ambal",
@@ -1970,7 +1970,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-67",
     number: "பாடல் 67 · Verse 67",
-    shortTitle: "தோத்திரம் செய்து தொழுது",
+    shortTitle: "பகைவர் அழிவார்கள் (Vanquishing of Enemies)",
     audioFile: "audio/verse-67.mp3",
     templeImageBase: "images/image-67",
     templeName: "Kamakshi Ambal",
@@ -2002,7 +2002,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-68",
     number: "பாடல் 68 · Verse 68",
-    shortTitle: "பாரும் புனலும் கனலும் வெங்காலும்",
+    shortTitle: "நிலம், வீடு போன்ற செல்வங்கள் ஏற்படும் (Wealth of Land & Home)",
     audioFile: "audio/verse-68.mp3",
     templeImageBase: "images/image-68",
     templeName: "Kamakshi Ambal",
@@ -2034,7 +2034,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-69",
     number: "பாடல் 69 · Verse 69",
-    shortTitle: "தனம் தரும் கல்வி தரும்",
+    shortTitle: "சகல செளபாக்கியங்களும் ஏற்படும் (All-Round Prosperity & Good Fortune)",
     audioFile: "audio/verse-69.mp3",
     templeImageBase: "images/image-69",
     templeName: "Kamakshi Ambal",
@@ -2066,7 +2066,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-70",
     number: "பாடல் 70 · Verse 70",
-    shortTitle: "கண்களிக்கும்படி கண்டுகொண்டேன்",
+    shortTitle: "நுண்கலை வல்லமை ஏற்படும் (Mastery of Fine Arts)",
     audioFile: "audio/verse-70.mp3",
     templeImageBase: "images/image-70",
     templeName: "Kamakshi Ambal",
@@ -2098,7 +2098,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-71",
     number: "பாடல் 71 · Verse 71",
-    shortTitle: "அழகுக்கு ஒருவரும் ஒவ்வாத வல்லி",
+    shortTitle: "மனக்குறைகள் நீங்கும் (Healing of Inner Grievances)",
     audioFile: "audio/verse-71.mp3",
     templeImageBase: "images/image-71",
     templeName: "Kamakshi Ambal",
@@ -2130,7 +2130,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-72",
     number: "பாடல் 72 · Verse 72",
-    shortTitle: "எங்குறை தீரநின்று ஏற்றுகின்றேன்",
+    shortTitle: "பிறவிப் பிணி நீங்கும் (End to the Cycle of Rebirth)",
     audioFile: "audio/verse-72.mp3",
     templeImageBase: "images/image-72",
     templeName: "Kamakshi Ambal",
@@ -2162,7 +2162,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-73",
     number: "பாடல் 73 · Verse 73",
-    shortTitle: "தாமம் கடம்பு படை பஞ்ச பாணம்",
+    shortTitle: "குழந்தைப் பேறு உண்டாக (Blessing of Children)",
     audioFile: "audio/verse-73.mp3",
     templeImageBase: "images/image-73",
     templeName: "Kamakshi Ambal",
@@ -2194,7 +2194,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-74",
     number: "பாடல் 74 · Verse 74",
-    shortTitle: "நயனங்கள் மூன்றுடை நாதனும்",
+    shortTitle: "தொழில் வளர்ச்சி அடையும் (Growth in Business & Career)",
     audioFile: "audio/verse-74.mp3",
     templeImageBase: "images/image-74",
     templeName: "Kamakshi Ambal",
@@ -2226,7 +2226,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-75",
     number: "பாடல் 75 · Verse 75",
-    shortTitle: "தங்குவர் கற்பக தாருவின் நீழலில்",
+    shortTitle: "விதியை வெல்ல முடியும் (Overcoming Destiny)",
     audioFile: "audio/verse-75.mp3",
     templeImageBase: "images/image-75",
     templeName: "Kamakshi Ambal",
@@ -2258,7 +2258,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-76",
     number: "பாடல் 76 · Verse 76",
-    shortTitle: "குறித்தேன் மனத்தில் நின் கோலம் எல்லாம்",
+    shortTitle: "தனக்கு உரிமையானதை பெற முடியும் (Claiming What Is Rightfully Yours)",
     audioFile: "audio/verse-76.mp3",
     templeImageBase: "images/image-76",
     templeName: "Kamakshi Ambal",
@@ -2290,7 +2290,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-77",
     number: "பாடல் 77 · Verse 77",
-    shortTitle: "பயிரவி பஞ்சமி பாசாங்குசை",
+    shortTitle: "பகை பற்றி பயம் போகும் (Freedom from Fear of Enmity)",
     audioFile: "audio/verse-77.mp3",
     templeImageBase: "images/image-77",
     templeName: "Kamakshi Ambal",
@@ -2322,7 +2322,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-78",
     number: "பாடல் 78 · Verse 78",
-    shortTitle: "செப்பும் கனக கலசமும் போலும்",
+    shortTitle: "சகல செல்வங்களும் கிடைக்கும் (Attainment of All Wealth)",
     audioFile: "audio/verse-78.mp3",
     templeImageBase: "images/image-78",
     templeName: "Kamakshi Ambal",
@@ -2354,7 +2354,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-79",
     number: "பாடல் 79 · Verse 79",
-    shortTitle: "விழிக்கே அருள் உண்டு",
+    shortTitle: "அபிராமி அருள் கிடைக்கும் (Grace of Goddess Abirami)",
     audioFile: "audio/verse-79.mp3",
     templeImageBase: "images/image-79",
     templeName: "Kamakshi Ambal",
@@ -2386,7 +2386,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-80",
     number: "பாடல் 80 · Verse 80",
-    shortTitle: "கூட்டியவா என்னைத்",
+    shortTitle: "மகிழ்ச்சி நிலைத்திருக்கும் (Lasting Happiness)",
     audioFile: "audio/verse-80.mp3",
     templeImageBase: "images/image-80",
     templeName: "Kamakshi Ambal",
@@ -2419,7 +2419,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-81",
     number: "பாடல் 81 · Verse 81",
-    shortTitle: "அணங்கே, அணங்குகள் நின் பரிவாரங்கள் ஆகையினால்",
+    shortTitle: "நல்ல நடத்தை ஏற்படும் (Cultivation of Good Conduct)",
     audioFile: "audio/verse-81.mp3",
     templeImageBase: "images/image-81",
     templeName: "Kamakshi Ambal",
@@ -2451,7 +2451,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-82",
     number: "பாடல் 82 · Verse 82",
-    shortTitle: "அளி ஆர் கமலத்தில் ஆரணங்கே",
+    shortTitle: "மன ஒற்றுமை ஏற்படும் (Harmony & Unity of Mind)",
     audioFile: "audio/verse-82.mp3",
     templeImageBase: "images/image-82",
     templeName: "Kamakshi Ambal",
@@ -2483,7 +2483,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-83",
     number: "பாடல் 83 · Verse 83",
-    shortTitle: "விரவும் புது மலர் இட்டு",
+    shortTitle: "நல்ல வேலையாட்கள் கிடைப்பார்கள் (Trustworthy & Good Helpers)",
     audioFile: "audio/verse-83.mp3",
     templeImageBase: "images/image-83",
     templeName: "Kamakshi Ambal",
@@ -2515,7 +2515,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-84",
     number: "பாடல் 84 · Verse 84",
-    shortTitle: "உடையாளை ஒல்கு செம்பட்டுடையாளை",
+    shortTitle: "சங்கடங்கள் நீங்கும் (Removal of Difficulties & Struggles)",
     audioFile: "audio/verse-84.mp3",
     templeImageBase: "images/image-84",
     templeName: "Kamakshi Ambal",
@@ -2547,7 +2547,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-85",
     number: "பாடல் 85 · Verse 85",
-    shortTitle: "பார்க்கும் திசைதொறும் பாசாங்குசமும்",
+    shortTitle: "துன்பம் நீங்கும் (Relief from Suffering)",
     audioFile: "audio/verse-85.mp3",
     templeImageBase: "images/image-85",
     templeName: "Kamakshi Ambal",
@@ -2579,7 +2579,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-86",
     number: "பாடல் 86 · Verse 86",
-    shortTitle: "மால் அயன் தேட மறை தேட",
+    shortTitle: "ஆயுத பயம் நீங்கும் (Freedom from Fear of Weapons)",
     audioFile: "audio/verse-86.mp3",
     templeImageBase: "images/image-86",
     templeName: "Kamakshi Ambal",
@@ -2611,7 +2611,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-87",
     number: "பாடல் 87 · Verse 87",
-    shortTitle: "மொழிக்கும் நினைவுக்கும் எட்டாத நின் திருமூர்த்தி",
+    shortTitle: "சாதனை செய்து புகழடையலாம் (Achievement & Lasting Fame)",
     audioFile: "audio/verse-87.mp3",
     templeImageBase: "images/image-87",
     templeName: "Kamakshi Ambal",
@@ -2643,7 +2643,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-88",
     number: "பாடல் 88 · Verse 88",
-    shortTitle: "பரம் என்று உனை அடைந்தேன்",
+    shortTitle: "எப்போதும் அம்பிகையின் அருள் கிடைக்கும் (Perpetual Grace of Mother Ambika)",
     audioFile: "audio/verse-88.mp3",
     templeImageBase: "images/image-88",
     templeName: "Kamakshi Ambal",
@@ -2675,7 +2675,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-89",
     number: "பாடல் 89 · Verse 89",
-    shortTitle: "சிறக்கும் கமலத் திருவே",
+    shortTitle: "யோக சித்தி ஏற்படும் (Attainment of Yogic Siddhi)",
     audioFile: "audio/verse-89.mp3",
     templeImageBase: "images/image-89",
     templeName: "Kamakshi Ambal",
@@ -2707,7 +2707,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-90",
     number: "பாடல் 90 · Verse 90",
-    shortTitle: "வருந்தாவகை என் மனத்தாமரையினில்",
+    shortTitle: "கணவன்-மனைவி கருத்து வேறுபாடு நீங்கும் (Resolution of Marital Differences)",
     audioFile: "audio/verse-90.mp3",
     templeImageBase: "images/image-90",
     templeName: "Kamakshi Ambal",
@@ -2739,7 +2739,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-91",
     number: "பாடல் 91 · Verse 91",
-    shortTitle: "மெல்லிய நுண் இடை மின் அனையாளை",
+    shortTitle: "அரசு தொடர்பான விஷயங்கள் வெற்றி கிடைக்கும் (Success in Government Matters)",
     audioFile: "audio/verse-91.mp3",
     templeImageBase: "images/image-91",
     templeName: "Kamakshi Ambal",
@@ -2771,7 +2771,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-92",
     number: "பாடல் 92 · Verse 92",
-    shortTitle: "பதத்தே உருகி நின் பாதத்திலே",
+    shortTitle: "மனப்பக்குவம் ஏற்படும் (Emotional Maturity & Wisdom)",
     audioFile: "audio/verse-92.mp3",
     templeImageBase: "images/image-92",
     templeName: "Kamakshi Ambal",
@@ -2803,7 +2803,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-93",
     number: "பாடல் 93 · Verse 93",
-    shortTitle: "நகையே இது இந்த ஞாலம் எல்லாம் பெற்ற நாயகிக்கு",
+    shortTitle: "மனதில் தெளிவு ஏற்படும் (Clarity of Mind)",
     audioFile: "audio/verse-93.mp3",
     templeImageBase: "images/image-93",
     templeName: "Kamakshi Ambal",
@@ -2835,7 +2835,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-94",
     number: "பாடல் 94 · Verse 94",
-    shortTitle: "விரும்பித் தொழும் அடியார் விழிநீர் மல்கி",
+    shortTitle: "மனநிலை தூய்மையாகும் (Purity of Mind)",
     audioFile: "audio/verse-94.mp3",
     templeImageBase: "images/image-94",
     templeName: "Kamakshi Ambal",
@@ -2867,7 +2867,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-95",
     number: "பாடல் 95 · Verse 95",
-    shortTitle: "நன்றே வருகினும் தீதே விளைகினும்",
+    shortTitle: "மன உறுதி ஏற்படும் (Mental Strength & Resolve)",
     audioFile: "audio/verse-95.mp3",
     templeImageBase: "images/image-95",
     templeName: "Kamakshi Ambal",
@@ -2899,7 +2899,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-96",
     number: "பாடல் 96 · Verse 96",
-    shortTitle: "கோமளவல்லியை அல்லியந் தாமரைக் கோயில்",
+    shortTitle: "அனைத்து இடங்களிலும் பெருமை ஏற்படும் (Honor & Glory Everywhere)",
     audioFile: "audio/verse-96.mp3",
     templeImageBase: "images/image-96",
     templeName: "Kamakshi Ambal",
@@ -2931,7 +2931,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-97",
     number: "பாடல் 97 · Verse 97",
-    shortTitle: "ஆதித்தன் அம்புலி அங்கி குபேரன்",
+    shortTitle: "புகழும் அறமும் உயரும் (Growth in Fame & Righteousness)",
     audioFile: "audio/verse-97.mp3",
     templeImageBase: "images/image-97",
     templeName: "Kamakshi Ambal",
@@ -2963,7 +2963,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-98",
     number: "பாடல் 98 · Verse 98",
-    shortTitle: "தைவந்து நின் அடித் தாமரை சூடிய சங்கரற்கு",
+    shortTitle: "சூழ்ச்சிகளில் இருந்து பாதுகாப்பு கிடைக்கும் (Protection from Conspiracies)",
     audioFile: "audio/verse-98.mp3",
     templeImageBase: "images/image-98",
     templeName: "Kamakshi Ambal",
@@ -2995,7 +2995,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-99",
     number: "பாடல் 99 · Verse 99",
-    shortTitle: "குயிலாய் இருக்கும் கடம்பாடவியிடை",
+    shortTitle: "அருள் உணர்வு ஏற்படும் (Awakening of Divine Grace)",
     audioFile: "audio/verse-99.mp3",
     templeImageBase: "images/image-99",
     templeName: "Kamakshi Ambal",
@@ -3027,7 +3027,7 @@ const ABIRAMI_DATA = [
   {
     id: "verse-100",
     number: "பாடல் 100 · Verse 100",
-    shortTitle: "குழையத் தழுவிய கொன்றையந் தார்",
+    shortTitle: "அம்பிகையை மனதில் காணலாம் (Vision of Mother Ambika Within)",
     audioFile: "audio/verse-100.mp3",
     templeImageBase: "images/image-100",
     templeName: "Kamakshi Ambal",
