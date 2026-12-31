@@ -3059,7 +3059,7 @@ const ABIRAMI_DATA = [
   {
     id: "noolpayan",
     number: "நூற்பயன் · Phalaśruti",
-    shortTitle: "ஆத்தாளை எங்கள் அபிராம வல்லியை",
+    shortTitle: "ஒரு தீங்கு வாராது (Creation & Protection Shield the Devotee)",
     audioFile: "audio/noolpayan.mp3",
     templeImageBase: "images/image-100",
     templeName: "Kamakshi Ambal",
